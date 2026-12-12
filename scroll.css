@@ -1,0 +1,11 @@
+/* Deviant Pink Scrollbars v2.0 — native bar hidden, JS overlay draws ours. */
+::-webkit-scrollbar {
+    width: 0 !important;
+    height: 0 !important;
+    display: none !important;
+}
+html, body, * {
+    scrollbar-width: none !important;
+    scroll-behavior: auto !important;
+    overflow-anchor: none !important;
+}

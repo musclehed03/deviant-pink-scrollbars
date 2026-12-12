@@ -1,0 +1,33 @@
+# Deviant Pink Scrollbars
+
+A finger-sized scrollbar for Chromium browsers (Brave, Chrome, Edge), built for touchscreens where the native scrollbar is too thin to grab, drags too fast to read, flickers, or snaps the wrong way at the edges.
+
+## What it does
+
+- Hides the native scrollbar and draws a 50px pink track, thumb, and arrow buttons at the right edge of every web page.
+- Dragging the thumb moves the page at **half the native speed**, so slow drags stay readable on long pages.
+- Arrow buttons step the page up/down.
+- Works on normal pages and on inner-panel scrollers (chat apps), including reversed (`column-reverse`) chat layouts.
+- The strip stops short of the bottom of the screen so it never covers chat input buttons.
+- Swipe-to-scroll and pinch-zoom on the page itself are untouched.
+
+## Why
+
+Built on a Surface Pro 7 running Linux Mint + Brave Origin, where native scrollbar touch-drag flashed the whole page, jumped half a page at a slow drag, and snapped the wrong way when a finger slid off the glass. System-window scrollbars were fine; the browser's were not. This replaces the browser's.
+
+## Install (manual)
+
+1. Download/clone this repo.
+2. Open `brave://extensions` (or `chrome://extensions`), enable Developer mode.
+3. "Load unpacked" and select this folder.
+4. Reload any already-open pages.
+
+Note: browser-internal pages (`brave://settings`, `chrome://extensions`) cannot be styled by extensions and keep their thin native scrollbars.
+
+## Privacy
+
+No telemetry, no network requests, no data collection. The content script only draws the scrollbar and moves the page scroller.
+
+## License
+
+MIT
