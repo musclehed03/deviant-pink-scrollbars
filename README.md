@@ -13,7 +13,7 @@ A finger-sized scrollbar for Chromium browsers (Brave, Chrome, Edge), built for 
 
 ## Why
 
-Built on a Surface Pro 7 running Linux Mint + Brave Origin, where native scrollbar touch-drag flashed the whole page, jumped half a page at a slow drag, and snapped the wrong way when a finger slid off the glass. System-window scrollbars were fine; the browser's were not. This replaces the browser's.
+Built by Sonja Kelley (Dollhouse Deviants) on a Surface Pro 7 running Linux Mint + Brave Origin, where native scrollbar touch-drag flashed the whole page, jumped half a page at a slow drag, and snapped the wrong way when a finger slid off the glass. System-window scrollbars were fine; the browser's were not. This replaces the browser's.
 
 ## Install (manual)
 
@@ -31,3 +31,6 @@ No telemetry, no network requests, no data collection. The content script only d
 ## License
 
 MIT
+
+---
+By **Sonja Kelley** · [Dollhouse Deviants](https://dollhousedeviants.com)
