@@ -29,12 +29,13 @@ Undo any time with `./uninstall.sh`.
 Edit the copied CSS: `#d6336c` is the thumb, `#FF1E89` the hover,
 `56px` the bar width. Bring your own hex, same as the extension.
 
-## Other desktops
+## Windows, macOS, KDE, Firefox
 
-- **KDE Plasma**: scrollbar size lives in System Settings → Appearance;
-  set a wide scrollbar there and use the extension for browsers.
-- **Windows / macOS**: neither lets apps restyle system scrollbars
-  globally. The browser extension still gives you the uniform bars on
-  every web page, which is where most scrolling happens.
+See [PLATFORMS.md](PLATFORMS.md) — one uniform layer everywhere each OS
+honestly allows: Windows gets finger-sized classic bars via
+`windows/Set-DeviantScrollbars.ps1` (size is a real setting, color is not
+themeable), macOS gets always-visible bars via `macos/install.sh`, KDE via
+System Settings, and the extension carries the pink bars across every
+browser on every desktop OS.
 
 By Sonja Kelley · Dollhouse Deviants — https://dollhousedeviants.com
