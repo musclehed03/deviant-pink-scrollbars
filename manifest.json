@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Deviant Pink Scrollbars",
-  "version": "2.5",
+  "version": "2.6",
   "description": "Finger-sized pink scrollbars with big arrow buttons on every web page, matching the system windows.",
   "content_scripts": [
     {

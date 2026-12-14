@@ -9,6 +9,7 @@ A finger-sized scrollbar for Chromium browsers (Brave, Chrome, Edge), built for 
 - Arrow buttons step the page up/down.
 - Works on normal pages and on inner-panel scrollers (chat apps), including reversed (`column-reverse`) chat layouts.
 - The strip stops short of the bottom of the screen so it never covers chat input buttons.
+- A gutter is reserved on the scroller, so the strip never covers readable text — even in a resized/narrow window.
 - Swipe-to-scroll and pinch-zoom on the page itself are untouched.
 
 ## Why

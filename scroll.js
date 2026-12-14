@@ -1,7 +1,9 @@
-// Deviant Pink Scrollbars v2.0 — custom overlay scrollbar.
+// Deviant Pink Scrollbars v2.6 — custom overlay scrollbar.
 // Native scrollbar touch-drag in Brave/Linux flickers and snaps back.
 // We hide the native bar and draw our own 50px pink track/thumb/arrows,
 // driven by pointer events at HALF native drag speed (Sonja: readable).
+// v2.6: reserve a gutter on the scroller so the strip never covers text
+// (resized-window chat words were cut off under the overlay).
 (function () {
   "use strict";
   if (window.__deviantScrollbar) return;
@@ -9,6 +11,27 @@
 
   var W = 50, ARROW = 50, SPEED = 0.5;
   var scroller = null, drag = null;
+  var reservedEl = null, reservedOrig = null;
+
+  function releaseGutter() {
+    if (!reservedEl) return;
+    reservedEl.style.paddingRight = reservedOrig.paddingRight;
+    reservedEl.style.boxSizing = reservedOrig.boxSizing;
+    reservedEl = null; reservedOrig = null;
+  }
+  function reserveGutter(el) {
+    if (!el || el === reservedEl) return;
+    releaseGutter();
+    var cs = getComputedStyle(el);
+    var origPad = parseFloat(cs.paddingRight) || 0;
+    reservedOrig = {
+      paddingRight: el.style.paddingRight,
+      boxSizing: el.style.boxSizing
+    };
+    reservedEl = el;
+    el.style.boxSizing = "border-box";
+    el.style.paddingRight = Math.max(origPad, W + 4) + "px";
+  }
 
   var root = document.createElement("div");
   root.id = "deviant-pink-scrollbar";
@@ -74,7 +97,8 @@
   function sync() {
     if (!scroller) return;
     var m = metrics();
-    if (m.max <= 0) { root.style.display = "none"; return; }
+    if (m.max <= 0) { root.style.display = "none"; releaseGutter(); return; }
+    reserveGutter(scroller);
     root.style.display = "block";
     var frac = inverted() ? 1 - Math.abs(scroller.scrollTop) / m.max
                           : scroller.scrollTop / m.max;
