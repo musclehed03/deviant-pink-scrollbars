@@ -196,7 +196,7 @@ function bindTooltips() {
       var r = el.getBoundingClientRect();
       tip.style.left = Math.max(8, Math.min(r.left, window.innerWidth - 356)) + "px";
       tip.style.top = (r.bottom + 10) + "px";
-    }, 500);
+    }, 350);
   }
   document.querySelectorAll("[data-tip]").forEach(function (el) {
     el.addEventListener("mouseenter", function () { show(el); });
