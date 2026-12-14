@@ -10,7 +10,7 @@ A finger-sized scrollbar for Chromium browsers (Brave, Chrome, Edge), built for 
 - Works on normal pages and on inner-panel scrollers (chat apps), including reversed (`column-reverse`) chat layouts.
 - The strip stops short of the bottom of the screen so it never covers chat input buttons.
 - A gutter is reserved on the scroller, so the strip never covers readable text — even in a resized/narrow window.
-- A horizontal twin appears along the bottom only when content overflows sideways (resized/narrow windows), with the same gutter rule so it never covers text.
+- A horizontal twin appears along the bottom only when content overflows sideways (resized/narrow windows), with the same gutter rule so it never covers text. **The horizontal bar exists because of Day** — Sonja's girlfriend, who was trying to scroll a movie cast list on the Toshiba and asked where the bottom scrollbar was. She doesn't speak "computer language" (her words), but she knows how to use a UI when the parts are there — and they weren't. You never know where your inspiration will lie. ❤️
 - Swipe-to-scroll and pinch-zoom on the page itself are untouched.
 
 ## Settings (Sensory Suite)
