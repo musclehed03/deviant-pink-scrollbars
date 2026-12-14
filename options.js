@@ -388,6 +388,23 @@ function bindErrors() {
       $("error-count").textContent = "Copy failed — select the list and copy it manually.";
     });
   });
+  // Support-the-dev, by choice only: open a pre-filled GitHub issue form.
+  // Nothing is transmitted by the extension; the user reviews and submits.
+  $("report-error").addEventListener("click", function () {
+    var body = "What happened:\n\n\nWhat I expected:\n\n\n" +
+      "Settings: bar " + settings.width + "px, palette " + settings.palette +
+      ", drag speed " + settings.speed + "\n\n" +
+      "Recorded errors (paste from Copy errors if you want them included):\n";
+    window.open("https://github.com/musclehed03/deviant-pink-scrollbars/issues/new" +
+      "?title=" + encodeURIComponent("Bug report") +
+      "&body=" + encodeURIComponent(body), "_blank");
+  });
+  $("suggest").addEventListener("click", function () {
+    var body = "What would help:\n\n\nWho it helps / when:\n\n";
+    window.open("https://github.com/musclehed03/deviant-pink-scrollbars/issues/new" +
+      "?title=" + encodeURIComponent("Suggestion") +
+      "&body=" + encodeURIComponent(body), "_blank");
+  });
   $("clear-errors").addEventListener("click", function () {
     chrome.storage.local.set({ errorLog: [] }, loadErrors);
   });

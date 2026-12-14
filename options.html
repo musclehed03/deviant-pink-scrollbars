@@ -161,11 +161,30 @@
 
   <section aria-labelledby="incognito-h">
     <h2 id="incognito-h">Incognito</h2>
-    <p class="note">This extension can run in incognito windows, but only if you select it —
-      browsers never let an extension turn that on by itself. Open
-      <strong>chrome://extensions</strong>, find Deviant Pink Scrollbars, choose
-      <strong>Details</strong>, and turn on <strong>Allow in Incognito</strong>.
-      Settings apply there too. Errors are never recorded from incognito pages.</p>
+    <p class="note">This extension can run in incognito/private windows, but only if you
+      select it — browsers never let an extension turn that on by itself, and there is
+      no button for it on this page. The switch lives in your browser:</p>
+    <p class="note"><strong>Brave:</strong> brave://extensions → Deviant Pink Scrollbars →
+      <strong>Details</strong> → <strong>Allow in Private</strong>.<br>
+      <strong>Chrome:</strong> chrome://extensions → Details → <strong>Allow in Incognito</strong>.<br>
+      <strong>Edge:</strong> edge://extensions → Details → <strong>Allow in InPrivate</strong>.<br>
+      <strong>Firefox:</strong> about:addons → Deviant Pink Scrollbars → <strong>Run in Private Windows: Allow</strong>.</p>
+    <p class="note">Settings apply there too. Errors are never recorded from private pages.</p>
+  </section>
+
+  <section aria-labelledby="support-h">
+    <h2 id="support-h">Support the dev — free, by choice</h2>
+    <p class="note">This extension is free and collects nothing. If you'd like to help,
+      you can — entirely by choice, nothing is sent unless you press a button and
+      finish the form yourself:</p>
+    <div class="buttons">
+      <button type="button" id="report-error" data-tip="Open a pre-filled bug report. Nothing sends until you submit it there.">Report an error (free)</button>
+      <button type="button" id="suggest" data-tip="Open a pre-filled suggestion form. Nothing sends until you submit it there.">Suggest a feature (free)</button>
+    </div>
+    <p class="note">Reporting an error attaches only what you paste — use
+      <strong>Copy errors</strong> below first if you want the recorded list included.
+      Donations may come later; for now, a good bug report or suggestion is the
+      best support there is. ❤️</p>
   </section>
 
   <section aria-labelledby="errors-h">
