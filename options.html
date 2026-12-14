@@ -130,9 +130,25 @@
         placeholder="example.com&#10;bank.example.org"
         data-tip="Typing a site here will turn the pink bars off on that site and bring its normal bars back. One site per line."></textarea>
     </div>
-    <div class="preview" aria-hidden="true">
-      <div class="preview-label">Preview</div>
-      <div id="preview-track"><div id="preview-thumb"></div></div>
+    <div class="preview">
+      <div class="preview-label">Try it here — no need to leave this page</div>
+      <p class="note">This test box uses your settings at actual size, on the side
+        you picked. Drag the thumbs, tap the arrows, check your grip and speed —
+        change any setting above and the test box changes with it, right here.</p>
+      <div id="test-box">
+        <div id="test-content" tabindex="0" aria-label="Scrollbar test area. Drag the pink thumbs or use arrow keys."></div>
+        <div id="test-vbar" class="test-bar" hidden>
+          <button type="button" class="test-arrow" id="test-v-up" aria-label="Test scroll up">▲</button>
+          <div class="test-track" id="test-v-track"><div class="test-thumb" id="test-v-thumb"></div></div>
+          <button type="button" class="test-arrow" id="test-v-down" aria-label="Test scroll down">▼</button>
+        </div>
+        <div id="test-hbar" class="test-bar" hidden>
+          <button type="button" class="test-arrow" id="test-h-left" aria-label="Test scroll left">◀</button>
+          <div class="test-track" id="test-h-track"><div class="test-thumb" id="test-h-thumb"></div></div>
+          <button type="button" class="test-arrow" id="test-h-right" aria-label="Test scroll right">▶</button>
+        </div>
+      </div>
+      <p class="note" id="test-readout" role="status"></p>
     </div>
     <div class="buttons">
       <button type="button" id="reset" data-tip="Back to 50px Deviant Pink, half speed, everything on.">Reset to defaults</button>

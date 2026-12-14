@@ -78,18 +78,147 @@ function render() {
   if (document.activeElement !== $("pausedSites")) {
     $("pausedSites").value = (settings.pausedSites || []).join("\n");
   }
-  var track = $("preview-track"), thumbEl = $("preview-thumb");
-  track.style.height = settings.width + "px";
-  thumbEl.style.height = (settings.width - 8) + "px";
-  thumbEl.style.background = settings.palette === "custom"
-    ? settings.customColor
-    : (PALETTES[settings.palette] || PALETTES.pink);
   $("customColor").value = settings.customColor;
   if (document.activeElement !== $("customColorHex")) {
     $("customColorHex").value = settings.customColor.toUpperCase();
   }
   $("custom-color-row").style.opacity = settings.palette === "custom" ? "1" : "0.45";
-  track.style.opacity = settings.enabled ? "1" : "0.35";
+  renderTest();
+}
+
+// ---- Usable test area (minimal menu re-entries SOP) ----
+// Actual-size vertical + horizontal bars at the chosen edges, draggable
+// thumbs at the chosen drag speed, arrows at the chosen step. Every
+// setting change re-renders it in place — try, tweak, try again, no
+// leaving settings and coming back.
+var testPos = { v: 0, h: 0 }; // 0..1 fraction scrolled
+function thumbColor() {
+  return settings.palette === "custom"
+    ? settings.customColor
+    : (PALETTES[settings.palette] || PALETTES.pink);
+}
+function renderTest() {
+  var box = $("test-box"), content = $("test-content");
+  if (!box) return;
+  var W = Number(settings.width);
+  var showV = settings.enabled && settings.vertical;
+  var showH = settings.enabled && settings.horizontal;
+  var vbar = $("test-vbar"), hbar = $("test-hbar");
+  vbar.hidden = !showV; hbar.hidden = !showH;
+  // Reserve gutters so bars never cover the test text (no-cover).
+  content.style.paddingRight = (showV && settings.position === "right" ? W + 18 : 18) + "px";
+  content.style.paddingLeft = (showV && settings.position === "left" ? W + 18 : 18) + "px";
+  content.style.paddingBottom = (showH && settings.hPosition === "bottom" ? W + 14 : 14) + "px";
+  content.style.paddingTop = (showH && settings.hPosition === "top" ? W + 14 : 14) + "px";
+  if (showV) {
+    vbar.style.width = W + "px";
+    vbar.style.left = settings.position === "left" ? "0" : "auto";
+    vbar.style.right = settings.position === "right" ? "0" : "auto";
+    vbar.style.bottom = showH && settings.hPosition === "bottom" ? W + "px" : "0";
+    vbar.style.top = showH && settings.hPosition === "top" ? W + "px" : "0";
+  }
+  if (showH) {
+    hbar.style.height = W + "px";
+    hbar.style.bottom = settings.hPosition === "bottom" ? "0" : "auto";
+    hbar.style.top = settings.hPosition === "top" ? "0" : "auto";
+    hbar.style.right = showV && settings.position === "right" ? W + "px" : "0";
+    hbar.style.left = showV && settings.position === "left" ? W + "px" : "0";
+  }
+  ["test-v-up", "test-v-down", "test-h-left", "test-h-right"].forEach(function (id) {
+    var a = $(id);
+    a.style.display = settings.arrows ? "" : "none";
+    a.style.width = W + "px"; a.style.height = W + "px";
+  });
+  layoutTestThumbs();
+  // Scroll the fake page to match.
+  var maxV = Math.max(0, content.scrollHeight - content.clientHeight);
+  var maxH = Math.max(0, content.scrollWidth - content.clientWidth);
+  content.scrollTop = testPos.v * maxV;
+  content.scrollLeft = testPos.h * maxH;
+  $("test-readout").textContent =
+    "Test position: down " + Math.round(testPos.v * 100) + "%, across " +
+    Math.round(testPos.h * 100) + "% · bar " + W + "px · drag speed " +
+    speedLabel(Number(settings.speed)).toLowerCase() + ".";
+}
+function layoutTestThumbs() {
+  var content = $("test-content");
+  var vTrack = $("test-v-track"), hTrack = $("test-h-track");
+  var vThumb = $("test-v-thumb"), hThumb = $("test-h-thumb");
+  var W = Number(settings.width), minT = Number(settings.minThumb);
+  if (!$("test-vbar").hidden && vTrack.clientHeight) {
+    var vLen = Math.max(minT, vTrack.clientHeight *
+      Math.min(1, content.clientHeight / Math.max(1, content.scrollHeight)));
+    vThumb.style.width = (W - 8) + "px"; vThumb.style.left = "4px";
+    vThumb.style.height = vLen + "px";
+    vThumb.style.top = (testPos.v * (vTrack.clientHeight - vLen)) + "px";
+    vThumb.style.background = thumbColor();
+  }
+  if (!$("test-hbar").hidden && hTrack.clientWidth) {
+    var hLen = Math.max(minT, hTrack.clientWidth *
+      Math.min(1, content.clientWidth / Math.max(1, content.scrollWidth)));
+    hThumb.style.height = (W - 8) + "px"; hThumb.style.top = "4px";
+    hThumb.style.width = hLen + "px";
+    hThumb.style.left = (testPos.h * (hTrack.clientWidth - hLen)) + "px";
+    hThumb.style.background = thumbColor();
+  }
+}
+function bindTest() {
+  var content = $("test-content");
+  var lines = [];
+  for (var i = 1; i <= 40; i++) {
+    lines.push("Line " + i + " — drag the pink thumb, tap an arrow, feel the speed. " +
+      "This line runs wide on purpose so the sideways bar has somewhere to go → → →");
+  }
+  content.textContent = "";
+  lines.forEach(function (t) {
+    var d = document.createElement("div"); d.textContent = t; content.appendChild(d);
+  });
+  function drag(thumbId, trackId, axis) {
+    var thumb = $(thumbId), track = $(trackId), start = null;
+    thumb.addEventListener("pointerdown", function (e) {
+      start = { x: e.clientX, y: e.clientY, v: testPos.v, h: testPos.h };
+      thumb.setPointerCapture(e.pointerId);
+      e.preventDefault();
+    });
+    thumb.addEventListener("pointermove", function (e) {
+      if (!start) return;
+      var range = axis === "v"
+        ? track.clientHeight - thumb.offsetHeight
+        : track.clientWidth - thumb.offsetWidth;
+      if (range <= 0) return;
+      var delta = (axis === "v" ? e.clientY - start.y : e.clientX - start.x);
+      var frac = (axis === "v" ? start.v : start.h) +
+        (delta * Number(settings.speed) * 2) / range;
+      testPos[axis] = Math.max(0, Math.min(1, frac));
+      renderTest();
+    });
+    ["pointerup", "pointercancel"].forEach(function (ev) {
+      thumb.addEventListener(ev, function () { start = null; });
+    });
+  }
+  drag("test-v-thumb", "test-v-track", "v");
+  drag("test-h-thumb", "test-h-track", "h");
+  function step(axis, dir) {
+    var content2 = $("test-content");
+    var max = axis === "v"
+      ? content2.scrollHeight - content2.clientHeight
+      : content2.scrollWidth - content2.clientWidth;
+    if (max <= 0) return;
+    testPos[axis] = Math.max(0, Math.min(1,
+      testPos[axis] + dir * Number(settings.arrowStep) / max));
+    renderTest();
+  }
+  $("test-v-up").addEventListener("click", function () { step("v", -1); });
+  $("test-v-down").addEventListener("click", function () { step("v", 1); });
+  $("test-h-left").addEventListener("click", function () { step("h", -1); });
+  $("test-h-right").addEventListener("click", function () { step("h", 1); });
+  content.addEventListener("keydown", function (e) {
+    if (e.key === "ArrowDown") { step("v", 1); e.preventDefault(); }
+    if (e.key === "ArrowUp") { step("v", -1); e.preventDefault(); }
+    if (e.key === "ArrowRight") { step("h", 1); e.preventDefault(); }
+    if (e.key === "ArrowLeft") { step("h", -1); e.preventDefault(); }
+  });
+  window.addEventListener("resize", renderTest);
 }
 
 function save() {
@@ -273,6 +402,6 @@ document.addEventListener("DOMContentLoaded", function () {
   } catch (e) { /* version label is decorative */ }
   chrome.storage.sync.get(DEFAULTS, function (data) {
     settings = Object.assign({}, DEFAULTS, data);
-    addExplanations(); render(); bind(); bindTooltips(); bindErrors(); loadErrors();
+    addExplanations(); bindTest(); render(); bind(); bindTooltips(); bindErrors(); loadErrors();
   });
 });

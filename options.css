@@ -40,14 +40,29 @@ select {
 }
 :focus-visible { outline: 4px solid #00e5ff; outline-offset: 3px; }
 .preview { margin: 22px 0 4px; }
-.preview-label { font-weight: 600; margin-bottom: 8px; }
-#preview-track {
-  height: 50px; background: #1a1a1a; border: 1px solid #444450;
-  border-radius: 10px; position: relative;
+.preview-label { font-weight: 600; font-size: 21px; margin-bottom: 8px; }
+/* Usable test area: actual-size bars at the chosen edges, draggable thumbs,
+   tappable arrows — try dexterity/speed without leaving settings. */
+#test-box {
+  position: relative; height: 340px; border: 3px solid #444450;
+  border-radius: 12px; background: #141418; overflow: hidden;
 }
-#preview-thumb {
-  position: absolute; left: 90px; top: 4px; width: 240px; height: 42px;
-  background: #d6336c; border-radius: 10px;
+#test-content {
+  position: absolute; inset: 0; overflow: hidden; padding: 14px 18px;
+  font-size: 19px; line-height: 1.9; white-space: nowrap; color: #e8e8e8;
+}
+.test-bar { position: absolute; display: flex; background: #1a1a1a; z-index: 2; }
+#test-vbar { top: 0; bottom: 0; flex-direction: column; }
+#test-hbar { left: 0; flex-direction: row; }
+.test-track { position: relative; flex: 1; }
+.test-thumb {
+  position: absolute; background: #d6336c; border-radius: 10px;
+  touch-action: none; cursor: grab;
+}
+.test-thumb:active { cursor: grabbing; }
+.test-arrow {
+  border: 0; border-radius: 0; background: #2a2a2a; color: #ffffff;
+  font-size: 20px; padding: 0; min-height: 0; flex: none;
 }
 .saved { min-height: 28px; color: #9be7c4; font-weight: 600; }
 #error-list {
