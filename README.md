@@ -60,3 +60,10 @@ MIT
 
 ---
 By **Sonja Kelley** · [Dollhouse Deviants](https://dollhousedeviants.com)
+
+## Uniform UX: system windows too
+
+Want the same big pink bars in your file manager and every system window,
+not just the browser? The [`system/`](system/) folder has a one-command
+Linux installer (GTK 3/4: Mint, Ubuntu, Debian, Fedora, Arch) with backup
+and uninstall. Extension + system theme = one uniform scrollbar everywhere.
