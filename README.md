@@ -1,7 +1,3 @@
-[![Title card](title-card.png)](https://github.com/musclehed03)
-
-[github.com/musclehed03](https://github.com/musclehed03) · [dollhousedeviants.com](https://dollhousedeviants.com)
-
 # Deviant Pink Scrollbars
 
 A finger-sized scrollbar for Chromium browsers (Brave, Chrome, Edge), built for touchscreens where the native scrollbar is too thin to grab, drags too fast to read, flickers, or snaps the wrong way at the edges.
@@ -14,7 +10,31 @@ A finger-sized scrollbar for Chromium browsers (Brave, Chrome, Edge), built for 
 - Works on normal pages and on inner-panel scrollers (chat apps), including reversed (`column-reverse`) chat layouts.
 - The strip stops short of the bottom of the screen so it never covers chat input buttons.
 - A gutter is reserved on the scroller, so the strip never covers readable text — even in a resized/narrow window.
+- A horizontal twin appears along the bottom only when content overflows sideways (resized/narrow windows), with the same gutter rule so it never covers text.
 - Swipe-to-scroll and pinch-zoom on the page itself are untouched.
+
+## Settings (Sensory Suite)
+
+Open the extension's options page (browser extensions page → Deviant Pink
+Scrollbars → Details → Extension options) for Dollhouse Deviants Sensory
+Suite controls: master/vertical/horizontal/arrows on-off (off restores the
+native bar), width 24–64px, drag speed, typed color-blind palettes
+(deuteranomaly, protanomaly, deuteranopia, protanopia, tritanomaly,
+tritanopia, achromatopsia/monochromacy) plus grayscale and high contrast,
+fast tooltips with a global off switch, vertical bar right/left edge,
+horizontal bar bottom/top edge, auto-hide when idle, arrow step size,
+minimum thumb length, per-site pause list (native bars return there),
+scroll direction Auto (right-to-left pages get a mirrored horizontal bar)
+/ Normal / Opposite (natural scrolling), export/import settings, and
+reset to defaults. Changes apply
+to open pages immediately.
+
+The options page also shows a local-only error log: if the scrollbar itself
+errors, it's noted on your device (never sent anywhere, never recorded from
+incognito) so you can copy it into a bug report.
+
+Incognito: turn on "Allow in Incognito" in the extension's Details if you
+want the bars there too — browsers leave that choice to you.
 
 ## Why
 

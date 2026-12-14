@@ -1,19 +1,19 @@
 {
   "manifest_version": 3,
   "name": "Deviant Pink Scrollbars",
-  "version": "2.6",
+  "version": "2.7",
   "description": "Finger-sized pink scrollbars with big arrow buttons on every web page, matching the system windows.",
+  "permissions": ["storage"],
+  "incognito": "spanning",
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  },
   "content_scripts": [
     {
-      "matches": [
-        "<all_urls>"
-      ],
-      "css": [
-        "scroll.css"
-      ],
-      "js": [
-        "scroll.js"
-      ],
+      "matches": ["<all_urls>"],
+      "css": ["scroll.css"],
+      "js": ["scroll.js"],
       "run_at": "document_start",
       "all_frames": true
     }

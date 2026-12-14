@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deviant Pink Scrollbars — Settings</title>
+<link rel="stylesheet" href="options.css">
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon128.png" alt="" width="64" height="64">
+    <div>
+      <h1>Deviant Pink Scrollbars</h1>
+      <p class="sub">Dollhouse Deviants™ Sensory Suite controls · version <span id="version">2.7</span></p>
+    </div>
+  </header>
+
+  <section aria-labelledby="suite-h">
+    <h2 id="suite-h">Sensory Suite</h2>
+    <p class="note">Built for fingers, touchscreens, light sensitivity, color blindness,
+      and brains that can't take extra stimulation while reading. Changes save
+      automatically and apply to open pages right away.</p>
+
+    <div class="row">
+      <label for="enabled">Scrollbars on</label>
+      <input type="checkbox" id="enabled" data-tip="Master switch. Off gives every page its native scrollbar back.">
+    </div>
+    <div class="row">
+      <label for="vertical">Vertical bar (right edge)</label>
+      <input type="checkbox" id="vertical" data-tip="The up-down strip. Off restores the native vertical bar.">
+    </div>
+    <div class="row">
+      <label for="horizontal">Horizontal bar (bottom edge)</label>
+      <input type="checkbox" id="horizontal" data-tip="Appears only when a page overflows sideways, like a resized narrow window. Off restores the native horizontal bar.">
+    </div>
+    <div class="row">
+      <label for="arrows">Arrow buttons</label>
+      <input type="checkbox" id="arrows" data-tip="Big step buttons at each end of the strip.">
+    </div>
+    <div class="row">
+      <label for="tooltips">Tooltips on this page</label>
+      <input type="checkbox" id="tooltips" data-tip="Quick plain-language tips when you hover or tab to a control.">
+    </div>
+
+    <div class="row col">
+      <label for="width">Scrollbar width: <output id="width-out" for="width">50px</output></label>
+      <input type="range" id="width" min="24" max="64" step="1" value="50"
+             data-tip="Finger-sized by default. Wider is easier to grab; narrower leaves more page.">
+    </div>
+    <div class="row col">
+      <label for="speed">Drag speed: <output id="speed-out" for="speed">half speed</output></label>
+      <input type="range" id="speed" min="0.25" max="1" step="0.05" value="0.5"
+             data-tip="How fast the page moves while you drag the thumb. Slower stays readable on long pages.">
+    </div>
+
+    <div class="row col">
+      <label for="palette">Color palette</label>
+      <select id="palette" data-tip="Typed palettes per color-blind type, plus grayscale. The thumb and track stay distinguishable by brightness, never by color alone.">
+        <option value="pink">Deviant Pink (default)</option>
+        <option value="cyan">Cyan</option>
+        <option value="white">White / high contrast</option>
+        <option value="grayscale">Grayscale</option>
+        <optgroup label="Color-blind support">
+          <option value="deuteranomaly">Deuteranomaly (green-weak)</option>
+          <option value="protanomaly">Protanomaly (red-weak)</option>
+          <option value="deuteranopia">Deuteranopia (green-blind)</option>
+          <option value="protanopia">Protanopia (red-blind)</option>
+          <option value="tritanomaly">Tritanomaly (blue-weak)</option>
+          <option value="tritanopia">Tritanopia (blue-blind)</option>
+          <option value="achromatopsia">Achromatopsia / monochromacy (no color)</option>
+        </optgroup>
+      </select>
+    </div>
+
+
+    <div class="row">
+      <label for="autoHide">Auto-hide when idle</label>
+      <input type="checkbox" id="autoHide" data-tip="Focus mode: strips fade out after 3 idle seconds and return on scroll or hover. Never hides mid-drag.">
+    </div>
+    <div class="row col">
+      <label for="position">Vertical bar position</label>
+      <select id="position" data-tip="Right edge is standard. Left edge suits left-handed use or pages with controls on the right.">
+        <option value="right">Right edge</option>
+        <option value="left">Left edge</option>
+      </select>
+    </div>
+    <div class="row col">
+      <label for="hPosition">Horizontal bar position</label>
+      <select id="hPosition" data-tip="Bottom edge is standard. Top edge keeps it clear of chat boxes and players at the bottom.">
+        <option value="bottom">Bottom edge</option>
+        <option value="top">Top edge</option>
+      </select>
+    </div>
+    <div class="row col">
+      <label for="scrollDirection">Scroll direction</label>
+      <select id="scrollDirection" data-tip="Auto follows the page: right-to-left pages (Arabic, Hebrew, Urdu) get a mirrored horizontal bar. Opposite reverses drag and arrows, like natural scrolling.">
+        <option value="auto">Auto — follow page direction (RTL aware)</option>
+        <option value="normal">Normal</option>
+        <option value="opposite">Opposite (natural scrolling)</option>
+      </select>
+    </div>
+    <div class="row col">
+      <label for="arrowStep">Arrow button step</label>
+      <select id="arrowStep" data-tip="How far one arrow tap jumps.">
+        <option value="60">Small jump</option>
+        <option value="120">Medium jump (default)</option>
+        <option value="240">Large jump</option>
+      </select>
+    </div>
+    <div class="row col">
+      <label for="minThumb">Minimum thumb length: <output id="minThumb-out" for="minThumb">56px</output></label>
+      <input type="range" id="minThumb" min="40" max="96" step="4" value="56"
+             data-tip="On very long pages the thumb shrinks. This floor keeps it grabbable.">
+    </div>
+    <div class="row col">
+      <label for="pausedSites">Paused sites (one per line)</label>
+      <textarea id="pausedSites" rows="4" spellcheck="false"
+        placeholder="example.com&#10;bank.example.org"
+        data-tip="On these sites the pink bars stay off and the native scrollbars return. Subdomains are included."></textarea>
+    </div>
+    <div class="preview" aria-hidden="true">
+      <div class="preview-label">Preview</div>
+      <div id="preview-track"><div id="preview-thumb"></div></div>
+    </div>
+    <div class="buttons">
+      <button type="button" id="reset" data-tip="Back to 50px Deviant Pink, half speed, everything on.">Reset to defaults</button>
+      <button type="button" id="export" data-tip="Download your settings as a file you can keep or share.">Export settings</button>
+      <button type="button" id="import" data-tip="Load settings from a file you exported earlier.">Import settings</button>
+      <input type="file" id="import-file" accept="application/json" hidden>
+    </div>
+    <p class="saved" id="saved" role="status"></p>
+  </section>
+
+  <section aria-labelledby="incognito-h">
+    <h2 id="incognito-h">Incognito</h2>
+    <p class="note">This extension can run in incognito windows, but only if you select it —
+      browsers never let an extension turn that on by itself. Open
+      <strong>chrome://extensions</strong>, find Deviant Pink Scrollbars, choose
+      <strong>Details</strong>, and turn on <strong>Allow in Incognito</strong>.
+      Settings apply there too. Errors are never recorded from incognito pages.</p>
+  </section>
+
+  <section aria-labelledby="errors-h">
+    <h2 id="errors-h">Errors gathered</h2>
+    <p class="note">If the scrollbar itself hits an error, it's noted here on this device only —
+      never sent anywhere. Copy the list into a bug report if something looks wrong.</p>
+    <p id="error-count" role="status">No errors recorded.</p>
+    <pre id="error-list" tabindex="0" aria-label="Recorded errors"></pre>
+    <div class="buttons">
+      <button type="button" id="copy-errors" data-tip="Copy the error list so you can paste it into a bug report.">Copy errors</button>
+      <button type="button" id="clear-errors" data-tip="Delete the recorded errors from this device.">Clear errors</button>
+    </div>
+  </section>
+
+  <footer>
+    <p>Built by Sonja Kelley · Dollhouse Deviants · Open source (MIT):
+      <a href="https://github.com/musclehed03/deviant-pink-scrollbars">github.com/musclehed03/deviant-pink-scrollbars</a>
+      · <a href="https://dollhousedeviants.com">dollhousedeviants.com</a></p>
+    <p>No data collected. Settings stay in your browser (and sync with your browser
+      account if you use sync). Errors stay on this device.</p>
+  </footer>
+</main>
+<div id="tip" role="tooltip" hidden></div>
+<script src="options.js"></script>
+</body>
+</html>

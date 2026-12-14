@@ -1,0 +1,70 @@
+/* Deviant Pink Scrollbars options — Sensory Suite controls.
+   Finger-sized targets, large text, meaning never by color alone. */
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: #0d0d10; color: #f2f2f2;
+  font: 19px/1.5 system-ui, sans-serif;
+}
+main { max-width: 760px; margin: 0 auto; padding: 28px 22px 48px; }
+header { display: flex; gap: 18px; align-items: center; margin-bottom: 8px; }
+header img { border-radius: 14px; }
+h1 { font-size: 30px; margin: 0; color: #ff1e89; }
+.sub { margin: 2px 0 0; color: #cfcfcf; }
+h2 { font-size: 23px; margin: 34px 0 6px; color: #ffffff;
+     border-bottom: 3px solid #d6336c; padding-bottom: 6px; }
+.note { color: #d8d8d8; margin: 8px 0 18px; }
+.row {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 20px; min-height: 64px; padding: 8px 4px;
+  border-bottom: 1px solid #2c2c33;
+}
+.row.col { flex-direction: column; align-items: stretch; gap: 8px; }
+label { font-weight: 600; cursor: pointer; }
+output { color: #ff8fbf; font-weight: 700; }
+input[type="checkbox"] {
+  width: 40px; height: 40px; min-width: 40px; accent-color: #d6336c; cursor: pointer;
+}
+input[type="range"] { width: 100%; height: 48px; accent-color: #d6336c; cursor: pointer; }
+select {
+  min-height: 56px; font-size: 19px; padding: 8px 12px; width: 100%;
+  background: #1a1a1f; color: #f2f2f2; border: 2px solid #555560; border-radius: 10px;
+}
+:focus-visible { outline: 4px solid #00e5ff; outline-offset: 3px; }
+.preview { margin: 22px 0 4px; }
+.preview-label { font-weight: 600; margin-bottom: 8px; }
+#preview-track {
+  height: 50px; background: #1a1a1a; border: 1px solid #444450;
+  border-radius: 10px; position: relative;
+}
+#preview-thumb {
+  position: absolute; left: 90px; top: 4px; width: 240px; height: 42px;
+  background: #d6336c; border-radius: 10px;
+}
+.saved { min-height: 28px; color: #9be7c4; font-weight: 600; }
+#error-list {
+  background: #141418; border: 2px solid #3a3a44; border-radius: 10px;
+  padding: 14px; min-height: 72px; max-height: 320px; overflow: auto;
+  white-space: pre-wrap; word-break: break-word; font-size: 16px;
+}
+.buttons { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
+button {
+  min-height: 56px; padding: 10px 26px; font-size: 19px; font-weight: 700;
+  background: #2a2a2a; color: #ffffff; border: 3px solid #d6336c;
+  border-radius: 12px; cursor: pointer;
+}
+button:hover { background: #3a3a3a; }
+footer { margin-top: 40px; color: #c9c9c9; font-size: 17px; }
+a { color: #ff8fbf; }
+#tip {
+  position: fixed; z-index: 10; max-width: 340px; padding: 10px 14px;
+  background: #ffffff; color: #111111; border: 3px solid #d6336c;
+  border-radius: 10px; font-size: 17px; font-weight: 600; pointer-events: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}
+
+textarea {
+  min-height: 110px; font-size: 18px; padding: 10px 12px; width: 100%;
+  background: #1a1a1f; color: #f2f2f2; border: 2px solid #555560; border-radius: 10px;
+}

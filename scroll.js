@@ -1,81 +1,265 @@
-// Deviant Pink Scrollbars v2.6 — custom overlay scrollbar.
+// Deviant Pink Scrollbars v2.7 — custom overlay scrollbars.
 // Native scrollbar touch-drag in Brave/Linux flickers and snaps back.
-// We hide the native bar and draw our own 50px pink track/thumb/arrows,
-// driven by pointer events at HALF native drag speed (Sonja: readable).
+// We hide the native bars and draw our own finger-sized pink track/thumb/
+// arrows, driven by pointer events at HALF native drag speed by default
+// (Sonja: readable). Settings live in the extension options page
+// (Deviant Accessibility Suite controls) and apply live.
 // v2.6: reserve a gutter on the scroller so the strip never covers text
 // (resized-window chat words were cut off under the overlay).
+// v2.7: horizontal twin along the bottom, shown only when content actually
+// overflows sideways; options page with accessibility controls; local-only
+// error gathering (never sent anywhere, skipped in incognito).
 (function () {
   "use strict";
   if (window.__deviantScrollbar) return;
   window.__deviantScrollbar = true;
 
-  var W = 50, ARROW = 50, SPEED = 0.5;
-  var scroller = null, drag = null;
-  var reservedEl = null, reservedOrig = null;
+  // Keep defaults + palettes in sync with options.js.
+  var DEFAULTS = {
+    enabled: true, vertical: true, horizontal: true, arrows: true,
+    width: 50, speed: 0.5, palette: "pink", tooltips: true,
+    position: "right", hPosition: "bottom", autoHide: false,
+    arrowStep: 120, minThumb: 56, pausedSites: [], scrollDirection: "auto"
+  };
+  var PALETTES = {
+    pink:           { thumb: "#d6336c", track: "#1a1a1a", arrowBg: "#2a2a2a", arrowFg: "#ffffff" },
+    cyan:           { thumb: "#00c2dc", track: "#10222a", arrowBg: "#1a3038", arrowFg: "#ffffff" },
+    white:          { thumb: "#f8f8ff", track: "#222222", arrowBg: "#333333", arrowFg: "#ffffff" },
+    grayscale:      { thumb: "#e8e8e8", track: "#111111", arrowBg: "#2a2a2a", arrowFg: "#ffffff" },
+    deuteranomaly:  { thumb: "#0072b2", track: "#10181f", arrowBg: "#1c2833", arrowFg: "#ffffff" },
+    protanomaly:    { thumb: "#0072b2", track: "#10181f", arrowBg: "#1c2833", arrowFg: "#ffffff" },
+    deuteranopia:   { thumb: "#56b4e9", track: "#0d141b", arrowBg: "#1c2833", arrowFg: "#ffffff" },
+    protanopia:     { thumb: "#56b4e9", track: "#0d141b", arrowBg: "#1c2833", arrowFg: "#ffffff" },
+    tritanomaly:    { thumb: "#d55e00", track: "#1f140d", arrowBg: "#33241a", arrowFg: "#ffffff" },
+    tritanopia:     { thumb: "#e69f00", track: "#1f180d", arrowBg: "#332a1a", arrowFg: "#ffffff" },
+    achromatopsia:  { thumb: "#ffffff", track: "#000000", arrowBg: "#222222", arrowFg: "#ffffff" }
+  };
+  var settings = Object.assign({}, DEFAULTS);
+  var W = settings.width, ARROW = settings.width, SPEED = settings.speed;
 
-  function releaseGutter() {
-    if (!reservedEl) return;
-    reservedEl.style.paddingRight = reservedOrig.paddingRight;
-    reservedEl.style.boxSizing = reservedOrig.boxSizing;
-    reservedEl = null; reservedOrig = null;
+  // ---- local-only error gathering (options page shows/copies/clears) ----
+  var inIncognito = !!(window.chrome && chrome.extension && chrome.extension.inIncognitoContext);
+  function recordError(msg, src, line) {
+    if (inIncognito) return; // incognito stays incognito
+    try {
+      if (!window.chrome || !chrome.storage || !chrome.storage.local) return;
+      chrome.storage.local.get({ errorLog: [] }, function (data) {
+        if (chrome.runtime && chrome.runtime.lastError) return;
+        var log = Array.isArray(data.errorLog) ? data.errorLog : [];
+        var entry = {
+          t: new Date().toISOString(),
+          msg: String(msg || "unknown error").slice(0, 300),
+          src: String(src || "").slice(0, 200),
+          line: line || null,
+          page: location.hostname || location.protocol
+        };
+        var last = log[log.length - 1];
+        if (last && last.msg === entry.msg && last.src === entry.src) {
+          last.count = (last.count || 1) + 1; last.t = entry.t;
+        } else {
+          log.push(entry);
+        }
+        chrome.storage.local.set({ errorLog: log.slice(-50) });
+      });
+    } catch (e) { /* error gathering must never break the page */ }
   }
-  function reserveGutter(el) {
-    if (!el || el === reservedEl) return;
-    releaseGutter();
-    var cs = getComputedStyle(el);
-    var origPad = parseFloat(cs.paddingRight) || 0;
-    reservedOrig = {
-      paddingRight: el.style.paddingRight,
-      boxSizing: el.style.boxSizing
-    };
-    reservedEl = el;
+  window.addEventListener("error", function (e) {
+    // Only our own script's errors, not the page's.
+    if (e.filename && e.filename.indexOf("scroll.js") !== -1) {
+      recordError(e.message, e.filename, e.lineno);
+    }
+  });
+  window.addEventListener("unhandledrejection", function (e) {
+    var r = e.reason;
+    var stack = r && r.stack ? String(r.stack) : "";
+    if (stack.indexOf("scroll.js") !== -1) recordError(r && r.message, "scroll.js", null);
+  });
+
+  var scroller = null, drag = null;       // vertical
+  var hScroller = null, hDrag = null;     // horizontal
+  var reserved = {}; // padding property -> {el, pad, boxSizing}
+
+  function releaseGutter(prop) {
+    var r = reserved[prop];
+    if (!r) return;
+    r.el.style[prop] = r.pad;
+    r.el.style.boxSizing = r.boxSizing;
+    reserved[prop] = null;
+  }
+  function releaseAllGutters() {
+    Object.keys(reserved).forEach(releaseGutter);
+  }
+  function reserveGutter(prop, el) {
+    var cur = reserved[prop];
+    if (!el || (cur && cur.el === el)) return;
+    releaseGutter(prop);
+    var origPad = parseFloat(getComputedStyle(el)[prop]) || 0;
+    reserved[prop] = { el: el, pad: el.style[prop], boxSizing: el.style.boxSizing };
     el.style.boxSizing = "border-box";
-    el.style.paddingRight = Math.max(origPad, W + 4) + "px";
+    el.style[prop] = Math.max(origPad, W + 4) + "px";
+  }
+  function vGutterProp() { return settings.position === "left" ? "paddingLeft" : "paddingRight"; }
+  function hGutterProp() { return settings.hPosition === "top" ? "paddingTop" : "paddingBottom"; }
+
+  function sitePaused() {
+    var host = (location.hostname || "").toLowerCase();
+    if (!host || !Array.isArray(settings.pausedSites)) return false;
+    return settings.pausedSites.some(function (entry) {
+      var site = String(entry || "").trim().toLowerCase()
+        .replace(/^https?:\/\//, "").split("/")[0];
+      return site && (host === site || host.endsWith("." + site));
+    });
+  }
+  function effectiveEnabled() { return settings.enabled && !sitePaused(); }
+
+  // Auto-hide (Focus/Safe Motion): fade out when idle, back on scroll/hover.
+  var hideTimer = null, hovering = false;
+  function activity() {
+    root.style.opacity = "1"; hRoot.style.opacity = "1";
+    clearTimeout(hideTimer);
+    if (!settings.autoHide) return;
+    hideTimer = setTimeout(function () {
+      if (drag || hDrag || hovering) { activity(); return; }
+      root.style.opacity = "0"; hRoot.style.opacity = "0";
+    }, 3000);
   }
 
-  var root = document.createElement("div");
-  root.id = "deviant-pink-scrollbar";
-  root.style.cssText = [
-    "position:fixed", "top:0", "right:0", "width:" + W + "px", "height:calc(100% - 110px)",
-    "z-index:2147483647", "background:#1a1a1a", "touch-action:none",
-    "user-select:none", "-webkit-user-select:none", "display:none"
-  ].join(";");
-  var thumb = document.createElement("div");
-  thumb.style.cssText = [
-    "position:absolute", "left:4px", "width:" + (W - 8) + "px",
-    "background:#d6336c", "border-radius:10px", "min-height:56px"
-  ].join(";");
-  function arrow(top, glyph) {
+  function makeStrip(id) {
+    var el = document.createElement("div");
+    el.id = id;
+    el.style.cssText = [
+      "position:fixed", "z-index:2147483647", "touch-action:none",
+      "user-select:none", "-webkit-user-select:none", "display:none"
+    ].join(";");
+    return el;
+  }
+  function makeThumb() {
+    var el = document.createElement("div");
+    el.style.cssText = "position:absolute;border-radius:10px";
+    return el;
+  }
+  function makeArrow(glyph) {
     var a = document.createElement("div");
     a.textContent = glyph;
-    a.style.cssText = [
-      "position:absolute", "left:0", "width:" + W + "px", "height:" + ARROW + "px",
-      (top ? "top:0" : "bottom:0"), "background:#2a2a2a", "color:#fff",
-      "font-size:24px", "line-height:" + ARROW + "px", "text-align:center"
-    ].join(";");
+    a.style.cssText = "position:absolute;text-align:center";
     return a;
   }
-  var up = arrow(true, "\u25B2"), down = arrow(false, "\u25BC");
+  function blockTouch(el) {
+    // Keep page touch gestures (swipe/pinch) off the strip entirely.
+    ["touchstart", "touchmove"].forEach(function (type) {
+      el.addEventListener(type, function (e) { e.preventDefault(); e.stopPropagation(); },
+        { passive: false });
+    });
+  }
+
+  var root = makeStrip("deviant-pink-scrollbar");
+  var thumb = makeThumb();
+  var up = makeArrow("\u25B2"), down = makeArrow("\u25BC");
   root.appendChild(thumb); root.appendChild(up); root.appendChild(down);
 
-  function findScroller() {
+  var hRoot = makeStrip("deviant-pink-scrollbar-h");
+  var hThumb = makeThumb();
+  var left = makeArrow("\u25C0"), right = makeArrow("\u25B6");
+  hRoot.appendChild(hThumb); hRoot.appendChild(left); hRoot.appendChild(right);
+
+  // When a strip is turned off, give that axis its native bar back —
+  // scroll.css hides native bars in both axes unconditionally.
+  var restoreStyle = null;
+  function applyNativeRestore() {
+    var vOff = !effectiveEnabled() || !settings.vertical;
+    var hOff = !effectiveEnabled() || !settings.horizontal;
+    if (!vOff && !hOff) {
+      if (restoreStyle) { restoreStyle.remove(); restoreStyle = null; }
+      return;
+    }
+    var css = "";
+    if (vOff) css += "html::-webkit-scrollbar:vertical,body::-webkit-scrollbar:vertical," +
+      "*::-webkit-scrollbar:vertical{width:auto !important;display:block !important}";
+    if (hOff) css += "html::-webkit-scrollbar:horizontal,body::-webkit-scrollbar:horizontal," +
+      "*::-webkit-scrollbar:horizontal{height:auto !important;display:block !important}";
+    if (vOff && hOff) css += "html,body,*{scrollbar-width:auto !important}";
+    if (!restoreStyle) {
+      restoreStyle = document.createElement("style");
+      restoreStyle.id = "deviant-pink-scrollbar-restore";
+      (document.head || document.documentElement).appendChild(restoreStyle);
+    }
+    restoreStyle.textContent = css;
+  }
+
+  function applyLayout() {
+    var pal = PALETTES[settings.palette] || PALETTES.pink;
+    W = Math.min(64, Math.max(24, settings.width || 50));
+    ARROW = settings.arrows ? W : 0;
+    SPEED = Math.min(1, Math.max(0.1, settings.speed || 0.5));
+
+    root.style.top = "0";
+    root.style.right = settings.position === "left" ? "auto" : "0";
+    root.style.left = settings.position === "left" ? "0" : "auto";
+    root.style.width = W + "px";
+    root.style.height = "calc(100% - 110px)";
+    root.style.background = pal.track;
+    thumb.style.left = "4px";
+    thumb.style.width = (W - 8) + "px";
+    thumb.style.minHeight = "56px";
+    thumb.style.background = pal.thumb;
+
+    hRoot.style.left = settings.position === "left" ? W + "px" : "0";
+    hRoot.style.bottom = settings.hPosition === "top" ? "auto" : "0";
+    hRoot.style.top = settings.hPosition === "top" ? "0" : "auto";
+    hRoot.style.height = W + "px";
+    hRoot.style.width = "calc(100% - " + W + "px)";
+    hRoot.style.background = pal.track;
+    hThumb.style.top = "4px";
+    hThumb.style.height = (W - 8) + "px";
+    hThumb.style.minWidth = "56px";
+    hThumb.style.background = pal.thumb;
+
+    [[up, "left:0;top:0"], [down, "left:0;bottom:0"],
+     [left, "left:0;top:0"], [right, "right:0;top:0"]].forEach(function (pair) {
+      var a = pair[0];
+      a.style.cssText = "position:absolute;text-align:center;" + pair[1] +
+        ";width:" + W + "px;height:" + W + "px;line-height:" + W + "px" +
+        ";font-size:" + Math.round(W * 0.48) + "px" +
+        ";background:" + pal.arrowBg + ";color:" + pal.arrowFg +
+        ";display:" + (settings.arrows ? "block" : "none");
+    });
+
+    var fade = window.matchMedia &&
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches
+      ? "none" : "opacity 0.3s ease";
+    root.style.transition = fade; hRoot.style.transition = fade;
+    // Gutter size/place follows settings: re-reserve at the new size.
+    releaseAllGutters();
+    applyNativeRestore();
+    sync();
+    activity();
+  }
+
+  function findScrollers() {
     var doc = document.scrollingElement || document.documentElement;
-    // Pick the scroller with the most scrollable range (chat apps scroll an
-    // inner div, not the document).
-    var best = doc, bestRange = doc ? doc.scrollHeight - doc.clientHeight : 0;
+    var bestV = doc, bestVRange = doc ? doc.scrollHeight - doc.clientHeight : 0;
+    var bestH = doc, bestHRange = doc ? doc.scrollWidth - doc.clientWidth : 0;
     var els = document.querySelectorAll("div, main, section, article");
     for (var i = 0; i < els.length; i++) {
       var el = els[i];
-      if (el.scrollHeight > el.clientHeight + 4 && el.clientHeight > 200 &&
-          el.clientWidth > window.innerWidth * 0.4) {
-        var s = getComputedStyle(el);
+      if (el.clientWidth <= window.innerWidth * 0.4) continue;
+      var s = null;
+      if (el.scrollHeight > el.clientHeight + 4 && el.clientHeight > 200) {
+        s = getComputedStyle(el);
         if (s.overflowY === "auto" || s.overflowY === "scroll") {
-          var range = el.scrollHeight - el.clientHeight;
-          if (range > bestRange) { bestRange = range; best = el; }
+          var rangeY = el.scrollHeight - el.clientHeight;
+          if (rangeY > bestVRange) { bestVRange = rangeY; bestV = el; }
+        }
+      }
+      if (el.scrollWidth > el.clientWidth + 4 && el.clientHeight > 80) {
+        s = s || getComputedStyle(el);
+        if (s.overflowX === "auto" || s.overflowX === "scroll") {
+          var rangeX = el.scrollWidth - el.clientWidth;
+          if (rangeX > bestHRange) { bestHRange = rangeX; bestH = el; }
         }
       }
     }
-    return best;
+    return { v: bestV, h: bestH };
   }
 
   function inverted() {
@@ -90,29 +274,79 @@
   function metrics() {
     var trackH = (root.clientHeight || window.innerHeight) - 2 * ARROW;
     var max = Math.max(0, scroller.scrollHeight - scroller.clientHeight);
-    var thumbH = Math.max(56, trackH * scroller.clientHeight / Math.max(1, scroller.scrollHeight));
+    var thumbH = Math.max(settings.minThumb || 56, trackH * scroller.clientHeight / Math.max(1, scroller.scrollHeight));
     return { trackH: trackH, max: max, thumbH: Math.min(thumbH, trackH) };
+  }
+  function hMetrics() {
+    var trackW = (hRoot.clientWidth || window.innerWidth - W) - 2 * ARROW;
+    var max = Math.max(0, hScroller.scrollWidth - hScroller.clientWidth);
+    var thumbW = Math.max(settings.minThumb || 56, trackW * hScroller.clientWidth / Math.max(1, hScroller.scrollWidth));
+    return { trackW: trackW, max: max, thumbW: Math.min(thumbW, trackW) };
+  }
+
+  function pageIsRTL() {
+    if (!hScroller) return false;
+    var dir = getComputedStyle(hScroller).direction ||
+      getComputedStyle(document.documentElement).direction;
+    return dir === "rtl";
+  }
+  // Chrome RTL: scrollLeft is 0 at the right edge, negative toward the left.
+  function hFracOf(max) {
+    if (max <= 0) return 0;
+    var sl = hScroller.scrollLeft;
+    var frac = (settings.scrollDirection === "auto" && pageIsRTL())
+      ? 1 + sl / max
+      : Math.abs(sl) / max;
+    return Math.min(1, Math.max(0, frac));
+  }
+  function dragSign(axis) {
+    var sign = settings.scrollDirection === "opposite" ? -1 : 1;
+    if (axis === "h" && settings.scrollDirection === "auto" && pageIsRTL()) sign = -sign;
+    return sign;
   }
 
   function sync() {
-    if (!scroller) return;
-    var m = metrics();
-    if (m.max <= 0) { root.style.display = "none"; releaseGutter(); return; }
-    reserveGutter(scroller);
-    root.style.display = "block";
-    var frac = inverted() ? 1 - Math.abs(scroller.scrollTop) / m.max
-                          : scroller.scrollTop / m.max;
-    frac = Math.min(1, Math.max(0, frac));
-    thumb.style.height = m.thumbH + "px";
-    thumb.style.top = (ARROW + frac * (m.trackH - m.thumbH)) + "px";
+    if (scroller) {
+      var m = metrics();
+      if (!effectiveEnabled() || !settings.vertical || m.max <= 0) {
+        root.style.display = "none"; releaseGutter(vGutterProp());
+      } else {
+        reserveGutter(vGutterProp(), scroller);
+        root.style.display = "block";
+        var frac = inverted() ? 1 - Math.abs(scroller.scrollTop) / m.max
+                              : scroller.scrollTop / m.max;
+        frac = Math.min(1, Math.max(0, frac));
+        thumb.style.height = m.thumbH + "px";
+        thumb.style.top = (ARROW + frac * (m.trackH - m.thumbH)) + "px";
+      }
+    }
+    if (hScroller) {
+      var hm = hMetrics();
+      if (!effectiveEnabled() || !settings.horizontal || hm.max <= 0) {
+        hRoot.style.display = "none"; releaseGutter(hGutterProp());
+      } else {
+        reserveGutter(hGutterProp(), hScroller);
+        hRoot.style.display = "block";
+        var hFrac = hFracOf(hm.max);
+        hThumb.style.width = hm.thumbW + "px";
+        hThumb.style.left = (ARROW + hFrac * (hm.trackW - hm.thumbW)) + "px";
+      }
+    }
   }
 
   function attach() {
-    var next = findScroller();
-    if (next !== scroller) {
+    var found = findScrollers();
+    if (found.v !== scroller) {
       if (scroller) scroller.removeEventListener("scroll", sync);
-      scroller = next;
+      scroller = found.v;
       if (scroller) scroller.addEventListener("scroll", sync, { passive: true });
+    }
+    if (found.h !== hScroller) {
+      if (hScroller && hScroller !== scroller) hScroller.removeEventListener("scroll", sync);
+      hScroller = found.h;
+      if (hScroller && hScroller !== scroller) {
+        hScroller.addEventListener("scroll", sync, { passive: true });
+      }
     }
     sync();
   }
@@ -120,13 +354,12 @@
   root.addEventListener("pointerdown", function (e) {
     e.preventDefault(); e.stopPropagation();
     root.setPointerCapture(e.pointerId);
-    if (e.clientY < ARROW) { scroller.scrollTop -= 120; drag = { arrow: true }; return; }
-    if (e.clientY > root.clientHeight - ARROW) { scroller.scrollTop += 120; drag = { arrow: true }; return; }
+    if (settings.arrows && e.clientY < ARROW) { scroller.scrollTop -= (settings.arrowStep || 120) * dragSign('v'); drag = { arrow: true }; return; }
+    if (settings.arrows && e.clientY > root.clientHeight - ARROW) { scroller.scrollTop += (settings.arrowStep || 120) * dragSign('v'); drag = { arrow: true }; return; }
     var m = metrics();
     drag = {
-      startY: e.clientY,
-      startTop: scroller.scrollTop,
-      ratio: SPEED * m.max / Math.max(1, m.trackH - m.thumbH)
+      startY: e.clientY, startTop: scroller.scrollTop,
+      ratio: dragSign('v') * SPEED * m.max / Math.max(1, m.trackH - m.thumbH)
     };
   });
   root.addEventListener("pointermove", function (e) {
@@ -136,21 +369,77 @@
     scroller.scrollTop = drag.startTop + (y - drag.startY) * drag.ratio;
     sync();
   });
-  function end() { drag = null; sync(); }
-  root.addEventListener("pointerup", end);
-  root.addEventListener("pointercancel", end);
-  // Keep page touch gestures (swipe/pinch) off the strip entirely.
-  ["touchstart", "touchmove"].forEach(function (type) {
-    root.addEventListener(type, function (e) { e.preventDefault(); e.stopPropagation(); },
-      { passive: false });
+  function endDrag() { drag = null; sync(); }
+  root.addEventListener("pointerup", endDrag);
+  root.addEventListener("pointercancel", endDrag);
+  blockTouch(root);
+
+  hRoot.addEventListener("pointerdown", function (e) {
+    e.preventDefault(); e.stopPropagation();
+    hRoot.setPointerCapture(e.pointerId);
+    if (settings.arrows && e.clientX < ARROW) { hScroller.scrollLeft -= (settings.arrowStep || 120) * dragSign('h'); hDrag = { arrow: true }; return; }
+    if (settings.arrows && e.clientX > hRoot.clientWidth - ARROW) { hScroller.scrollLeft += (settings.arrowStep || 120) * dragSign('h'); hDrag = { arrow: true }; return; }
+    var m = hMetrics();
+    hDrag = {
+      startX: e.clientX, startLeft: hScroller.scrollLeft,
+      ratio: dragSign('h') * SPEED * m.max / Math.max(1, m.trackW - m.thumbW)
+    };
   });
+  hRoot.addEventListener("pointermove", function (e) {
+    if (!hDrag || hDrag.arrow) return;
+    e.preventDefault();
+    var x = Math.min(window.innerWidth, Math.max(0, e.clientX));
+    hScroller.scrollLeft = hDrag.startLeft + (x - hDrag.startX) * hDrag.ratio;
+    sync();
+  });
+  function endHDrag() { hDrag = null; sync(); }
+  hRoot.addEventListener("pointerup", endHDrag);
+  hRoot.addEventListener("pointercancel", endHDrag);
+  blockTouch(hRoot);
+  [root, hRoot].forEach(function (strip) {
+    strip.addEventListener("pointerenter", function () { hovering = true; activity(); });
+    strip.addEventListener("pointerleave", function () { hovering = false; activity(); });
+    strip.addEventListener("pointerdown", activity);
+  });
+  window.addEventListener("scroll", activity, { passive: true, capture: true });
+
+  function loadSettings() {
+    try {
+      if (!window.chrome || !chrome.storage || !chrome.storage.sync) return;
+      chrome.storage.sync.get(DEFAULTS, function (data) {
+        if (chrome.runtime && chrome.runtime.lastError) {
+          recordError("settings load: " + chrome.runtime.lastError.message, "scroll.js", null);
+          return;
+        }
+        settings = Object.assign({}, DEFAULTS, data);
+        applyLayout();
+      });
+      chrome.storage.onChanged.addListener(function (changes, area) {
+        if (area !== "sync") return;
+        var changed = false;
+        Object.keys(DEFAULTS).forEach(function (key) {
+          if (changes[key]) { settings[key] = changes[key].newValue; changed = true; }
+        });
+        if (changed) applyLayout();
+      });
+    } catch (e) {
+      recordError("settings load failed: " + (e && e.message), "scroll.js", null);
+    }
+  }
 
   function init() {
     if (!document.body) { setTimeout(init, 100); return; }
-    document.body.appendChild(root);
-    attach();
-    setInterval(attach, 1000);
-    window.addEventListener("resize", sync);
+    try {
+      document.body.appendChild(root);
+      document.body.appendChild(hRoot);
+      applyLayout();
+      loadSettings();
+      attach();
+      setInterval(attach, 1000);
+      window.addEventListener("resize", sync);
+    } catch (e) {
+      recordError("init failed: " + (e && e.message), "scroll.js", null);
+    }
   }
   init();
 })();
