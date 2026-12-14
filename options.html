@@ -24,43 +24,44 @@
 
     <div class="row">
       <label for="enabled">Scrollbars on</label>
-      <input type="checkbox" id="enabled" data-tip="Master switch. Off gives every page its native scrollbar back.">
+      <input type="checkbox" id="enabled" data-tip="Turning this on will give you big finger-sized bars on every page. Turning it off brings the browser's thin bars back.">
     </div>
     <div class="row">
       <label for="vertical">Vertical bar (right edge)</label>
-      <input type="checkbox" id="vertical" data-tip="The up-down strip. Off restores the native vertical bar.">
+      <input type="checkbox" id="vertical" data-tip="Turning this on will show the side bar for moving up and down.">
     </div>
     <div class="row">
       <label for="horizontal">Horizontal bar (bottom edge)</label>
-      <input type="checkbox" id="horizontal" data-tip="Appears only when a page overflows sideways, like a resized narrow window. Off restores the native horizontal bar.">
+      <input type="checkbox" id="horizontal" data-tip="Turning this on will show the bottom bar for moving left and right, but only when the page is too wide.">
     </div>
     <div class="row">
       <label for="arrows">Arrow buttons</label>
-      <input type="checkbox" id="arrows" data-tip="Big step buttons at each end of the strip.">
+      <input type="checkbox" id="arrows" data-tip="Turning this on will put big tap-able triangle buttons at the ends of each bar.">
     </div>
     <div class="row">
       <label for="tooltips">Tooltips on this page</label>
-      <input type="checkbox" id="tooltips" data-tip="Quick plain-language tips when you hover or tab to a control.">
+      <input type="checkbox" id="tooltips" data-tip="Turning this on will show little pop-up explanations like this one. The written explanations under each setting always stay.">
     </div>
 
     <div class="row col">
       <label for="width">Scrollbar width: <output id="width-out" for="width">50px</output></label>
       <input type="range" id="width" min="24" max="64" step="1" value="50"
-             data-tip="Finger-sized by default. Wider is easier to grab; narrower leaves more page.">
+             data-tip="Slide right and the bar gets fatter and easier to grab. Slide left and it takes up less room.">
     </div>
     <div class="row col">
       <label for="speed">Drag speed: <output id="speed-out" for="speed">half speed</output></label>
       <input type="range" id="speed" min="0.25" max="1" step="0.05" value="0.5"
-             data-tip="How fast the page moves while you drag the thumb. Slower stays readable on long pages.">
+             data-tip="Slide left and the page moves slower than your finger, which is easier to read. Slide right for full speed.">
     </div>
 
     <div class="row col">
       <label for="palette">Color palette</label>
-      <select id="palette" data-tip="Typed palettes per color-blind type, plus grayscale. The thumb and track stay distinguishable by brightness, never by color alone.">
+      <select id="palette" data-tip="Picking a color set will recolor the bars right away. The color-blind sets are made so the thumb always stands out from the track.">
         <option value="pink">Deviant Pink (default)</option>
         <option value="cyan">Cyan</option>
         <option value="white">White / high contrast</option>
         <option value="grayscale">Grayscale</option>
+        <option value="custom">Custom — bring your own hex</option>
         <optgroup label="Color-blind support">
           <option value="deuteranomaly">Deuteranomaly (green-weak)</option>
           <option value="protanomaly">Protanomaly (red-weak)</option>
@@ -74,27 +75,37 @@
     </div>
 
 
+    <div class="row" id="custom-color-row">
+      <label for="customColor">Custom thumb color</label>
+      <span class="color-pick">
+        <input type="color" id="customColor" value="#d6336c"
+               data-tip="Picking a color here will paint the thumb that exact color. You can also type a hex code next to it.">
+        <input type="text" id="customColorHex" value="#d6336c" size="8"
+               spellcheck="false" aria-label="Custom color hex code"
+               data-tip="Typing a hex code like #FF1E89 and pressing Tab will paint the thumb that exact color.">
+      </span>
+    </div>
     <div class="row">
       <label for="autoHide">Auto-hide when idle</label>
-      <input type="checkbox" id="autoHide" data-tip="Focus mode: strips fade out after 3 idle seconds and return on scroll or hover. Never hides mid-drag.">
+      <input type="checkbox" id="autoHide" data-tip="Turning this on will fade the bars away after 3 quiet seconds. Scrolling or touching the edge brings them back. They never hide while you drag.">
     </div>
     <div class="row col">
       <label for="position">Vertical bar position</label>
-      <select id="position" data-tip="Right edge is standard. Left edge suits left-handed use or pages with controls on the right.">
+      <select id="position" data-tip="Picking Left will move the side bar to the left edge. Picking Right puts it back where most people expect it.">
         <option value="right">Right edge</option>
         <option value="left">Left edge</option>
       </select>
     </div>
     <div class="row col">
       <label for="hPosition">Horizontal bar position</label>
-      <select id="hPosition" data-tip="Bottom edge is standard. Top edge keeps it clear of chat boxes and players at the bottom.">
+      <select id="hPosition" data-tip="Picking Top will move the left-and-right bar to the top edge, away from chat boxes. Picking Bottom puts it back.">
         <option value="bottom">Bottom edge</option>
         <option value="top">Top edge</option>
       </select>
     </div>
     <div class="row col">
       <label for="scrollDirection">Scroll direction</label>
-      <select id="scrollDirection" data-tip="Auto follows the page: right-to-left pages (Arabic, Hebrew, Urdu) get a mirrored horizontal bar. Opposite reverses drag and arrows, like natural scrolling.">
+      <select id="scrollDirection" data-tip="Auto will mirror the bar on right-to-left pages like Arabic. Opposite will flip dragging so it feels like pushing the page.">
         <option value="auto">Auto — follow page direction (RTL aware)</option>
         <option value="normal">Normal</option>
         <option value="opposite">Opposite (natural scrolling)</option>
@@ -102,7 +113,7 @@
     </div>
     <div class="row col">
       <label for="arrowStep">Arrow button step</label>
-      <select id="arrowStep" data-tip="How far one arrow tap jumps.">
+      <select id="arrowStep" data-tip="Picking a bigger jump will make each arrow tap move the page further.">
         <option value="60">Small jump</option>
         <option value="120">Medium jump (default)</option>
         <option value="240">Large jump</option>
@@ -111,13 +122,13 @@
     <div class="row col">
       <label for="minThumb">Minimum thumb length: <output id="minThumb-out" for="minThumb">56px</output></label>
       <input type="range" id="minThumb" min="40" max="96" step="4" value="56"
-             data-tip="On very long pages the thumb shrinks. This floor keeps it grabbable.">
+             data-tip="Slide right and the thumb will never shrink below that size, even on super long pages.">
     </div>
     <div class="row col">
       <label for="pausedSites">Paused sites (one per line)</label>
       <textarea id="pausedSites" rows="4" spellcheck="false"
         placeholder="example.com&#10;bank.example.org"
-        data-tip="On these sites the pink bars stay off and the native scrollbars return. Subdomains are included."></textarea>
+        data-tip="Typing a site here will turn the pink bars off on that site and bring its normal bars back. One site per line."></textarea>
     </div>
     <div class="preview" aria-hidden="true">
       <div class="preview-label">Preview</div>

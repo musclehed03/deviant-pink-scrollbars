@@ -68,3 +68,20 @@ textarea {
   min-height: 110px; font-size: 18px; padding: 10px 12px; width: 100%;
   background: #1a1a1f; color: #f2f2f2; border: 2px solid #555560; border-radius: 10px;
 }
+
+.color-pick { display: flex; gap: 12px; align-items: center; }
+input[type="color"] {
+  width: 72px; height: 56px; padding: 4px; cursor: pointer;
+  background: #1a1a1f; border: 2px solid #555560; border-radius: 10px;
+}
+#customColorHex {
+  min-height: 56px; font-size: 19px; padding: 8px 12px; width: 130px;
+  background: #1a1a1f; color: #f2f2f2; border: 2px solid #555560; border-radius: 10px;
+  text-transform: uppercase;
+}
+
+.explain {
+  flex-basis: 100%; margin: 2px 0 6px; color: #c9c9c9;
+  font-size: 17px; font-weight: 400;
+}
+.row { flex-wrap: wrap; }

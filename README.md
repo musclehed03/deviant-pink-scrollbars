@@ -20,7 +20,8 @@ Scrollbars → Details → Extension options) for Dollhouse Deviants Sensory
 Suite controls: master/vertical/horizontal/arrows on-off (off restores the
 native bar), width 24–64px, drag speed, typed color-blind palettes
 (deuteranomaly, protanomaly, deuteranopia, protanopia, tritanomaly,
-tritanopia, achromatopsia/monochromacy) plus grayscale and high contrast,
+tritanopia, achromatopsia/monochromacy) plus grayscale, high contrast,
+and a custom color picker / bring-your-own hex code,
 fast tooltips with a global off switch, vertical bar right/left edge,
 horizontal bar bottom/top edge, auto-hide when idle, arrow step size,
 minimum thumb length, per-site pause list (native bars return there),

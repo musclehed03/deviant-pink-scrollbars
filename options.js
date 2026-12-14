@@ -4,7 +4,7 @@
 
 var DEFAULTS = {
   enabled: true, vertical: true, horizontal: true, arrows: true,
-  width: 50, speed: 0.5, palette: "pink", tooltips: true,
+  width: 50, speed: 0.5, palette: "pink", customColor: "#d6336c", tooltips: true,
   position: "right", hPosition: "bottom", autoHide: false,
   arrowStep: 120, minThumb: 56, pausedSites: [], scrollDirection: "auto"
 };
@@ -24,6 +24,40 @@ function speedLabel(v) {
   if (v <= 0.55) return "half speed";
   if (v < 0.9) return "faster (" + v + "×)";
   return "full speed";
+}
+
+
+// Explain-it-like-I'm-5 text under every setting. Tooltips say the same
+// thing a second way, starting with what turning it on will do.
+var EXPLAIN = {
+  enabled: "The big switch. On means you get the big easy-to-grab bars. Off means the browser's own thin bars come back.",
+  vertical: "The bar on the side that moves the page up and down. Turn it off if you only want the bottom bar.",
+  horizontal: "The bar at the bottom that moves the page left and right. It only shows up when the page is too wide to fit.",
+  arrows: "The big triangle buttons at the ends of each bar. Tap one and the page jumps a little. Turn them off for just the thumb.",
+  tooltips: "The little pop-up notes that explain each setting when you hover or tab to it. Turn this off if the pop-ups bug you — the written explanations stay.",
+  width: "How fat the bar is. Bigger is easier to grab with a finger. Smaller takes up less of the page.",
+  speed: "How fast the page moves when you drag the thumb. Half speed means the page moves slower than your finger, so reading is easier.",
+  palette: "The color family for the bars. There are special sets for every kind of color blindness, plus grayscale, plus your own color.",
+  customColor: "Pick any color you like, or type its hex code — the secret name every color has, like #FF1E89 for hot pink.",
+  autoHide: "The bars fade away after 3 quiet seconds so nothing distracts you while you read. Scroll or touch the edge and they come right back.",
+  position: "Which side the up-and-down bar lives on. Right is normal. Left is nice for left hands, or when a page parks its buttons on the right.",
+  hPosition: "Where the left-and-right bar lives. Bottom is normal. Top keeps it away from chat boxes and video controls at the bottom.",
+  scrollDirection: "Auto means the bar follows the page: Arabic, Hebrew and Urdu pages read right-to-left, so the bar mirrors itself. Opposite flips dragging, like pushing the page itself.",
+  arrowStep: "How far one tap on an arrow button jumps the page. Small jump, medium jump, or big jump.",
+  minThumb: "On a super long page the thumb shrinks. This is the smallest it is allowed to get, so it always stays grabbable.",
+  pausedSites: "Sites where you want the pink bars to leave you alone, one per line. On those sites the browser's own bars come back. Subdomains count too."
+};
+function addExplanations() {
+  Object.keys(EXPLAIN).forEach(function (id) {
+    var el = $(id);
+    if (!el) return;
+    var row = el.closest(".row");
+    if (!row || row.querySelector(".explain")) return;
+    var p = document.createElement("p");
+    p.className = "explain";
+    p.textContent = EXPLAIN[id];
+    row.appendChild(p);
+  });
 }
 
 function render() {
@@ -47,7 +81,14 @@ function render() {
   var track = $("preview-track"), thumbEl = $("preview-thumb");
   track.style.height = settings.width + "px";
   thumbEl.style.height = (settings.width - 8) + "px";
-  thumbEl.style.background = PALETTES[settings.palette] || PALETTES.pink;
+  thumbEl.style.background = settings.palette === "custom"
+    ? settings.customColor
+    : (PALETTES[settings.palette] || PALETTES.pink);
+  $("customColor").value = settings.customColor;
+  if (document.activeElement !== $("customColorHex")) {
+    $("customColorHex").value = settings.customColor.toUpperCase();
+  }
+  $("custom-color-row").style.opacity = settings.palette === "custom" ? "1" : "0.45";
   track.style.opacity = settings.enabled ? "1" : "0.35";
 }
 
@@ -76,6 +117,24 @@ function bind() {
   $("speed").addEventListener("change", save);
   $("palette").addEventListener("change", function () {
     settings.palette = $("palette").value; render(); save();
+  });
+  $("customColor").addEventListener("input", function () {
+    settings.customColor = $("customColor").value;
+    settings.palette = "custom";
+    render();
+  });
+  $("customColor").addEventListener("change", save);
+  $("customColorHex").addEventListener("change", function () {
+    var v = $("customColorHex").value.trim();
+    if (v[0] !== "#") v = "#" + v;
+    if (/^#[0-9a-fA-F]{6}$/.test(v)) {
+      settings.customColor = v.toLowerCase();
+      settings.palette = "custom";
+      render(); save();
+    } else {
+      $("saved").textContent = "Hex needs 6 digits, like #FF1E89.";
+      render();
+    }
   });
   ["position", "hPosition", "scrollDirection"].forEach(function (key) {
     $(key).addEventListener("change", function () {
@@ -198,6 +257,6 @@ document.addEventListener("DOMContentLoaded", function () {
   } catch (e) { /* version label is decorative */ }
   chrome.storage.sync.get(DEFAULTS, function (data) {
     settings = Object.assign({}, DEFAULTS, data);
-    render(); bind(); bindTooltips(); bindErrors(); loadErrors();
+    addExplanations(); render(); bind(); bindTooltips(); bindErrors(); loadErrors();
   });
 });

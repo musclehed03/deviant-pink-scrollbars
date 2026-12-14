@@ -17,7 +17,7 @@
   // Keep defaults + palettes in sync with options.js.
   var DEFAULTS = {
     enabled: true, vertical: true, horizontal: true, arrows: true,
-    width: 50, speed: 0.5, palette: "pink", tooltips: true,
+    width: 50, speed: 0.5, palette: "pink", customColor: "#d6336c", tooltips: true,
     position: "right", hPosition: "bottom", autoHide: false,
     arrowStep: 120, minThumb: 56, pausedSites: [], scrollDirection: "auto"
   };
@@ -186,8 +186,18 @@
     restoreStyle.textContent = css;
   }
 
+  function validHex(c) { return /^#[0-9a-fA-F]{6}$/.test(c || ""); }
+  function luminance(hex) {
+    var n = parseInt(hex.slice(1), 16);
+    return (0.299 * (n >> 16) + 0.587 * ((n >> 8) & 255) + 0.114 * (n & 255)) / 255;
+  }
   function applyLayout() {
     var pal = PALETTES[settings.palette] || PALETTES.pink;
+    if (settings.palette === "custom" && validHex(settings.customColor)) {
+      var c = settings.customColor;
+      pal = { thumb: c, track: "#1a1a1a",
+              arrow: luminance(c) > 0.6 ? "#111111" : "#ffffff" };
+    }
     W = Math.min(64, Math.max(24, settings.width || 50));
     ARROW = settings.arrows ? W : 0;
     SPEED = Math.min(1, Math.max(0.1, settings.speed || 0.5));
