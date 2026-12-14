@@ -194,8 +194,19 @@ function bindTooltips() {
       tip.textContent = el.getAttribute("data-tip");
       tip.hidden = false;
       var r = el.getBoundingClientRect();
-      tip.style.left = Math.max(8, Math.min(r.left, window.innerWidth - 356)) + "px";
-      tip.style.top = (r.bottom + 10) + "px";
+      // No-cover: park the tip beside the control when there is room, so it
+      // never sits on the text or the next control below. Narrow windows
+      // fall back to below, flipped above if it would leave the viewport.
+      if (window.innerWidth - r.right >= 372) {
+        tip.style.left = (r.right + 12) + "px";
+        tip.style.top = Math.max(8, Math.min(r.top, window.innerHeight - tip.offsetHeight - 8)) + "px";
+      } else {
+        tip.style.left = Math.max(8, Math.min(r.left, window.innerWidth - 356)) + "px";
+        var below = r.bottom + 10;
+        tip.style.top = (below + tip.offsetHeight > window.innerHeight - 8
+          ? Math.max(8, r.top - tip.offsetHeight - 10)
+          : below) + "px";
+      }
     }, 350);
   }
   document.querySelectorAll("[data-tip]").forEach(function (el) {
@@ -203,6 +214,11 @@ function bindTooltips() {
     el.addEventListener("mouseleave", hide);
     el.addEventListener("focus", function () { show(el); });
     el.addEventListener("blur", hide);
+    // No-cover: the moment a control is used (dropdown opens, slider drags),
+    // the tip gets out of the way — it must never cover the open options.
+    el.addEventListener("pointerdown", hide);
+    el.addEventListener("change", hide);
+    el.addEventListener("input", hide);
   });
   document.addEventListener("keydown", function (e) {
     if (e.key === "Escape") hide();

@@ -6,6 +6,15 @@ body {
   font: 19px/1.5 system-ui, sans-serif;
 }
 main { max-width: 760px; margin: 0 auto; padding: 28px 22px 48px; }
+/* Our own settings page gets the big pink bar too — content scripts can't
+   run on extension pages, so style the native one. It reserves its own
+   gutter, so it never covers text (no-cover). */
+html { scrollbar-width: auto; scrollbar-color: #d6336c #1a1a1a; }
+::-webkit-scrollbar { width: 50px; height: 50px; }
+::-webkit-scrollbar-track { background: #1a1a1a; }
+::-webkit-scrollbar-thumb { background: #d6336c; border-radius: 10px; border: 4px solid #1a1a1a; }
+::-webkit-scrollbar-thumb:hover { background: #ff1e89; }
+::-webkit-scrollbar-button { background: #2a2a2a; height: 50px; width: 50px; }
 header { display: flex; gap: 18px; align-items: center; margin-bottom: 8px; }
 header img { border-radius: 14px; }
 h1 { font-size: 30px; margin: 0; color: #ff1e89; }
