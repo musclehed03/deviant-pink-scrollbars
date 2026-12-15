@@ -317,6 +317,14 @@
 
   function sync() {
     if (scroller) {
+      // If the chosen inner scroller collapsed/detached after load (GitHub
+      // repo pages settle into a different layout), fall back to the doc.
+      var docEl = document.scrollingElement || document.documentElement;
+      if (scroller !== docEl && (!scroller.isConnected ||
+          scroller.scrollHeight - scroller.clientHeight <= 0) &&
+          docEl && docEl.scrollHeight - docEl.clientHeight > 0) {
+        scroller = docEl;
+      }
       var m = metrics();
       if (!effectiveEnabled() || !settings.vertical || m.max <= 0) {
         root.style.display = "none"; releaseGutter(vGutterProp());
