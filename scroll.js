@@ -345,6 +345,9 @@
   }
 
   function attach() {
+    // SPA/Turbo navigation (e.g. GitHub) swaps <body>, detaching our strips.
+    if (document.body && !root.isConnected) document.body.appendChild(root);
+    if (document.body && !hRoot.isConnected) document.body.appendChild(hRoot);
     var found = findScrollers();
     if (found.v !== scroller) {
       if (scroller) scroller.removeEventListener("scroll", sync);
