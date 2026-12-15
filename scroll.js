@@ -248,7 +248,12 @@
   function findScrollers() {
     var doc = document.scrollingElement || document.documentElement;
     var bestV = doc, bestVRange = doc ? doc.scrollHeight - doc.clientHeight : 0;
+    // Horizontal bar only for MEANINGFUL sideways overflow. A few px of
+    // phantom overflow (our own gutter padding, fixed composers, rounding)
+    // must not summon a full-width bar that covers the text box — Sonja,
+    // 2026-12-15, full-size chat window, thumb filling the whole track.
     var bestH = doc, bestHRange = doc ? doc.scrollWidth - doc.clientWidth : 0;
+    if (bestHRange <= 64) bestHRange = 0;
     var els = document.querySelectorAll("div, main, section, article");
     for (var i = 0; i < els.length; i++) {
       var el = els[i];
@@ -261,7 +266,7 @@
           if (rangeY > bestVRange) { bestVRange = rangeY; bestV = el; }
         }
       }
-      if (el.scrollWidth > el.clientWidth + 4 && el.clientHeight > 80) {
+      if (el.scrollWidth > el.clientWidth + 64 && el.clientHeight > 80) {
         s = s || getComputedStyle(el);
         if (s.overflowX === "auto" || s.overflowX === "scroll") {
           var rangeX = el.scrollWidth - el.clientWidth;
@@ -340,7 +345,7 @@
     }
     if (hScroller) {
       var hm = hMetrics();
-      if (!effectiveEnabled() || !settings.horizontal || hm.max <= 0) {
+      if (!effectiveEnabled() || !settings.horizontal || hm.max <= 64) {
         hRoot.style.display = "none"; releaseGutter(hGutterProp());
       } else {
         reserveGutter(hGutterProp(), hScroller);
