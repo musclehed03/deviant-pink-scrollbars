@@ -354,8 +354,10 @@
 
   function attach() {
     // SPA/Turbo navigation (e.g. GitHub) swaps <body>, detaching our strips.
-    if (document.body && !root.isConnected) document.body.appendChild(root);
-    if (document.body && !hRoot.isConnected) document.body.appendChild(hRoot);
+    // Append to <html>, not <body>: GitHub's React/Turbo settle removes
+    // unknown body children, which killed the strips on repo pages.
+    if (!root.isConnected) document.documentElement.appendChild(root);
+    if (!hRoot.isConnected) document.documentElement.appendChild(hRoot);
     var found = findScrollers();
     if (found.v !== scroller) {
       if (scroller) scroller.removeEventListener("scroll", sync);
@@ -451,8 +453,8 @@
   function init() {
     if (!document.body) { setTimeout(init, 100); return; }
     try {
-      document.body.appendChild(root);
-      document.body.appendChild(hRoot);
+      document.documentElement.appendChild(root);
+      document.documentElement.appendChild(hRoot);
       applyLayout();
       loadSettings();
       attach();
