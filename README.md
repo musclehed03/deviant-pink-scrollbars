@@ -1,3 +1,7 @@
+<p align="center"><a href="https://github.com/musclehed03"><img src="assets/card.png" alt="Deviant Pink Scrollbars — Sonja On Fire, Coder, Dev Girl, Dollhouse Deviants" width="720"></a></p>
+
+<p align="center"><a href="https://github.com/musclehed03">github.com/musclehed03</a> · <a href="https://dollhousedeviants.com">dollhousedeviants.com</a></p>
+
 # Deviant Pink Scrollbars
 
 A finger-sized scrollbar for Chromium browsers (Brave, Chrome, Edge), built for touchscreens where the native scrollbar is too thin to grab, drags too fast to read, flickers, or snaps the wrong way at the edges.
