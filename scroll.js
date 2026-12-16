@@ -203,7 +203,7 @@
               arrowFg: luminance(c) > 0.6 ? "#111111" : "#ffffff" };
     }
     W = Math.min(64, Math.max(24, settings.width || 50));
-    ARROW = settings.arrows ? Math.round(W * 0.56) : 0;
+    ARROW = settings.arrows ? 56 : 0; // tap zone, glyph stays small
     SPEED = Math.min(1, Math.max(0.1, settings.speed || 0.5));
 
     root.style.top = "0";
@@ -237,7 +237,7 @@
       a.style.cssText = "position:absolute;text-align:center;pointer-events:auto;" + pair[1] +
         ";width:" + (horiz ? ARROW : W) + "px;height:" + (horiz ? W : ARROW) + "px" +
         ";line-height:" + (horiz ? W : ARROW) + "px" +
-        ";font-size:" + Math.round(ARROW * 0.62) + "px" +
+        ";font-size:17px" +
         ";text-shadow:0 1px 2px rgba(0,0,0,.65)" +
         ";background:transparent;color:" + pal.thumb +
         ";display:" + (settings.arrows ? "block" : "none");
@@ -344,7 +344,7 @@
     var now = Date.now();
     if (now - lastFit < 2000) return;
     lastFit = now;
-    var vh = window.innerHeight, top = vh;
+    var vh = window.innerHeight, bottomTop = vh, topBottom = 0;
     var els = document.querySelectorAll("div, nav, footer, form, header");
     for (var i = 0; i < els.length; i++) {
       var el = els[i];
@@ -354,10 +354,14 @@
       if (pos !== "fixed" && pos !== "sticky" && pos !== "absolute") continue;
       var r = el.getBoundingClientRect();
       if (r.height < 30 || r.width < window.innerWidth * 0.4) continue;
-      if (r.bottom < vh - 8 || r.top < vh * 0.5 || r.top >= top) continue;
-      top = r.top;
+      // Bottom bar (composer/nav): strip ends above it.
+      if (r.bottom >= vh - 8 && r.top >= vh * 0.5 && r.top < bottomTop) bottomTop = r.top;
+      // Top bar (chat header/call button row): strip starts below it, so
+      // the up arrow never sits on the call button (Sonja, 2026-12-15).
+      if (r.top <= 8 && r.bottom <= vh * 0.5 && r.bottom > topBottom) topBottom = r.bottom;
     }
-    root.style.height = Math.max(120, top) + "px";
+    root.style.top = topBottom + "px";
+    root.style.height = Math.max(120, bottomTop - topBottom) + "px";
   }
 
   function sync() {
@@ -423,8 +427,8 @@
   root.addEventListener("pointerdown", function (e) {
     e.preventDefault(); e.stopPropagation();
     root.setPointerCapture(e.pointerId);
-    if (settings.arrows && e.clientY < ARROW) { scroller.scrollTop -= (settings.arrowStep || 120) * dragSign('v'); drag = { arrow: true }; return; }
-    if (settings.arrows && e.clientY > root.clientHeight - ARROW) { scroller.scrollTop += (settings.arrowStep || 120) * dragSign('v'); drag = { arrow: true }; return; }
+    if (settings.arrows && e.clientY < root.getBoundingClientRect().top + ARROW) { scroller.scrollTop -= (settings.arrowStep || 120) * dragSign('v'); drag = { arrow: true }; return; }
+    if (settings.arrows && e.clientY > root.getBoundingClientRect().bottom - ARROW) { scroller.scrollTop += (settings.arrowStep || 120) * dragSign('v'); drag = { arrow: true }; return; }
     var m = metrics();
     drag = {
       startY: e.clientY, startTop: scroller.scrollTop,
