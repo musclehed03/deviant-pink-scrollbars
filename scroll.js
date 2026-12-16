@@ -213,8 +213,8 @@
     root.style.height = "calc(100% - 110px)"; // refined by fitStripHeight()
     root.style.background = "transparent";
     root.style.boxShadow = "none";
-    thumb.style.left = "8px";
-    thumb.style.width = (W - 16) + "px";
+    thumb.style.left = "4px";
+    thumb.style.width = (W - 8) + "px";
     thumb.style.minHeight = "56px";
     thumb.style.background = pal.thumb;
 
@@ -225,8 +225,8 @@
     hRoot.style.width = "calc(100% - " + W + "px)";
     hRoot.style.background = "transparent";
     hRoot.style.boxShadow = "none";
-    hThumb.style.top = "8px";
-    hThumb.style.height = (W - 16) + "px";
+    hThumb.style.top = "4px";
+    hThumb.style.height = (W - 8) + "px";
     hThumb.style.minWidth = "56px";
     hThumb.style.background = pal.thumb;
 
@@ -362,8 +362,10 @@
     }
     // Cap: a full-height fixed container can report a huge "top bar";
     // real headers are under ~90px. Arrow sits just below header row.
-    topBottom = Math.min(topBottom, 90);
+    topBottom = Math.min(topBottom, 48); // half the gap to the phone button (Sonja)
     root.style.top = topBottom + "px";
+    // Down arrow a little lower: use the gap above the composer.
+    if (bottomTop < vh) bottomTop = Math.min(vh, bottomTop + 16);
     root.style.height = Math.max(120, bottomTop - topBottom) + "px";
   }
 
