@@ -555,7 +555,9 @@
       loadSettings();
       attach();
       setInterval(attach, 1000);
-      window.addEventListener("resize", sync);
+      // Resize: refit immediately, no throttle — otherwise thumb/arrow
+      // hang over the composer for up to 2s after restore-down (Sonja).
+      window.addEventListener("resize", function () { lastFit = 0; sync(); });
     } catch (e) {
       recordError("init failed: " + (e && e.message), "scroll.js", null);
     }
