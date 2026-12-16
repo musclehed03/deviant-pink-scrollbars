@@ -237,7 +237,7 @@
       a.style.cssText = "position:absolute;text-align:center;pointer-events:auto;" + pair[1] +
         ";width:" + (horiz ? ARROW : W) + "px;height:" + (horiz ? W : ARROW) + "px" +
         ";line-height:" + (horiz ? W : ARROW) + "px" +
-        ";font-size:17px" +
+        ";font-size:26px" +
         ";text-shadow:0 1px 2px rgba(0,0,0,.65)" +
         ";background:transparent;color:" + pal.thumb +
         ";display:" + (settings.arrows ? "block" : "none");
@@ -360,6 +360,9 @@
       // the up arrow never sits on the call button (Sonja, 2026-12-15).
       if (r.top <= 8 && r.bottom <= vh * 0.5 && r.bottom > topBottom) topBottom = r.bottom;
     }
+    // Cap: a full-height fixed container can report a huge "top bar";
+    // real headers are under ~90px. Arrow sits just below header row.
+    topBottom = Math.min(topBottom, 90);
     root.style.top = topBottom + "px";
     root.style.height = Math.max(120, bottomTop - topBottom) + "px";
   }
