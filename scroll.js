@@ -339,7 +339,23 @@
   // so the down arrow sat on the text/mic box (Sonja, 2026-12-15).
   // Measure the topmost fixed/sticky/absolute bar pinned to the viewport
   // bottom and end the strip there. Throttled; called from sync().
-  var lastFit = 0;
+  var lastFit = 0, fitBottomEl = null, fitTopEl = null;
+  function applyFit(bottomTop, topBottom) {
+    var vh = window.innerHeight;
+    topBottom = Math.min(topBottom, 48);
+    root.style.top = topBottom + "px";
+    if (bottomTop < vh) bottomTop = Math.min(vh, bottomTop + 16);
+    root.style.height = Math.max(120, bottomTop - topBottom) + "px";
+  }
+  // Resize path: measure ONLY the cached bar elements (cheap, instant).
+  // Full scan on every resize event caused layout thrash and made the
+  // hang worse (Sonja, 2026-12-15).
+  function quickFit() {
+    var vh = window.innerHeight, bottomTop = vh, topBottom = 0;
+    if (fitBottomEl && fitBottomEl.isConnected) bottomTop = fitBottomEl.getBoundingClientRect().top;
+    if (fitTopEl && fitTopEl.isConnected) topBottom = fitTopEl.getBoundingClientRect().bottom;
+    applyFit(bottomTop, topBottom);
+  }
   function fitStripHeight() {
     var now = Date.now();
     if (now - lastFit < 2000) return;
@@ -355,18 +371,12 @@
       var r = el.getBoundingClientRect();
       if (r.height < 30 || r.width < window.innerWidth * 0.4) continue;
       // Bottom bar (composer/nav): strip ends above it.
-      if (r.bottom >= vh - 8 && r.top >= vh * 0.5 && r.top < bottomTop) bottomTop = r.top;
+      if (r.bottom >= vh - 8 && r.top >= vh * 0.5 && r.top < bottomTop) { bottomTop = r.top; fitBottomEl = el; }
       // Top bar (chat header/call button row): strip starts below it, so
       // the up arrow never sits on the call button (Sonja, 2026-12-15).
-      if (r.top <= 8 && r.bottom <= vh * 0.5 && r.bottom > topBottom) topBottom = r.bottom;
+      if (r.top <= 8 && r.bottom <= vh * 0.5 && r.bottom > topBottom) { topBottom = r.bottom; fitTopEl = el; }
     }
-    // Cap: a full-height fixed container can report a huge "top bar";
-    // real headers are under ~90px. Arrow sits just below header row.
-    topBottom = Math.min(topBottom, 48); // half the gap to the phone button (Sonja)
-    root.style.top = topBottom + "px";
-    // Down arrow a little lower: use the gap above the composer.
-    if (bottomTop < vh) bottomTop = Math.min(vh, bottomTop + 16);
-    root.style.height = Math.max(120, bottomTop - topBottom) + "px";
+    applyFit(bottomTop, topBottom);
   }
 
   function sync() {
@@ -557,7 +567,7 @@
       setInterval(attach, 1000);
       // Resize: refit immediately, no throttle — otherwise thumb/arrow
       // hang over the composer for up to 2s after restore-down (Sonja).
-      window.addEventListener("resize", function () { lastFit = 0; sync(); });
+      window.addEventListener("resize", function () { quickFit(); sync(); });
     } catch (e) {
       recordError("init failed: " + (e && e.message), "scroll.js", null);
     }
