@@ -572,11 +572,14 @@
         // Hide during resize, refit once it settles: shrinking reflows
         // slower than growing and the strip visibly hung over the
         // composer (Sonja, 2026-12-15). No strip, no hang to see.
+        root.style.transition = "none"; hRoot.style.transition = "none";
         root.style.opacity = "0"; hRoot.style.opacity = "0";
         quickFit();
         clearTimeout(resizeTimer);
         resizeTimer = setTimeout(function () {
-          lastFit = 0; fitStripHeight(); sync(); activity();
+          lastFit = 0; fitStripHeight(); sync();
+          root.style.transition = ""; hRoot.style.transition = "";
+          activity();
         }, 120);
       });
     } catch (e) {
