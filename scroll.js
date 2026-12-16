@@ -129,19 +129,23 @@
     el.id = id;
     el.style.cssText = [
       "position:fixed", "z-index:2147483647", "touch-action:none",
+      // Track area passes mouse wheel / middle-button autoscroll through
+      // to the page; only thumb + arrows capture pointer (2026-12-15:
+      // wheel-down over the strip did nothing, Sonja).
+      "pointer-events:none",
       "user-select:none", "-webkit-user-select:none", "display:none"
     ].join(";");
     return el;
   }
   function makeThumb() {
     var el = document.createElement("div");
-    el.style.cssText = "position:absolute;border-radius:10px";
+    el.style.cssText = "position:absolute;border-radius:10px;pointer-events:auto";
     return el;
   }
   function makeArrow(glyph) {
     var a = document.createElement("div");
     a.textContent = glyph;
-    a.style.cssText = "position:absolute;text-align:center";
+    a.style.cssText = "position:absolute;text-align:center;pointer-events:auto";
     return a;
   }
   function blockTouch(el) {
@@ -230,7 +234,7 @@
      [left, "left:0;top:0"], [right, "right:0;top:0"]].forEach(function (pair) {
       var a = pair[0];
       var horiz = (a === left || a === right);
-      a.style.cssText = "position:absolute;text-align:center;" + pair[1] +
+      a.style.cssText = "position:absolute;text-align:center;pointer-events:auto;" + pair[1] +
         ";width:" + (horiz ? ARROW : W) + "px;height:" + (horiz ? W : ARROW) + "px" +
         ";line-height:" + (horiz ? W : ARROW) + "px" +
         ";font-size:" + Math.round(ARROW * 0.62) + "px" +
