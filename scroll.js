@@ -195,8 +195,8 @@
     var pal = PALETTES[settings.palette] || PALETTES.pink;
     if (settings.palette === "custom" && validHex(settings.customColor)) {
       var c = settings.customColor;
-      pal = { thumb: c, track: "#1a1a1a",
-              arrow: luminance(c) > 0.6 ? "#111111" : "#ffffff" };
+      pal = { thumb: c, track: "#1a1a1a", arrowBg: c,
+              arrowFg: luminance(c) > 0.6 ? "#111111" : "#ffffff" };
     }
     W = Math.min(64, Math.max(24, settings.width || 50));
     ARROW = settings.arrows ? W : 0;
@@ -290,12 +290,17 @@
     var trackH = (root.clientHeight || window.innerHeight) - 2 * ARROW;
     var max = Math.max(0, scroller.scrollHeight - scroller.clientHeight);
     var thumbH = Math.max(settings.minThumb || 56, trackH * scroller.clientHeight / Math.max(1, scroller.scrollHeight));
+    // Cap at 1/3 of track (2026-12-15 chat screenshot): virtualized chats
+    // report scrollHeight barely over clientHeight, so the proportional
+    // thumb filled the track as a giant block with almost no drag range.
+    thumbH = Math.min(thumbH, Math.max(settings.minThumb || 56, trackH / 3));
     return { trackH: trackH, max: max, thumbH: Math.min(thumbH, trackH) };
   }
   function hMetrics() {
     var trackW = (hRoot.clientWidth || window.innerWidth - W) - 2 * ARROW;
     var max = Math.max(0, hScroller.scrollWidth - hScroller.clientWidth);
     var thumbW = Math.max(settings.minThumb || 56, trackW * hScroller.clientWidth / Math.max(1, hScroller.scrollWidth));
+    thumbW = Math.min(thumbW, Math.max(settings.minThumb || 56, trackW / 3));
     return { trackW: trackW, max: max, thumbW: Math.min(thumbW, trackW) };
   }
 
@@ -405,8 +410,9 @@
   hRoot.addEventListener("pointerdown", function (e) {
     e.preventDefault(); e.stopPropagation();
     hRoot.setPointerCapture(e.pointerId);
-    if (settings.arrows && e.clientX < ARROW) { hScroller.scrollLeft -= (settings.arrowStep || 120) * dragSign('h'); hDrag = { arrow: true }; return; }
-    if (settings.arrows && e.clientX > hRoot.clientWidth - ARROW) { hScroller.scrollLeft += (settings.arrowStep || 120) * dragSign('h'); hDrag = { arrow: true }; return; }
+    var relX = e.clientX - hRoot.getBoundingClientRect().left;
+    if (settings.arrows && relX < ARROW) { hScroller.scrollLeft -= (settings.arrowStep || 120) * dragSign('h'); hDrag = { arrow: true }; return; }
+    if (settings.arrows && relX > hRoot.clientWidth - ARROW) { hScroller.scrollLeft += (settings.arrowStep || 120) * dragSign('h'); hDrag = { arrow: true }; return; }
     var m = hMetrics();
     hDrag = {
       startX: e.clientX, startLeft: hScroller.scrollLeft,
