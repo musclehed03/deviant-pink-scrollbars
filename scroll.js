@@ -504,6 +504,46 @@
     }
   }
 
+  // Chat composers eat wheel/arrow-down: click into the text field and
+  // you can scroll the conversation up but never back down (Sonja,
+  // 2026-12-15, muse.ai). Forward wheel + ArrowUp/Down from a text
+  // field to the conversation scroller when the field itself has
+  // nothing to scroll in that direction.
+  function fieldOf(e) {
+    var t = e.target;
+    if (!t || !t.closest) return null;
+    return t.closest("textarea, input, [contenteditable='true']");
+  }
+  function fieldCanScroll(field, dir) {
+    if (!field || field.scrollHeight <= field.clientHeight + 2) return false;
+    if (dir > 0) return field.scrollTop + field.clientHeight < field.scrollHeight - 2;
+    return field.scrollTop > 2;
+  }
+  document.addEventListener("wheel", function (e) {
+    if (!scroller || !effectiveEnabled()) return;
+    var field = fieldOf(e);
+    if (!field || fieldCanScroll(field, e.deltaY)) return;
+    e.preventDefault();
+    scroller.scrollTop += e.deltaY;
+    sync();
+  }, { passive: false, capture: true });
+  document.addEventListener("keydown", function (e) {
+    if (!scroller || !effectiveEnabled()) return;
+    if (e.key !== "ArrowDown" && e.key !== "ArrowUp") return;
+    var field = fieldOf(e);
+    if (!field) return;
+    var dir = e.key === "ArrowDown" ? 1 : -1;
+    // Only hijack when caret is at the field boundary in that direction
+    // (or field empty), so text editing still works normally.
+    var val = field.value != null ? field.value : field.textContent || "";
+    var caret = field.selectionStart != null ? field.selectionStart : (dir > 0 ? val.length : 0);
+    if (dir > 0 && caret < val.length) return;
+    if (dir < 0 && caret > 0) return;
+    e.preventDefault();
+    scroller.scrollTop += dir * 120;
+    sync();
+  }, { capture: true });
+
   function init() {
     if (!document.body) { setTimeout(init, 100); return; }
     try {
