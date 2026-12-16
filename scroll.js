@@ -199,7 +199,7 @@
               arrowFg: luminance(c) > 0.6 ? "#111111" : "#ffffff" };
     }
     W = Math.min(64, Math.max(24, settings.width || 50));
-    ARROW = settings.arrows ? W : 0;
+    ARROW = settings.arrows ? Math.round(W * 0.56) : 0;
     SPEED = Math.min(1, Math.max(0.1, settings.speed || 0.5));
 
     root.style.top = "0";
@@ -207,8 +207,8 @@
     root.style.left = settings.position === "left" ? "0" : "auto";
     root.style.width = W + "px";
     root.style.height = "calc(100% - 110px)"; // refined by fitStripHeight()
-    root.style.background = pal.track;
-    root.style.boxShadow = "inset 1px 0 0 " + pal.thumb + "55";
+    root.style.background = "transparent";
+    root.style.boxShadow = "none";
     thumb.style.left = "8px";
     thumb.style.width = (W - 16) + "px";
     thumb.style.minHeight = "56px";
@@ -219,8 +219,8 @@
     hRoot.style.top = settings.hPosition === "top" ? "0" : "auto";
     hRoot.style.height = W + "px";
     hRoot.style.width = "calc(100% - " + W + "px)";
-    hRoot.style.background = pal.track;
-    hRoot.style.boxShadow = "inset 0 1px 0 " + pal.thumb + "55";
+    hRoot.style.background = "transparent";
+    hRoot.style.boxShadow = "none";
     hThumb.style.top = "8px";
     hThumb.style.height = (W - 16) + "px";
     hThumb.style.minWidth = "56px";
@@ -229,9 +229,12 @@
     [[up, "left:0;top:0"], [down, "left:0;bottom:0"],
      [left, "left:0;top:0"], [right, "right:0;top:0"]].forEach(function (pair) {
       var a = pair[0];
+      var horiz = (a === left || a === right);
       a.style.cssText = "position:absolute;text-align:center;" + pair[1] +
-        ";width:" + W + "px;height:" + W + "px;line-height:" + W + "px" +
-        ";font-size:" + Math.round(W * 0.48) + "px" +
+        ";width:" + (horiz ? ARROW : W) + "px;height:" + (horiz ? W : ARROW) + "px" +
+        ";line-height:" + (horiz ? W : ARROW) + "px" +
+        ";font-size:" + Math.round(ARROW * 0.62) + "px" +
+        ";text-shadow:0 1px 2px rgba(0,0,0,.65)" +
         ";background:transparent;color:" + pal.thumb +
         ";display:" + (settings.arrows ? "block" : "none");
     });
