@@ -206,7 +206,7 @@
     root.style.right = settings.position === "left" ? "auto" : "0";
     root.style.left = settings.position === "left" ? "0" : "auto";
     root.style.width = W + "px";
-    root.style.height = "calc(100% - 110px)";
+    root.style.height = "calc(100% - 110px)"; // refined by fitStripHeight()
     root.style.background = pal.track;
     thumb.style.left = "4px";
     thumb.style.width = (W - 8) + "px";
@@ -325,7 +325,34 @@
     return sign;
   }
 
+  // The strip must end ABOVE fixed bottom bars (chat composer + nav),
+  // not at a guessed 110px: on muse.ai the composer+nav stack is taller,
+  // so the down arrow sat on the text/mic box (Sonja, 2026-12-15).
+  // Measure the topmost fixed/sticky/absolute bar pinned to the viewport
+  // bottom and end the strip there. Throttled; called from sync().
+  var lastFit = 0;
+  function fitStripHeight() {
+    var now = Date.now();
+    if (now - lastFit < 2000) return;
+    lastFit = now;
+    var vh = window.innerHeight, top = vh;
+    var els = document.querySelectorAll("div, nav, footer, form, header");
+    for (var i = 0; i < els.length; i++) {
+      var el = els[i];
+      if (el === root || el === hRoot) continue;
+      if (el.offsetWidth < window.innerWidth * 0.4 || el.offsetHeight < 30) continue;
+      var pos = getComputedStyle(el).position;
+      if (pos !== "fixed" && pos !== "sticky" && pos !== "absolute") continue;
+      var r = el.getBoundingClientRect();
+      if (r.height < 30 || r.width < window.innerWidth * 0.4) continue;
+      if (r.bottom < vh - 8 || r.top < vh * 0.5 || r.top >= top) continue;
+      top = r.top;
+    }
+    root.style.height = Math.max(120, top) + "px";
+  }
+
   function sync() {
+    fitStripHeight();
     if (scroller) {
       // If the chosen inner scroller collapsed/detached after load (GitHub
       // repo pages settle into a different layout), fall back to the doc.
