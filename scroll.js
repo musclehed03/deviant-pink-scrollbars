@@ -208,8 +208,9 @@
     root.style.width = W + "px";
     root.style.height = "calc(100% - 110px)"; // refined by fitStripHeight()
     root.style.background = pal.track;
-    thumb.style.left = "4px";
-    thumb.style.width = (W - 8) + "px";
+    root.style.boxShadow = "inset 1px 0 0 " + pal.thumb + "55";
+    thumb.style.left = "8px";
+    thumb.style.width = (W - 16) + "px";
     thumb.style.minHeight = "56px";
     thumb.style.background = pal.thumb;
 
@@ -219,8 +220,9 @@
     hRoot.style.height = W + "px";
     hRoot.style.width = "calc(100% - " + W + "px)";
     hRoot.style.background = pal.track;
-    hThumb.style.top = "4px";
-    hThumb.style.height = (W - 8) + "px";
+    hRoot.style.boxShadow = "inset 0 1px 0 " + pal.thumb + "55";
+    hThumb.style.top = "8px";
+    hThumb.style.height = (W - 16) + "px";
     hThumb.style.minWidth = "56px";
     hThumb.style.background = pal.thumb;
 
@@ -230,7 +232,7 @@
       a.style.cssText = "position:absolute;text-align:center;" + pair[1] +
         ";width:" + W + "px;height:" + W + "px;line-height:" + W + "px" +
         ";font-size:" + Math.round(W * 0.48) + "px" +
-        ";background:" + pal.arrowBg + ";color:" + pal.arrowFg +
+        ";background:transparent;color:" + pal.thumb +
         ";display:" + (settings.arrows ? "block" : "none");
     });
 
