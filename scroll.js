@@ -567,7 +567,18 @@
       setInterval(attach, 1000);
       // Resize: refit immediately, no throttle — otherwise thumb/arrow
       // hang over the composer for up to 2s after restore-down (Sonja).
-      window.addEventListener("resize", function () { quickFit(); sync(); });
+      var resizeTimer = null;
+      window.addEventListener("resize", function () {
+        // Hide during resize, refit once it settles: shrinking reflows
+        // slower than growing and the strip visibly hung over the
+        // composer (Sonja, 2026-12-15). No strip, no hang to see.
+        root.style.opacity = "0"; hRoot.style.opacity = "0";
+        quickFit();
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(function () {
+          lastFit = 0; fitStripHeight(); sync(); activity();
+        }, 120);
+      });
     } catch (e) {
       recordError("init failed: " + (e && e.message), "scroll.js", null);
     }
