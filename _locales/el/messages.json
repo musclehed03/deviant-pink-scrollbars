@@ -1,0 +1,646 @@
+{
+  "appDesc": {
+    "description": "Extension description shown in the browser's extension manager and store listings.",
+    "message": "Ροζ γραμμές κύλισης σε μέγεθος δαχτύλου με μεγάλα κουμπιά βέλους σε κάθε ιστοσελίδα, που ταιριάζουν με τα παράθυρα του συστήματος."
+  },
+  "appName": {
+    "description": "Extension name. Brand name, do not translate.",
+    "message": "Deviant Pink Scrollbars"
+  },
+  "arrowStepLabel": {
+    "description": "Label for the arrow step picker.",
+    "message": "Βήμα κουμπιού βέλους"
+  },
+  "arrowStepLarge": {
+    "description": "Arrow step option: large.",
+    "message": "Μεγάλο άλμα"
+  },
+  "arrowStepMedium": {
+    "description": "Arrow step option: medium; translate '(default)'.",
+    "message": "Μεσαίο άλμα (προεπιλογή)"
+  },
+  "arrowStepSmall": {
+    "description": "Arrow step option: small.",
+    "message": "Μικρό άλμα"
+  },
+  "autoHideLabel": {
+    "description": "Label for the auto-hide toggle.",
+    "message": "Αυτόματη απόκρυψη όταν δεν χρησιμοποιείται"
+  },
+  "bugRecordedErrors": {
+    "description": "Bug report form prompt. 'Copy errors' is the button name; use its translation.",
+    "message": "Καταγεγραμμένα σφάλματα (επικολλήστε από το Αντιγραφή σφαλμάτων αν θέλετε να συμπεριληφθούν):"
+  },
+  "bugSettings": {
+    "description": "Bug report line describing the current settings. The palette value is an internal palette name and stays as-is.",
+    "message": "Ρυθμίσεις: γραμμή $width$px, παλέτα $palette$, ταχύτητα σύρσης $speed$",
+    "placeholders": {
+      "palette": {
+        "content": "$2",
+        "example": "pink"
+      },
+      "speed": {
+        "content": "$3",
+        "example": "0.5"
+      },
+      "width": {
+        "content": "$1",
+        "example": "50"
+      }
+    }
+  },
+  "bugTitle": {
+    "description": "Pre-filled GitHub issue title for a bug report.",
+    "message": "Αναφορά σφάλματος"
+  },
+  "bugWhatExpected": {
+    "description": "Bug report form prompt.",
+    "message": "Τι περίμενα:"
+  },
+  "bugWhatHappened": {
+    "description": "Bug report form prompt.",
+    "message": "Τι συνέβη:"
+  },
+  "clearErrorsButton": {
+    "description": "Button: delete the recorded errors.",
+    "message": "Διαγραφή σφαλμάτων"
+  },
+  "copiedOk": {
+    "description": "Status after copying the error list.",
+    "message": "Αντιγράφηκε — επικολλήστε το σε μια αναφορά σφάλματος."
+  },
+  "copyErrorsButton": {
+    "description": "Button: copy the error list.",
+    "message": "Αντιγραφή σφαλμάτων"
+  },
+  "copyFailed": {
+    "description": "Status when copying the error list fails.",
+    "message": "Η αντιγραφή απέτυχε — επιλέξτε τη λίστα και αντιγράψτε την με το χέρι."
+  },
+  "customColorHexLabel": {
+    "description": "Accessible label for the hex code text field.",
+    "message": "Κωδικός hex προσαρμοσμένου χρώματος"
+  },
+  "customColorLabel": {
+    "description": "Label for the custom color picker.",
+    "message": "Προσαρμοσμένο χρώμα λαβής"
+  },
+  "errorAt": {
+    "description": "Word before the file name in an error list entry.",
+    "message": "στο"
+  },
+  "errorListLabel": {
+    "description": "Accessible label for the error list.",
+    "message": "Καταγεγραμμένα σφάλματα"
+  },
+  "errorPage": {
+    "description": "Word before the page address in an error list entry.",
+    "message": "σελίδα"
+  },
+  "errorSeenTimes": {
+    "description": "Note in the error list when the same error happened more than once.",
+    "message": "(εμφανίστηκε $count$ φορές)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "errorsCopyHeader": {
+    "description": "First line of the copied error list. Brand name stays.",
+    "message": "Σφάλματα Deviant Pink Scrollbars:"
+  },
+  "errorsCountMany": {
+    "description": "Error count line when more than one error is recorded.",
+    "message": "$count$ σφάλματα καταγράφηκαν σε αυτή τη συσκευή.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "errorsCountOne": {
+    "description": "Error count line when exactly one error is recorded.",
+    "message": "$count$ σφάλμα καταγράφηκε σε αυτή τη συσκευή.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "errorsHeading": {
+    "description": "Section heading: recorded errors.",
+    "message": "Σφάλματα που συλλέχθηκαν"
+  },
+  "errorsNone": {
+    "description": "Shown when the error list is empty.",
+    "message": "Δεν καταγράφηκαν σφάλματα."
+  },
+  "errorsNote": {
+    "description": "Note in the errors section.",
+    "message": "Αν η ίδια η γραμμή κύλισης συναντήσει σφάλμα, σημειώνεται εδώ μόνο σε αυτή τη συσκευή — δεν στέλνεται ποτέ πουθενά. Αντιγράψτε τη λίστα σε μια αναφορά σφάλματος αν κάτι φαίνεται λάθος."
+  },
+  "explainArrowStep": {
+    "description": "Plain-language explanation under the arrow step picker.",
+    "message": "Πόσο μακριά πηδάει η σελίδα με ένα πάτημα σε ένα κουμπί βέλους. Μικρό άλμα, μεσαίο άλμα ή μεγάλο άλμα."
+  },
+  "explainArrows": {
+    "description": "Plain-language explanation under the arrows toggle.",
+    "message": "Τα μεγάλα τριγωνικά κουμπιά στα άκρα κάθε γραμμής. Πατήστε ένα και η σελίδα πηδάει λίγο. Απενεργοποιήστε τα για να έχετε μόνο τη λαβή."
+  },
+  "explainAutoHide": {
+    "description": "Plain-language explanation under the auto-hide toggle.",
+    "message": "Οι γραμμές εξαφανίζονται μετά από 3 ήσυχα δευτερόλεπτα, ώστε τίποτα να μην σας αποσπά ενώ διαβάζετε. Κυλήστε ή αγγίξτε την άκρη και επιστρέφουν αμέσως."
+  },
+  "explainCustomColor": {
+    "description": "Plain-language explanation under the custom color picker.",
+    "message": "Διαλέξτε όποιο χρώμα θέλετε ή γράψτε τον κωδικό hex του — το μυστικό όνομα που έχει κάθε χρώμα, όπως #FF1E89 για το έντονο ροζ."
+  },
+  "explainEnabled": {
+    "description": "Plain-language explanation under the master switch.",
+    "message": "Ο μεγάλος διακόπτης. Ενεργό σημαίνει ότι έχετε τις μεγάλες γραμμές που πιάνονται εύκολα. Ανενεργό σημαίνει ότι επιστρέφουν οι λεπτές γραμμές του προγράμματος περιήγησης."
+  },
+  "explainHPosition": {
+    "description": "Plain-language explanation under the horizontal position picker.",
+    "message": "Πού βρίσκεται η γραμμή για αριστερά και δεξιά. Κάτω είναι το κανονικό. Επάνω την κρατά μακριά από πλαίσια συνομιλίας και χειριστήρια βίντεο στο κάτω μέρος."
+  },
+  "explainHorizontal": {
+    "description": "Plain-language explanation under the horizontal toggle.",
+    "message": "Η γραμμή στο κάτω μέρος που μετακινεί τη σελίδα αριστερά και δεξιά. Εμφανίζεται μόνο όταν η σελίδα είναι πολύ φαρδιά για να χωρέσει."
+  },
+  "explainMinThumb": {
+    "description": "Plain-language explanation under the minimum thumb slider.",
+    "message": "Σε μια πολύ μεγάλη σελίδα η λαβή μικραίνει. Αυτό είναι το μικρότερο μέγεθος που μπορεί να φτάσει, ώστε να πιάζεται πάντα εύκολα."
+  },
+  "explainPalette": {
+    "description": "Plain-language explanation under the palette picker.",
+    "message": "Η οικογένεια χρωμάτων για τις γραμμές. Υπάρχουν ειδικά σύνολα για κάθε είδος αχρωματοψίας, συν κλίμακα του γκρι, συν το δικό σας χρώμα."
+  },
+  "explainPausedSites": {
+    "description": "Plain-language explanation under the paused sites box.",
+    "message": "Ιστότοποι όπου θέλετε οι ροζ γραμμές να σας αφήσουν ήσυχους, ένας ανά γραμμή. Σε αυτούς τους ιστότοπους επιστρέφουν οι γραμμές του προγράμματος περιήγησης. Μετράνε και οι υποτομείς."
+  },
+  "explainPosition": {
+    "description": "Plain-language explanation under the position picker.",
+    "message": "Σε ποια πλευρά βρίσκεται η γραμμή για πάνω και κάτω. Δεξιά είναι το κανονικό. Αριστερά είναι ωραία για αριστερά χέρια ή όταν μια σελίδα βάζει τα κουμπιά της στα δεξιά."
+  },
+  "explainScrollDirection": {
+    "description": "Plain-language explanation under the scroll direction picker.",
+    "message": "Αυτόματο σημαίνει ότι η γραμμή ακολουθεί τη σελίδα: οι σελίδες στα αραβικά, εβραϊκά και ουρντού διαβάζονται από δεξιά προς τα αριστερά, οπότε η γραμμή καθρεφτίζεται. Αντίθετο αλλάζει το σύρσιμο, σαν να σπρώχνετε την ίδια τη σελίδα."
+  },
+  "explainSpeed": {
+    "description": "Plain-language explanation under the speed slider.",
+    "message": "Πόσο γρήγορα κινείται η σελίδα όταν σύρετε τη λαβή. Μισή ταχύτητα σημαίνει ότι η σελίδα κινείται πιο αργά από το δάχτυλό σας, οπότε το διάβασμα είναι πιο εύκολο."
+  },
+  "explainTooltips": {
+    "description": "Plain-language explanation under the tooltips toggle.",
+    "message": "Οι μικρές αναδυόμενες σημειώσεις που εξηγούν κάθε ρύθμιση όταν περνάτε από πάνω ή φτάνετε σε αυτή με καρτέλα. Απενεργοποιήστε το αν σας ενοχλούν οι αναδυόμενες σημειώσεις — οι γραπτές εξηγήσεις μένουν."
+  },
+  "explainVertical": {
+    "description": "Plain-language explanation under the vertical toggle.",
+    "message": "Η γραμμή στο πλάι που μετακινεί τη σελίδα πάνω και κάτω. Απενεργοποιήστε την αν θέλετε μόνο την κάτω γραμμή."
+  },
+  "explainWidth": {
+    "description": "Plain-language explanation under the width slider.",
+    "message": "Πόσο παχιά είναι η γραμμή. Μεγαλύτερη πιάζεται πιο εύκολα με το δάχτυλο. Μικρότερη πιάνει λιγότερο χώρο στη σελίδα."
+  },
+  "exportButton": {
+    "description": "Button: export settings to a file.",
+    "message": "Εξαγωγή ρυθμίσεων"
+  },
+  "footerBuiltBy": {
+    "description": "Footer credit line. Keep names, links and URLs exactly; translate 'Built by' and 'Open source'.",
+    "message": "Δημιουργήθηκε από Sonja Kelley · Dollhouse Deviants · Ανοιχτός κώδικας (MIT): <a href=\"https://github.com/musclehed03/deviant-pink-scrollbars\">github.com/musclehed03/deviant-pink-scrollbars</a> · <a href=\"https://dollhousedeviants.com\">dollhousedeviants.com</a>"
+  },
+  "footerNote": {
+    "description": "Footer privacy note.",
+    "message": "Δεν συλλέγονται δεδομένα. Οι ρυθμίσεις μένουν στο πρόγραμμα περιήγησής σας (και συγχρονίζονται με τον λογαριασμό του προγράμματος περιήγησης αν χρησιμοποιείτε συγχρονισμό). Τα σφάλματα μένουν σε αυτή τη συσκευή."
+  },
+  "hPositionBottom": {
+    "description": "Position option: bottom edge.",
+    "message": "Κάτω άκρη"
+  },
+  "hPositionLabel": {
+    "description": "Label for the horizontal bar position picker.",
+    "message": "Θέση οριζόντιας γραμμής"
+  },
+  "hPositionTop": {
+    "description": "Position option: top edge.",
+    "message": "Επάνω άκρη"
+  },
+  "headerSub": {
+    "description": "Sub-heading under the extension name on the options page; the version number follows. 'Dollhouse Deviants' and 'Sensory Suite' are names, keep them.",
+    "message": "Χειριστήρια Dollhouse Deviants™ Sensory Suite · έκδοση"
+  },
+  "hexError": {
+    "description": "Status shown when a typed hex code is not valid.",
+    "message": "Το hex χρειάζεται 6 ψηφία, όπως #FF1E89."
+  },
+  "importButton": {
+    "description": "Button: import settings from a file.",
+    "message": "Εισαγωγή ρυθμίσεων"
+  },
+  "importFailed": {
+    "description": "Status shown when an imported settings file cannot be read.",
+    "message": "Η εισαγωγή απέτυχε — αυτό το αρχείο δεν είναι έγκυρο JSON ρυθμίσεων."
+  },
+  "incognitoHeading": {
+    "description": "Section heading: incognito / private windows.",
+    "message": "Ανώνυμη περιήγηση"
+  },
+  "incognitoNote1": {
+    "description": "First paragraph of the incognito section.",
+    "message": "Αυτή η επέκταση μπορεί να τρέχει σε παράθυρα ανώνυμης/ιδιωτικής περιήγησης, αλλά μόνο αν το επιλέξετε εσείς — τα προγράμματα περιήγησης δεν αφήνουν ποτέ μια επέκταση να το ενεργοποιήσει μόνη της, και δεν υπάρχει κουμπί για αυτό σε αυτή τη σελίδα. Ο διακόπτης βρίσκεται στο πρόγραμμα περιήγησής σας:"
+  },
+  "incognitoNote2": {
+    "description": "Per-browser steps for allowing private windows. Keep browser names, the brave://, chrome://, edge:// and about: addresses, and the <strong> and <br> tags exactly; translate the menu words inside the <strong> tags to match the browser's own wording in that language where known.",
+    "message": "<strong>Brave:</strong> brave://extensions → Deviant Pink Scrollbars → <strong>Λεπτομέρειες</strong> → <strong>Να επιτρέπεται σε ιδιωτική περιήγηση</strong>.<br><strong>Chrome:</strong> chrome://extensions → Λεπτομέρειες → <strong>Να επιτρέπεται σε ανώνυμη περιήγηση</strong>.<br><strong>Edge:</strong> edge://extensions → Λεπτομέρειες → <strong>Να επιτρέπεται σε InPrivate</strong>.<br><strong>Firefox:</strong> about:addons → Deviant Pink Scrollbars → <strong>Εκτέλεση σε ιδιωτικά παράθυρα: Να επιτρέπεται</strong>."
+  },
+  "incognitoNote3": {
+    "description": "Last paragraph of the incognito section.",
+    "message": "Οι ρυθμίσεις ισχύουν και εκεί. Τα σφάλματα δεν καταγράφονται ποτέ από ιδιωτικές σελίδες."
+  },
+  "labelArrows": {
+    "description": "Label for the arrow buttons toggle.",
+    "message": "Κουμπιά βέλους"
+  },
+  "labelEnabled": {
+    "description": "Label for the master on/off switch.",
+    "message": "Γραμμές κύλισης ενεργές"
+  },
+  "labelHorizontal": {
+    "description": "Label for the horizontal bar toggle.",
+    "message": "Οριζόντια γραμμή (κάτω άκρη)"
+  },
+  "labelTooltips": {
+    "description": "Label for the tooltips toggle.",
+    "message": "Συμβουλές εργαλείου σε αυτή τη σελίδα"
+  },
+  "labelVertical": {
+    "description": "Label for the vertical bar toggle.",
+    "message": "Κάθετη γραμμή (δεξιά άκρη)"
+  },
+  "minThumbLabel": {
+    "description": "Label for the minimum thumb slider; the pixel value follows.",
+    "message": "Ελάχιστο μήκος λαβής:"
+  },
+  "pageTitle": {
+    "description": "Options page browser-tab title.",
+    "message": "Deviant Pink Scrollbars — Ρυθμίσεις"
+  },
+  "paletteAchromatopsia": {
+    "description": "Palette option. Keep the medical terms; translate the part in parentheses.",
+    "message": "Achromatopsia / monochromacy (χωρίς χρώμα)"
+  },
+  "paletteCustom": {
+    "description": "Palette option: custom color.",
+    "message": "Προσαρμοσμένο — φέρτε το δικό σας hex"
+  },
+  "paletteCyan": {
+    "description": "Palette option: cyan.",
+    "message": "Κυανό"
+  },
+  "paletteDeuteranomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Deuteranomaly (αδύναμο πράσινο)"
+  },
+  "paletteDeuteranopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Deuteranopia (χωρίς πράσινο)"
+  },
+  "paletteGrayscale": {
+    "description": "Palette option: grayscale.",
+    "message": "Κλίμακα του γκρι"
+  },
+  "paletteGroupColorblind": {
+    "description": "Group label for the color-blind palettes.",
+    "message": "Υποστήριξη αχρωματοψίας"
+  },
+  "paletteLabel": {
+    "description": "Label for the palette picker.",
+    "message": "Παλέτα χρωμάτων"
+  },
+  "palettePink": {
+    "description": "Palette option. 'Deviant Pink' is the palette name, keep it; translate '(default)'.",
+    "message": "Deviant Pink (προεπιλογή)"
+  },
+  "paletteProtanomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Protanomaly (αδύναμο κόκκινο)"
+  },
+  "paletteProtanopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Protanopia (χωρίς κόκκινο)"
+  },
+  "paletteTritanomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Tritanomaly (αδύναμο μπλε)"
+  },
+  "paletteTritanopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Tritanopia (χωρίς μπλε)"
+  },
+  "paletteWhite": {
+    "description": "Palette option: white, high contrast.",
+    "message": "Λευκό / υψηλή αντίθεση"
+  },
+  "pausedSitesLabel": {
+    "description": "Label for the paused sites text box.",
+    "message": "Ιστότοποι σε παύση (ένας ανά γραμμή)"
+  },
+  "pausedSitesPlaceholder": {
+    "description": "Example sites in the paused sites box. Example domains stay the same in every language.",
+    "message": "example.com\nbank.example.org"
+  },
+  "positionLabel": {
+    "description": "Label for the vertical bar position picker.",
+    "message": "Θέση κάθετης γραμμής"
+  },
+  "positionLeft": {
+    "description": "Position option: left edge.",
+    "message": "Αριστερή άκρη"
+  },
+  "positionRight": {
+    "description": "Position option: right edge.",
+    "message": "Δεξιά άκρη"
+  },
+  "previewLabel": {
+    "description": "Heading for the live test area.",
+    "message": "Δοκιμάστε το εδώ — δεν χρειάζεται να φύγετε από αυτή τη σελίδα"
+  },
+  "previewNote": {
+    "description": "Note under the test area heading.",
+    "message": "Αυτό το πλαίσιο δοκιμής χρησιμοποιεί τις ρυθμίσεις σας στο πραγματικό μέγεθος, στην πλευρά που διαλέξατε. Σύρετε τις λαβές, πατήστε τα βέλη, ελέγξτε το πιάσιμο και την ταχύτητα — αλλάξτε οποιαδήποτε ρύθμιση παραπάνω και το πλαίσιο δοκιμής αλλάζει μαζί, εδώ ακριβώς."
+  },
+  "reportErrorButton": {
+    "description": "Button: open a bug report form.",
+    "message": "Αναφορά σφάλματος (δωρεάν)"
+  },
+  "resetButton": {
+    "description": "Button: reset all settings.",
+    "message": "Επαναφορά στις προεπιλογές"
+  },
+  "saveFailed": {
+    "description": "Status shown when saving fails; the browser's error wording follows.",
+    "message": "Δεν ήταν δυνατή η αποθήκευση: $error$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "QUOTA_BYTES quota exceeded"
+      }
+    }
+  },
+  "savedOk": {
+    "description": "Status shown after settings save.",
+    "message": "Αποθηκεύτηκε — οι ανοιχτές σελίδες ενημερώνονται αμέσως."
+  },
+  "scrollDirectionAuto": {
+    "description": "Scroll direction option: automatic.",
+    "message": "Αυτόματο — ακολουθεί την κατεύθυνση σελίδας (με επίγνωση RTL)"
+  },
+  "scrollDirectionLabel": {
+    "description": "Label for the scroll direction picker.",
+    "message": "Κατεύθυνση κύλισης"
+  },
+  "scrollDirectionNormal": {
+    "description": "Scroll direction option: normal.",
+    "message": "Κανονική"
+  },
+  "scrollDirectionOpposite": {
+    "description": "Scroll direction option: opposite.",
+    "message": "Αντίθετη (φυσική κύλιση)"
+  },
+  "speedFaster": {
+    "description": "Drag speed wording.",
+    "message": "πιο γρήγορα ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.75"
+      }
+    }
+  },
+  "speedFull": {
+    "description": "Drag speed wording for full speed.",
+    "message": "πλήρης ταχύτητα"
+  },
+  "speedHalf": {
+    "description": "Drag speed wording for the default half speed.",
+    "message": "μισή ταχύτητα"
+  },
+  "speedLabel": {
+    "description": "Label for the drag speed slider; the speed wording follows.",
+    "message": "Ταχύτητα σύρσης:"
+  },
+  "speedSlow": {
+    "description": "Drag speed wording.",
+    "message": "αργά ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.4"
+      }
+    }
+  },
+  "speedVerySlow": {
+    "description": "Drag speed wording for the slowest settings.",
+    "message": "πολύ αργά ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.25"
+      }
+    }
+  },
+  "suggestButton": {
+    "description": "Button: open a suggestion form.",
+    "message": "Προτείνετε μια λειτουργία (δωρεάν)"
+  },
+  "suggestTitle": {
+    "description": "Pre-filled GitHub issue title for a suggestion.",
+    "message": "Πρόταση"
+  },
+  "suggestWhatHelps": {
+    "description": "Suggestion form prompt.",
+    "message": "Τι θα βοηθούσε:"
+  },
+  "suggestWhoHelps": {
+    "description": "Suggestion form prompt.",
+    "message": "Ποιον βοηθά / πότε:"
+  },
+  "suiteHeading": {
+    "description": "Section heading. 'Sensory Suite' is the name of the settings suite, keep it.",
+    "message": "Sensory Suite"
+  },
+  "suiteNote": {
+    "description": "Intro paragraph on the options page.",
+    "message": "Φτιαγμένο για δάχτυλα, οθόνες αφής, ευαισθησία στο φως, αχρωματοψία και μυαλά που δεν αντέχουν επιπλέον διέγερση ενώ διαβάζουν. Οι αλλαγές αποθηκεύονται αυτόματα και ισχύουν αμέσως στις ανοιχτές σελίδες."
+  },
+  "supportHeading": {
+    "description": "Section heading: support the developer.",
+    "message": "Στηρίξτε τον προγραμματιστή — δωρεάν, από επιλογή"
+  },
+  "supportNote1": {
+    "description": "First paragraph of the support section.",
+    "message": "Αυτή η επέκταση είναι δωρεάν και δεν συλλέγει τίποτα. Αν θέλετε να βοηθήσετε, μπορείτε — εντελώς από επιλογή, τίποτα δεν στέλνεται αν δεν πατήσετε ένα κουμπί και ολοκληρώσετε τη φόρμα μόνοι σας:"
+  },
+  "supportNote2": {
+    "description": "Second paragraph of the support section. Keep the <strong> tags around the translated 'Copy errors' button name.",
+    "message": "Η αναφορά σφάλματος επισυνάπτει μόνο ό,τι επικολλήσετε — χρησιμοποιήστε πρώτα το <strong>Αντιγραφή σφαλμάτων</strong> παρακάτω αν θέλετε να συμπεριληφθεί η καταγεγραμμένη λίστα. Δωρεές μπορεί να έρθουν αργότερα· για τώρα, μια καλή αναφορά σφάλματος ή πρόταση είναι η καλύτερη στήριξη που υπάρχει. ❤️"
+  },
+  "testAreaLabel": {
+    "description": "Accessible label for the test box.",
+    "message": "Περιοχή δοκιμής γραμμής κύλισης. Σύρετε τις ροζ λαβές ή χρησιμοποιήστε τα πλήκτρα βέλους."
+  },
+  "testLine": {
+    "description": "One line of filler text inside the test box.",
+    "message": "Γραμμή $num$ — σύρετε τη ροζ λαβή, πατήστε ένα βέλος, νιώστε την ταχύτητα. Αυτή η γραμμή είναι φαρδιά επίτηδες, ώστε η πλαϊνή γραμμή να έχει κάπου να πάει → → →",
+    "placeholders": {
+      "num": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "testReadout": {
+    "description": "Status line under the test box reporting the test scroll position.",
+    "message": "Θέση δοκιμής: κάτω $down$%, κατά πλάτος $across$% · γραμμή $width$px · ταχύτητα σύρσης $speed$.",
+    "placeholders": {
+      "across": {
+        "content": "$2",
+        "example": "10"
+      },
+      "down": {
+        "content": "$1",
+        "example": "25"
+      },
+      "speed": {
+        "content": "$4",
+        "example": "half speed"
+      },
+      "width": {
+        "content": "$3",
+        "example": "50"
+      }
+    }
+  },
+  "testScrollDown": {
+    "description": "Accessible label for the test down arrow.",
+    "message": "Κύλιση δοκιμής προς τα κάτω"
+  },
+  "testScrollLeft": {
+    "description": "Accessible label for the test left arrow.",
+    "message": "Κύλιση δοκιμής προς τα αριστερά"
+  },
+  "testScrollRight": {
+    "description": "Accessible label for the test right arrow.",
+    "message": "Κύλιση δοκιμής προς τα δεξιά"
+  },
+  "testScrollUp": {
+    "description": "Accessible label for the test up arrow.",
+    "message": "Κύλιση δοκιμής προς τα πάνω"
+  },
+  "tipArrowStep": {
+    "description": "Tooltip for the arrow step picker.",
+    "message": "Αν διαλέξετε μεγαλύτερο άλμα, κάθε πάτημα βέλους θα μετακινεί τη σελίδα πιο μακριά."
+  },
+  "tipArrows": {
+    "description": "Tooltip for the arrow buttons toggle.",
+    "message": "Αν το ενεργοποιήσετε, θα μπουν μεγάλα τριγωνικά κουμπιά που πατιούνται στα άκρα κάθε γραμμής."
+  },
+  "tipAutoHide": {
+    "description": "Tooltip for the auto-hide toggle.",
+    "message": "Αν το ενεργοποιήσετε, οι γραμμές θα εξαφανίζονται μετά από 3 ήσυχα δευτερόλεπτα. Η κύλιση ή το άγγιγμα της άκρης τις επιστρέφει. Δεν κρύβονται ποτέ ενώ σύρετε."
+  },
+  "tipClearErrors": {
+    "description": "Tooltip for the clear errors button.",
+    "message": "Διαγράψτε τα καταγεγραμμένα σφάλματα από αυτή τη συσκευή."
+  },
+  "tipCopyErrors": {
+    "description": "Tooltip for the copy errors button.",
+    "message": "Αντιγράψτε τη λίστα σφαλμάτων, ώστε να την επικολλήσετε σε μια αναφορά σφάλματος."
+  },
+  "tipCustomColor": {
+    "description": "Tooltip for the custom color picker.",
+    "message": "Αν διαλέξετε ένα χρώμα εδώ, η λαβή θα βαφτεί ακριβώς αυτό το χρώμα. Μπορείτε επίσης να γράψετε έναν κωδικό hex δίπλα."
+  },
+  "tipCustomColorHex": {
+    "description": "Tooltip for the hex code field.",
+    "message": "Αν γράψετε έναν κωδικό hex όπως #FF1E89 και πατήσετε Tab, η λαβή θα βαφτεί ακριβώς αυτό το χρώμα."
+  },
+  "tipEnabled": {
+    "description": "Tooltip for the master switch.",
+    "message": "Αν το ενεργοποιήσετε, θα έχετε μεγάλες γραμμές σε μέγεθος δαχτύλου σε κάθε σελίδα. Αν το απενεργοποιήσετε, επιστρέφουν οι λεπτές γραμμές του προγράμματος περιήγησης."
+  },
+  "tipExport": {
+    "description": "Tooltip for the export button.",
+    "message": "Κατεβάστε τις ρυθμίσεις σας ως αρχείο που μπορείτε να κρατήσετε ή να μοιραστείτε."
+  },
+  "tipHPosition": {
+    "description": "Tooltip for the horizontal bar position picker.",
+    "message": "Αν διαλέξετε Επάνω, η γραμμή αριστερά-δεξιά θα μετακινηθεί στην επάνω άκρη, μακριά από πλαίσια συνομιλίας. Αν διαλέξετε Κάτω, επιστρέφει."
+  },
+  "tipHorizontal": {
+    "description": "Tooltip for the horizontal bar toggle.",
+    "message": "Αν το ενεργοποιήσετε, θα εμφανιστεί η κάτω γραμμή για μετακίνηση αριστερά και δεξιά, αλλά μόνο όταν η σελίδα είναι πολύ φαρδιά."
+  },
+  "tipImport": {
+    "description": "Tooltip for the import button.",
+    "message": "Φορτώστε ρυθμίσεις από ένα αρχείο που εξαγάγατε νωρίτερα."
+  },
+  "tipMinThumb": {
+    "description": "Tooltip for the minimum thumb slider.",
+    "message": "Σύρετε δεξιά και η λαβή δεν θα μικρύνει ποτέ κάτω από αυτό το μέγεθος, ακόμη και σε πολύ μεγάλες σελίδες."
+  },
+  "tipPalette": {
+    "description": "Tooltip for the palette picker.",
+    "message": "Αν διαλέξετε ένα σύνολο χρωμάτων, οι γραμμές θα αλλάξουν χρώμα αμέσως. Τα σύνολα για αχρωματοψία είναι φτιαγμένα ώστε η λαβή να ξεχωρίζει πάντα από την τροχιά."
+  },
+  "tipPausedSites": {
+    "description": "Tooltip for the paused sites text box.",
+    "message": "Αν γράψετε έναν ιστότοπο εδώ, οι ροζ γραμμές θα απενεργοποιηθούν σε αυτόν τον ιστότοπο και θα επιστρέψουν οι κανονικές του γραμμές. Ένας ιστότοπος ανά γραμμή."
+  },
+  "tipPosition": {
+    "description": "Tooltip for the vertical bar position picker.",
+    "message": "Αν διαλέξετε Αριστερά, η πλαϊνή γραμμή θα μετακινηθεί στην αριστερή άκρη. Αν διαλέξετε Δεξιά, επιστρέφει εκεί που την περιμένουν οι περισσότεροι."
+  },
+  "tipReportError": {
+    "description": "Tooltip for the report button.",
+    "message": "Ανοίξτε μια προ-συμπληρωμένη αναφορά σφάλματος. Τίποτα δεν στέλνεται μέχρι να την υποβάλετε εκεί."
+  },
+  "tipReset": {
+    "description": "Tooltip for the reset button.",
+    "message": "Επιστροφή σε 50px Deviant Pink, μισή ταχύτητα, όλα ενεργά."
+  },
+  "tipScrollDirection": {
+    "description": "Tooltip for the scroll direction picker.",
+    "message": "Το Αυτόματο θα καθρεφτίσει τη γραμμή σε σελίδες από δεξιά προς τα αριστερά όπως τα αραβικά. Το Αντίθετο θα αλλάξει το σύρσιμο, ώστε να νιώθετε ότι σπρώχνετε τη σελίδα."
+  },
+  "tipSpeed": {
+    "description": "Tooltip for the drag speed slider.",
+    "message": "Σύρετε αριστερά και η σελίδα κινείται πιο αργά από το δάχτυλό σας, κάτι που διαβάζεται πιο εύκολα. Σύρετε δεξιά για πλήρη ταχύτητα."
+  },
+  "tipSuggest": {
+    "description": "Tooltip for the suggest button.",
+    "message": "Ανοίξτε μια προ-συμπληρωμένη φόρμα πρότασης. Τίποτα δεν στέλνεται μέχρι να την υποβάλετε εκεί."
+  },
+  "tipTooltips": {
+    "description": "Tooltip for the tooltips toggle.",
+    "message": "Αν το ενεργοποιήσετε, θα εμφανίζονται μικρές αναδυόμενες εξηγήσεις σαν αυτή. Οι γραπτές εξηγήσεις κάτω από κάθε ρύθμιση μένουν πάντα."
+  },
+  "tipVertical": {
+    "description": "Tooltip for the vertical bar toggle.",
+    "message": "Αν το ενεργοποιήσετε, θα εμφανιστεί η πλαϊνή γραμμή για μετακίνηση πάνω και κάτω."
+  },
+  "tipWidth": {
+    "description": "Tooltip for the width slider.",
+    "message": "Σύρετε δεξιά και η γραμμή γίνεται πιο παχιά και πιάζεται πιο εύκολα. Σύρετε αριστερά και πιάνει λιγότερο χώρο."
+  },
+  "widthLabel": {
+    "description": "Label for the width slider; the pixel value follows.",
+    "message": "Πλάτος γραμμής κύλισης:"
+  }
+}

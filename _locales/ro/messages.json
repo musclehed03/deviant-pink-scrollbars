@@ -1,0 +1,646 @@
+{
+  "appDesc": {
+    "description": "Extension description shown in the browser's extension manager and store listings.",
+    "message": "Bare de derulare roz, mari cât degetul, cu butoane săgeată mari pe fiecare pagină web, la fel ca în ferestrele sistemului."
+  },
+  "appName": {
+    "description": "Extension name. Brand name, do not translate.",
+    "message": "Deviant Pink Scrollbars"
+  },
+  "arrowStepLabel": {
+    "description": "Label for the arrow step picker.",
+    "message": "Pasul butonului săgeată"
+  },
+  "arrowStepLarge": {
+    "description": "Arrow step option: large.",
+    "message": "Salt mare"
+  },
+  "arrowStepMedium": {
+    "description": "Arrow step option: medium; translate '(default)'.",
+    "message": "Salt mediu (implicit)"
+  },
+  "arrowStepSmall": {
+    "description": "Arrow step option: small.",
+    "message": "Salt mic"
+  },
+  "autoHideLabel": {
+    "description": "Label for the auto-hide toggle.",
+    "message": "Ascunde automat când nu este folosit"
+  },
+  "bugRecordedErrors": {
+    "description": "Bug report form prompt. 'Copy errors' is the button name; use its translation.",
+    "message": "Erori înregistrate (lipește-le din Copiază erorile dacă vrei să fie incluse):"
+  },
+  "bugSettings": {
+    "description": "Bug report line describing the current settings. The palette value is an internal palette name and stays as-is.",
+    "message": "Setări: bară $width$px, paletă $palette$, viteză de tragere $speed$",
+    "placeholders": {
+      "palette": {
+        "content": "$2",
+        "example": "pink"
+      },
+      "speed": {
+        "content": "$3",
+        "example": "0.5"
+      },
+      "width": {
+        "content": "$1",
+        "example": "50"
+      }
+    }
+  },
+  "bugTitle": {
+    "description": "Pre-filled GitHub issue title for a bug report.",
+    "message": "Raport de eroare"
+  },
+  "bugWhatExpected": {
+    "description": "Bug report form prompt.",
+    "message": "Ce mă așteptam:"
+  },
+  "bugWhatHappened": {
+    "description": "Bug report form prompt.",
+    "message": "Ce s-a întâmplat:"
+  },
+  "clearErrorsButton": {
+    "description": "Button: delete the recorded errors.",
+    "message": "Șterge erorile"
+  },
+  "copiedOk": {
+    "description": "Status after copying the error list.",
+    "message": "Copiat — lipește-l într-un raport de eroare."
+  },
+  "copyErrorsButton": {
+    "description": "Button: copy the error list.",
+    "message": "Copiază erorile"
+  },
+  "copyFailed": {
+    "description": "Status when copying the error list fails.",
+    "message": "Copierea a eșuat — selectează lista și copiaz-o manual."
+  },
+  "customColorHexLabel": {
+    "description": "Accessible label for the hex code text field.",
+    "message": "Cod hexazecimal pentru culoarea personalizată"
+  },
+  "customColorLabel": {
+    "description": "Label for the custom color picker.",
+    "message": "Culoare personalizată pentru cursor"
+  },
+  "errorAt": {
+    "description": "Word before the file name in an error list entry.",
+    "message": "la"
+  },
+  "errorListLabel": {
+    "description": "Accessible label for the error list.",
+    "message": "Erori înregistrate"
+  },
+  "errorPage": {
+    "description": "Word before the page address in an error list entry.",
+    "message": "pagină"
+  },
+  "errorSeenTimes": {
+    "description": "Note in the error list when the same error happened more than once.",
+    "message": "(văzut de $count$ ori)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "errorsCopyHeader": {
+    "description": "First line of the copied error list. Brand name stays.",
+    "message": "Erori Deviant Pink Scrollbars:"
+  },
+  "errorsCountMany": {
+    "description": "Error count line when more than one error is recorded.",
+    "message": "$count$ erori înregistrate pe acest dispozitiv.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "errorsCountOne": {
+    "description": "Error count line when exactly one error is recorded.",
+    "message": "$count$ eroare înregistrată pe acest dispozitiv.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "errorsHeading": {
+    "description": "Section heading: recorded errors.",
+    "message": "Erori adunate"
+  },
+  "errorsNone": {
+    "description": "Shown when the error list is empty.",
+    "message": "Nicio eroare înregistrată."
+  },
+  "errorsNote": {
+    "description": "Note in the errors section.",
+    "message": "Dacă bara de derulare însăși întâlnește o eroare, ea este notată aici, doar pe acest dispozitiv — nu este trimisă nicăieri. Copiază lista într-un raport de eroare dacă ceva pare greșit."
+  },
+  "explainArrowStep": {
+    "description": "Plain-language explanation under the arrow step picker.",
+    "message": "Cât de departe sare pagina la o atingere a unui buton săgeată. Salt mic, salt mediu sau salt mare."
+  },
+  "explainArrows": {
+    "description": "Plain-language explanation under the arrows toggle.",
+    "message": "Butoanele mari în formă de triunghi de la capetele fiecărei bare. Atinge unul și pagina sare puțin. Dezactivează-le dacă vrei doar cursorul."
+  },
+  "explainAutoHide": {
+    "description": "Plain-language explanation under the auto-hide toggle.",
+    "message": "Barele dispar după 3 secunde de liniște, ca să nu te distragă nimic în timp ce citești. Derulează sau atinge marginea și revin imediat."
+  },
+  "explainCustomColor": {
+    "description": "Plain-language explanation under the custom color picker.",
+    "message": "Alege orice culoare îți place sau scrie codul ei hexazecimal — numele secret pe care îl are fiecare culoare, cum ar fi #FF1E89 pentru roz aprins."
+  },
+  "explainEnabled": {
+    "description": "Plain-language explanation under the master switch.",
+    "message": "Comutatorul mare. Activat înseamnă că primești barele mari, ușor de apucat. Dezactivat înseamnă că revin barele subțiri proprii ale browserului."
+  },
+  "explainHPosition": {
+    "description": "Plain-language explanation under the horizontal position picker.",
+    "message": "Unde se află bara pentru stânga-dreapta. Jos este normal. Sus o ține departe de căsuțele de chat și de comenzile video de jos."
+  },
+  "explainHorizontal": {
+    "description": "Plain-language explanation under the horizontal toggle.",
+    "message": "Bara de jos care mișcă pagina la stânga și la dreapta. Apare doar când pagina este prea lată ca să încapă."
+  },
+  "explainMinThumb": {
+    "description": "Plain-language explanation under the minimum thumb slider.",
+    "message": "Pe o pagină foarte lungă, cursorul se micșorează. Aceasta este cea mai mică dimensiune permisă, ca să poată fi mereu apucat."
+  },
+  "explainPalette": {
+    "description": "Plain-language explanation under the palette picker.",
+    "message": "Familia de culori pentru bare. Există seturi speciale pentru fiecare tip de daltonism, plus tonuri de gri, plus culoarea ta proprie."
+  },
+  "explainPausedSites": {
+    "description": "Plain-language explanation under the paused sites box.",
+    "message": "Site-uri unde vrei ca barele roz să te lase în pace, câte unul pe linie. Pe acele site-uri revin barele proprii ale browserului. Subdomeniile contează și ele."
+  },
+  "explainPosition": {
+    "description": "Plain-language explanation under the position picker.",
+    "message": "Pe ce parte se află bara pentru sus-jos. Dreapta este normal. Stânga este bună pentru mâna stângă sau când o pagină își pune butoanele pe dreapta."
+  },
+  "explainScrollDirection": {
+    "description": "Plain-language explanation under the scroll direction picker.",
+    "message": "Automat înseamnă că bara urmează pagina: paginile în arabă, ebraică și urdu se citesc de la dreapta la stânga, așa că bara se oglindește. Invers răstoarnă tragerea, ca și cum ai împinge pagina însăși."
+  },
+  "explainSpeed": {
+    "description": "Plain-language explanation under the speed slider.",
+    "message": "Cât de repede se mișcă pagina când tragi cursorul. Jumătate de viteză înseamnă că pagina se mișcă mai încet decât degetul tău, așa că cititul este mai ușor."
+  },
+  "explainTooltips": {
+    "description": "Plain-language explanation under the tooltips toggle.",
+    "message": "Micile note care apar și explică fiecare setare când treci cu mouse-ul peste ea sau ajungi la ea cu Tab. Dezactivează-le dacă te deranjează — explicațiile scrise rămân."
+  },
+  "explainVertical": {
+    "description": "Plain-language explanation under the vertical toggle.",
+    "message": "Bara din lateral care mișcă pagina în sus și în jos. Dezactiveaz-o dacă vrei doar bara de jos."
+  },
+  "explainWidth": {
+    "description": "Plain-language explanation under the width slider.",
+    "message": "Cât de groasă este bara. Mai mare este mai ușor de apucat cu degetul. Mai mică ocupă mai puțin din pagină."
+  },
+  "exportButton": {
+    "description": "Button: export settings to a file.",
+    "message": "Exportă setările"
+  },
+  "footerBuiltBy": {
+    "description": "Footer credit line. Keep names, links and URLs exactly; translate 'Built by' and 'Open source'.",
+    "message": "Creat de Sonja Kelley · Dollhouse Deviants · Cod sursă deschis (MIT): <a href=\"https://github.com/musclehed03/deviant-pink-scrollbars\">github.com/musclehed03/deviant-pink-scrollbars</a> · <a href=\"https://dollhousedeviants.com\">dollhousedeviants.com</a>"
+  },
+  "footerNote": {
+    "description": "Footer privacy note.",
+    "message": "Nu se colectează date. Setările rămân în browserul tău (și se sincronizează cu contul browserului dacă folosești sincronizarea). Erorile rămân pe acest dispozitiv."
+  },
+  "hPositionBottom": {
+    "description": "Position option: bottom edge.",
+    "message": "Marginea de jos"
+  },
+  "hPositionLabel": {
+    "description": "Label for the horizontal bar position picker.",
+    "message": "Poziția barei orizontale"
+  },
+  "hPositionTop": {
+    "description": "Position option: top edge.",
+    "message": "Marginea de sus"
+  },
+  "headerSub": {
+    "description": "Sub-heading under the extension name on the options page; the version number follows. 'Dollhouse Deviants' and 'Sensory Suite' are names, keep them.",
+    "message": "Comenzile Dollhouse Deviants™ Sensory Suite · versiunea"
+  },
+  "hexError": {
+    "description": "Status shown when a typed hex code is not valid.",
+    "message": "Codul hexazecimal trebuie să aibă 6 cifre, ca #FF1E89."
+  },
+  "importButton": {
+    "description": "Button: import settings from a file.",
+    "message": "Importă setările"
+  },
+  "importFailed": {
+    "description": "Status shown when an imported settings file cannot be read.",
+    "message": "Importul a eșuat — acel fișier nu este un JSON de setări valid."
+  },
+  "incognitoHeading": {
+    "description": "Section heading: incognito / private windows.",
+    "message": "Incognito"
+  },
+  "incognitoNote1": {
+    "description": "First paragraph of the incognito section.",
+    "message": "Această extensie poate rula în ferestre incognito/private, dar numai dacă o selectezi tu — browserele nu permit niciodată unei extensii să activeze singură acest lucru și nu există niciun buton pentru asta pe această pagină. Comutatorul se află în browserul tău:"
+  },
+  "incognitoNote2": {
+    "description": "Per-browser steps for allowing private windows. Keep browser names, the brave://, chrome://, edge:// and about: addresses, and the <strong> and <br> tags exactly; translate the menu words inside the <strong> tags to match the browser's own wording in that language where known.",
+    "message": "<strong>Brave:</strong> brave://extensions → Deviant Pink Scrollbars → <strong>Detalii</strong> → <strong>Permite în modul privat</strong>.<br><strong>Chrome:</strong> chrome://extensions → Detalii → <strong>Permite în modul incognito</strong>.<br><strong>Edge:</strong> edge://extensions → Detalii → <strong>Permite în InPrivate</strong>.<br><strong>Firefox:</strong> about:addons → Deviant Pink Scrollbars → <strong>Rulează în ferestre private: Permite</strong>."
+  },
+  "incognitoNote3": {
+    "description": "Last paragraph of the incognito section.",
+    "message": "Setările se aplică și acolo. Erorile nu sunt înregistrate niciodată de pe pagini private."
+  },
+  "labelArrows": {
+    "description": "Label for the arrow buttons toggle.",
+    "message": "Butoane săgeată"
+  },
+  "labelEnabled": {
+    "description": "Label for the master on/off switch.",
+    "message": "Bare de derulare activate"
+  },
+  "labelHorizontal": {
+    "description": "Label for the horizontal bar toggle.",
+    "message": "Bară orizontală (marginea de jos)"
+  },
+  "labelTooltips": {
+    "description": "Label for the tooltips toggle.",
+    "message": "Indicii pe această pagină"
+  },
+  "labelVertical": {
+    "description": "Label for the vertical bar toggle.",
+    "message": "Bară verticală (marginea din dreapta)"
+  },
+  "minThumbLabel": {
+    "description": "Label for the minimum thumb slider; the pixel value follows.",
+    "message": "Lungimea minimă a cursorului:"
+  },
+  "pageTitle": {
+    "description": "Options page browser-tab title.",
+    "message": "Deviant Pink Scrollbars — Setări"
+  },
+  "paletteAchromatopsia": {
+    "description": "Palette option. Keep the medical terms; translate the part in parentheses.",
+    "message": "Achromatopsia / monochromacy (fără culoare)"
+  },
+  "paletteCustom": {
+    "description": "Palette option: custom color.",
+    "message": "Personalizat — adu propriul cod hexazecimal"
+  },
+  "paletteCyan": {
+    "description": "Palette option: cyan.",
+    "message": "Cyan"
+  },
+  "paletteDeuteranomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Deuteranomaly (verde slăbit)"
+  },
+  "paletteDeuteranopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Deuteranopia (fără verde)"
+  },
+  "paletteGrayscale": {
+    "description": "Palette option: grayscale.",
+    "message": "Tonuri de gri"
+  },
+  "paletteGroupColorblind": {
+    "description": "Group label for the color-blind palettes.",
+    "message": "Suport pentru daltonism"
+  },
+  "paletteLabel": {
+    "description": "Label for the palette picker.",
+    "message": "Paletă de culori"
+  },
+  "palettePink": {
+    "description": "Palette option. 'Deviant Pink' is the palette name, keep it; translate '(default)'.",
+    "message": "Deviant Pink (implicit)"
+  },
+  "paletteProtanomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Protanomaly (roșu slăbit)"
+  },
+  "paletteProtanopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Protanopia (fără roșu)"
+  },
+  "paletteTritanomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Tritanomaly (albastru slăbit)"
+  },
+  "paletteTritanopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Tritanopia (fără albastru)"
+  },
+  "paletteWhite": {
+    "description": "Palette option: white, high contrast.",
+    "message": "Alb / contrast ridicat"
+  },
+  "pausedSitesLabel": {
+    "description": "Label for the paused sites text box.",
+    "message": "Site-uri puse pe pauză (unul pe linie)"
+  },
+  "pausedSitesPlaceholder": {
+    "description": "Example sites in the paused sites box. Example domains stay the same in every language.",
+    "message": "example.com\nbank.example.org"
+  },
+  "positionLabel": {
+    "description": "Label for the vertical bar position picker.",
+    "message": "Poziția barei verticale"
+  },
+  "positionLeft": {
+    "description": "Position option: left edge.",
+    "message": "Marginea din stânga"
+  },
+  "positionRight": {
+    "description": "Position option: right edge.",
+    "message": "Marginea din dreapta"
+  },
+  "previewLabel": {
+    "description": "Heading for the live test area.",
+    "message": "Încearcă aici — nu trebuie să părăsești această pagină"
+  },
+  "previewNote": {
+    "description": "Note under the test area heading.",
+    "message": "Această casetă de test folosește setările tale la dimensiunea reală, pe partea pe care ai ales-o. Trage cursoarele, atinge săgețile, verifică prinderea și viteza — schimbă orice setare mai sus și caseta de test se schimbă odată cu ea, chiar aici."
+  },
+  "reportErrorButton": {
+    "description": "Button: open a bug report form.",
+    "message": "Raportează o eroare (gratuit)"
+  },
+  "resetButton": {
+    "description": "Button: reset all settings.",
+    "message": "Resetează la valorile implicite"
+  },
+  "saveFailed": {
+    "description": "Status shown when saving fails; the browser's error wording follows.",
+    "message": "Nu s-a putut salva: $error$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "QUOTA_BYTES quota exceeded"
+      }
+    }
+  },
+  "savedOk": {
+    "description": "Status shown after settings save.",
+    "message": "Salvat — paginile deschise se actualizează imediat."
+  },
+  "scrollDirectionAuto": {
+    "description": "Scroll direction option: automatic.",
+    "message": "Automat — urmează direcția paginii (ține cont de RTL)"
+  },
+  "scrollDirectionLabel": {
+    "description": "Label for the scroll direction picker.",
+    "message": "Direcția de derulare"
+  },
+  "scrollDirectionNormal": {
+    "description": "Scroll direction option: normal.",
+    "message": "Normală"
+  },
+  "scrollDirectionOpposite": {
+    "description": "Scroll direction option: opposite.",
+    "message": "Inversă (derulare naturală)"
+  },
+  "speedFaster": {
+    "description": "Drag speed wording.",
+    "message": "mai repede ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.75"
+      }
+    }
+  },
+  "speedFull": {
+    "description": "Drag speed wording for full speed.",
+    "message": "viteză completă"
+  },
+  "speedHalf": {
+    "description": "Drag speed wording for the default half speed.",
+    "message": "jumătate de viteză"
+  },
+  "speedLabel": {
+    "description": "Label for the drag speed slider; the speed wording follows.",
+    "message": "Viteză de tragere:"
+  },
+  "speedSlow": {
+    "description": "Drag speed wording.",
+    "message": "încet ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.4"
+      }
+    }
+  },
+  "speedVerySlow": {
+    "description": "Drag speed wording for the slowest settings.",
+    "message": "foarte încet ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.25"
+      }
+    }
+  },
+  "suggestButton": {
+    "description": "Button: open a suggestion form.",
+    "message": "Sugerează o funcție (gratuit)"
+  },
+  "suggestTitle": {
+    "description": "Pre-filled GitHub issue title for a suggestion.",
+    "message": "Sugestie"
+  },
+  "suggestWhatHelps": {
+    "description": "Suggestion form prompt.",
+    "message": "Ce ar ajuta:"
+  },
+  "suggestWhoHelps": {
+    "description": "Suggestion form prompt.",
+    "message": "Pe cine ajută / când:"
+  },
+  "suiteHeading": {
+    "description": "Section heading. 'Sensory Suite' is the name of the settings suite, keep it.",
+    "message": "Sensory Suite"
+  },
+  "suiteNote": {
+    "description": "Intro paragraph on the options page.",
+    "message": "Creat pentru degete, ecrane tactile, sensibilitate la lumină, daltonism și creiere care nu pot suporta stimulare în plus în timp ce citesc. Schimbările se salvează automat și se aplică imediat pe paginile deschise."
+  },
+  "supportHeading": {
+    "description": "Section heading: support the developer.",
+    "message": "Susține dezvoltatorul — gratuit, la alegerea ta"
+  },
+  "supportNote1": {
+    "description": "First paragraph of the support section.",
+    "message": "Această extensie este gratuită și nu colectează nimic. Dacă vrei să ajuți, poți — numai la alegerea ta, nimic nu este trimis decât dacă apeși tu un buton și completezi formularul:"
+  },
+  "supportNote2": {
+    "description": "Second paragraph of the support section. Keep the <strong> tags around the translated 'Copy errors' button name.",
+    "message": "Raportarea unei erori atașează doar ce lipești tu — folosește mai întâi <strong>Copiază erorile</strong> mai jos dacă vrei să fie inclusă lista înregistrată. Donațiile pot veni mai târziu; deocamdată, un raport de eroare bun sau o sugestie este cel mai bun sprijin. ❤️"
+  },
+  "testAreaLabel": {
+    "description": "Accessible label for the test box.",
+    "message": "Zonă de test pentru bara de derulare. Trage cursoarele roz sau folosește tastele săgeată."
+  },
+  "testLine": {
+    "description": "One line of filler text inside the test box.",
+    "message": "Linia $num$ — trage cursorul roz, atinge o săgeată, simte viteza. Această linie este lată intenționat, ca bara laterală să aibă unde să meargă → → →",
+    "placeholders": {
+      "num": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "testReadout": {
+    "description": "Status line under the test box reporting the test scroll position.",
+    "message": "Poziția testului: în jos $down$%, lateral $across$% · bară $width$px · viteză de tragere $speed$.",
+    "placeholders": {
+      "across": {
+        "content": "$2",
+        "example": "10"
+      },
+      "down": {
+        "content": "$1",
+        "example": "25"
+      },
+      "speed": {
+        "content": "$4",
+        "example": "half speed"
+      },
+      "width": {
+        "content": "$3",
+        "example": "50"
+      }
+    }
+  },
+  "testScrollDown": {
+    "description": "Accessible label for the test down arrow.",
+    "message": "Derulare de test în jos"
+  },
+  "testScrollLeft": {
+    "description": "Accessible label for the test left arrow.",
+    "message": "Derulare de test la stânga"
+  },
+  "testScrollRight": {
+    "description": "Accessible label for the test right arrow.",
+    "message": "Derulare de test la dreapta"
+  },
+  "testScrollUp": {
+    "description": "Accessible label for the test up arrow.",
+    "message": "Derulare de test în sus"
+  },
+  "tipArrowStep": {
+    "description": "Tooltip for the arrow step picker.",
+    "message": "Dacă alegi un salt mai mare, fiecare atingere a săgeții va mișca pagina mai departe."
+  },
+  "tipArrows": {
+    "description": "Tooltip for the arrow buttons toggle.",
+    "message": "Dacă activezi asta, vor apărea butoane mari în formă de triunghi, ușor de atins, la capetele fiecărei bare."
+  },
+  "tipAutoHide": {
+    "description": "Tooltip for the auto-hide toggle.",
+    "message": "Dacă activezi asta, barele vor dispărea după 3 secunde de liniște. Derularea sau atingerea marginii le aduce înapoi. Nu se ascund niciodată în timp ce tragi."
+  },
+  "tipClearErrors": {
+    "description": "Tooltip for the clear errors button.",
+    "message": "Șterge erorile înregistrate de pe acest dispozitiv."
+  },
+  "tipCopyErrors": {
+    "description": "Tooltip for the copy errors button.",
+    "message": "Copiază lista de erori ca să o poți lipi într-un raport de eroare."
+  },
+  "tipCustomColor": {
+    "description": "Tooltip for the custom color picker.",
+    "message": "Dacă alegi o culoare aici, cursorul va fi vopsit exact în acea culoare. Poți scrie și un cod hexazecimal lângă ea."
+  },
+  "tipCustomColorHex": {
+    "description": "Tooltip for the hex code field.",
+    "message": "Dacă scrii un cod hexazecimal ca #FF1E89 și apeși Tab, cursorul va fi vopsit exact în acea culoare."
+  },
+  "tipEnabled": {
+    "description": "Tooltip for the master switch.",
+    "message": "Dacă activezi asta, vei primi bare mari, cât degetul, pe fiecare pagină. Dacă dezactivezi, revin barele subțiri ale browserului."
+  },
+  "tipExport": {
+    "description": "Tooltip for the export button.",
+    "message": "Descarcă setările tale ca fișier pe care îl poți păstra sau partaja."
+  },
+  "tipHPosition": {
+    "description": "Tooltip for the horizontal bar position picker.",
+    "message": "Dacă alegi Sus, bara pentru stânga-dreapta se va muta la marginea de sus, departe de căsuțele de chat. Dacă alegi Jos, revine la loc."
+  },
+  "tipHorizontal": {
+    "description": "Tooltip for the horizontal bar toggle.",
+    "message": "Dacă activezi asta, va apărea bara de jos pentru mișcarea la stânga și la dreapta, dar numai când pagina este prea lată."
+  },
+  "tipImport": {
+    "description": "Tooltip for the import button.",
+    "message": "Încarcă setări dintr-un fișier exportat mai devreme."
+  },
+  "tipMinThumb": {
+    "description": "Tooltip for the minimum thumb slider.",
+    "message": "Glisează spre dreapta și cursorul nu se va micșora niciodată sub acea dimensiune, nici pe pagini foarte lungi."
+  },
+  "tipPalette": {
+    "description": "Tooltip for the palette picker.",
+    "message": "Dacă alegi un set de culori, barele se vor recolora imediat. Seturile pentru daltonism sunt făcute astfel încât cursorul să iasă mereu în evidență față de șină."
+  },
+  "tipPausedSites": {
+    "description": "Tooltip for the paused sites text box.",
+    "message": "Dacă scrii un site aici, barele roz se vor opri pe acel site și vor reveni barele lui normale. Un site pe linie."
+  },
+  "tipPosition": {
+    "description": "Tooltip for the vertical bar position picker.",
+    "message": "Dacă alegi Stânga, bara laterală se va muta la marginea din stânga. Dacă alegi Dreapta, revine unde se așteaptă cei mai mulți oameni."
+  },
+  "tipReportError": {
+    "description": "Tooltip for the report button.",
+    "message": "Deschide un raport de eroare completat dinainte. Nimic nu se trimite până nu îl trimiți tu acolo."
+  },
+  "tipReset": {
+    "description": "Tooltip for the reset button.",
+    "message": "Înapoi la 50px Deviant Pink, jumătate de viteză, totul activat."
+  },
+  "tipScrollDirection": {
+    "description": "Tooltip for the scroll direction picker.",
+    "message": "Automat va oglindi bara pe pagini de la dreapta la stânga, cum este araba. Invers va răsturna tragerea, ca și cum ai împinge pagina."
+  },
+  "tipSpeed": {
+    "description": "Tooltip for the drag speed slider.",
+    "message": "Glisează spre stânga și pagina se mișcă mai încet decât degetul tău, ceea ce este mai ușor de citit. Glisează spre dreapta pentru viteză completă."
+  },
+  "tipSuggest": {
+    "description": "Tooltip for the suggest button.",
+    "message": "Deschide un formular de sugestie completat dinainte. Nimic nu se trimite până nu îl trimiți tu acolo."
+  },
+  "tipTooltips": {
+    "description": "Tooltip for the tooltips toggle.",
+    "message": "Dacă activezi asta, vor apărea mici explicații ca aceasta. Explicațiile scrise de sub fiecare setare rămân mereu."
+  },
+  "tipVertical": {
+    "description": "Tooltip for the vertical bar toggle.",
+    "message": "Dacă activezi asta, va apărea bara laterală pentru mișcarea în sus și în jos."
+  },
+  "tipWidth": {
+    "description": "Tooltip for the width slider.",
+    "message": "Glisează spre dreapta și bara devine mai groasă și mai ușor de apucat. Glisează spre stânga și ocupă mai puțin loc."
+  },
+  "widthLabel": {
+    "description": "Label for the width slider; the pixel value follows.",
+    "message": "Lățimea barei de derulare:"
+  }
+}

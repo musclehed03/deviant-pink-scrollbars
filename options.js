@@ -18,34 +18,81 @@ var settings = Object.assign({}, DEFAULTS);
 
 function $(id) { return document.getElementById(id); }
 
+// i18n: language follows the browser UI language automatically.
+// browser.i18n in Firefox, chrome.i18n in Chrome/Brave/Edge.
+var i18n = (typeof browser !== "undefined" && browser.i18n) ? browser.i18n : chrome.i18n;
+function msg(key, subs) {
+  try {
+    var m = subs ? i18n.getMessage(key, subs) : i18n.getMessage(key);
+    return m || "";
+  } catch (e) { return ""; }
+}
+var RTL_LANGS = ["ar", "he", "iw", "ur", "fa"];
+function applyI18n() {
+  var t = msg("pageTitle");
+  if (t) document.title = t;
+  try {
+    var ui = i18n.getUILanguage() || "";
+    if (ui) document.documentElement.lang = ui;
+    // RTL UI languages flip the whole settings layout, same as the
+    // extension's RTL-aware scroll direction does on pages.
+    var base = ui.toLowerCase().split("-")[0];
+    document.documentElement.dir = RTL_LANGS.indexOf(base) !== -1 ? "rtl" : "ltr";
+  } catch (e) { /* lang/dir are decorative */ }
+  document.querySelectorAll("[data-i18n]").forEach(function (el) {
+    var m = msg(el.getAttribute("data-i18n"));
+    if (m) el.textContent = m;
+  });
+  document.querySelectorAll("[data-i18n-html]").forEach(function (el) {
+    var m = msg(el.getAttribute("data-i18n-html"));
+    if (m) el.innerHTML = m;
+  });
+  document.querySelectorAll("[data-i18n-tip]").forEach(function (el) {
+    var m = msg(el.getAttribute("data-i18n-tip"));
+    if (m) el.setAttribute("data-tip", m);
+  });
+  document.querySelectorAll("[data-i18n-aria-label]").forEach(function (el) {
+    var m = msg(el.getAttribute("data-i18n-aria-label"));
+    if (m) el.setAttribute("aria-label", m);
+  });
+  document.querySelectorAll("[data-i18n-placeholder]").forEach(function (el) {
+    var m = msg(el.getAttribute("data-i18n-placeholder"));
+    if (m) el.setAttribute("placeholder", m);
+  });
+  document.querySelectorAll("[data-i18n-label]").forEach(function (el) {
+    var m = msg(el.getAttribute("data-i18n-label"));
+    if (m) el.label = m;
+  });
+}
+
 function speedLabel(v) {
-  if (v <= 0.3) return "very slow (" + v + "×)";
-  if (v < 0.45) return "slow (" + v + "×)";
-  if (v <= 0.55) return "half speed";
-  if (v < 0.9) return "faster (" + v + "×)";
-  return "full speed";
+  if (v <= 0.3) return msg("speedVerySlow", [String(v)]);
+  if (v < 0.45) return msg("speedSlow", [String(v)]);
+  if (v <= 0.55) return msg("speedHalf");
+  if (v < 0.9) return msg("speedFaster", [String(v)]);
+  return msg("speedFull");
 }
 
 
 // Explain-it-like-I'm-5 text under every setting. Tooltips say the same
 // thing a second way, starting with what turning it on will do.
 var EXPLAIN = {
-  enabled: "The big switch. On means you get the big easy-to-grab bars. Off means the browser's own thin bars come back.",
-  vertical: "The bar on the side that moves the page up and down. Turn it off if you only want the bottom bar.",
-  horizontal: "The bar at the bottom that moves the page left and right. It only shows up when the page is too wide to fit.",
-  arrows: "The big triangle buttons at the ends of each bar. Tap one and the page jumps a little. Turn them off for just the thumb.",
-  tooltips: "The little pop-up notes that explain each setting when you hover or tab to it. Turn this off if the pop-ups bug you — the written explanations stay.",
-  width: "How fat the bar is. Bigger is easier to grab with a finger. Smaller takes up less of the page.",
-  speed: "How fast the page moves when you drag the thumb. Half speed means the page moves slower than your finger, so reading is easier.",
-  palette: "The color family for the bars. There are special sets for every kind of color blindness, plus grayscale, plus your own color.",
-  customColor: "Pick any color you like, or type its hex code — the secret name every color has, like #FF1E89 for hot pink.",
-  autoHide: "The bars fade away after 3 quiet seconds so nothing distracts you while you read. Scroll or touch the edge and they come right back.",
-  position: "Which side the up-and-down bar lives on. Right is normal. Left is nice for left hands, or when a page parks its buttons on the right.",
-  hPosition: "Where the left-and-right bar lives. Bottom is normal. Top keeps it away from chat boxes and video controls at the bottom.",
-  scrollDirection: "Auto means the bar follows the page: Arabic, Hebrew and Urdu pages read right-to-left, so the bar mirrors itself. Opposite flips dragging, like pushing the page itself.",
-  arrowStep: "How far one tap on an arrow button jumps the page. Small jump, medium jump, or big jump.",
-  minThumb: "On a super long page the thumb shrinks. This is the smallest it is allowed to get, so it always stays grabbable.",
-  pausedSites: "Sites where you want the pink bars to leave you alone, one per line. On those sites the browser's own bars come back. Subdomains count too."
+  enabled: "explainEnabled",
+  vertical: "explainVertical",
+  horizontal: "explainHorizontal",
+  arrows: "explainArrows",
+  tooltips: "explainTooltips",
+  width: "explainWidth",
+  speed: "explainSpeed",
+  palette: "explainPalette",
+  customColor: "explainCustomColor",
+  autoHide: "explainAutoHide",
+  position: "explainPosition",
+  hPosition: "explainHPosition",
+  scrollDirection: "explainScrollDirection",
+  arrowStep: "explainArrowStep",
+  minThumb: "explainMinThumb",
+  pausedSites: "explainPausedSites"
 };
 function addExplanations() {
   Object.keys(EXPLAIN).forEach(function (id) {
@@ -55,7 +102,7 @@ function addExplanations() {
     if (!row || row.querySelector(".explain")) return;
     var p = document.createElement("p");
     p.className = "explain";
-    p.textContent = EXPLAIN[id];
+    p.textContent = msg(EXPLAIN[id]);
     row.appendChild(p);
   });
 }
@@ -135,10 +182,10 @@ function renderTest() {
   var maxH = Math.max(0, content.scrollWidth - content.clientWidth);
   content.scrollTop = testPos.v * maxV;
   content.scrollLeft = testPos.h * maxH;
-  $("test-readout").textContent =
-    "Test position: down " + Math.round(testPos.v * 100) + "%, across " +
-    Math.round(testPos.h * 100) + "% · bar " + W + "px · drag speed " +
-    speedLabel(Number(settings.speed)).toLowerCase() + ".";
+  $("test-readout").textContent = msg("testReadout", [
+    String(Math.round(testPos.v * 100)), String(Math.round(testPos.h * 100)),
+    String(W), speedLabel(Number(settings.speed)).toLowerCase()
+  ]);
 }
 function layoutTestThumbs() {
   var content = $("test-content");
@@ -166,8 +213,7 @@ function bindTest() {
   var content = $("test-content");
   var lines = [];
   for (var i = 1; i <= 40; i++) {
-    lines.push("Line " + i + " — drag the pink thumb, tap an arrow, feel the speed. " +
-      "This line runs wide on purpose so the sideways bar has somewhere to go → → →");
+    lines.push(msg("testLine", [String(i)]));
   }
   content.textContent = "";
   lines.forEach(function (t) {
@@ -225,8 +271,8 @@ function save() {
   chrome.storage.sync.set(settings, function () {
     var err = chrome.runtime && chrome.runtime.lastError;
     $("saved").textContent = err
-      ? "Could not save: " + err.message
-      : "Saved — open pages update right away.";
+      ? msg("saveFailed", [String(err.message)])
+      : msg("savedOk");
   });
 }
 
@@ -261,7 +307,7 @@ function bind() {
       settings.palette = "custom";
       render(); save();
     } else {
-      $("saved").textContent = "Hex needs 6 digits, like #FF1E89.";
+      $("saved").textContent = msg("hexError");
       render();
     }
   });
@@ -307,7 +353,7 @@ function bind() {
       settings = Object.assign({}, DEFAULTS, clean);
       render(); save();
     }).catch(function () {
-      $("saved").textContent = "Import failed — that file is not valid settings JSON.";
+      $("saved").textContent = msg("importFailed");
     });
   });
 }
@@ -357,17 +403,17 @@ function bindTooltips() {
 function renderErrors(log) {
   var list = $("error-list"), count = $("error-count");
   if (!log || !log.length) {
-    count.textContent = "No errors recorded.";
+    count.textContent = msg("errorsNone");
     list.textContent = "";
     return;
   }
-  count.textContent = log.length + (log.length === 1 ? " error" : " errors") +
-    " recorded on this device.";
+  count.textContent = msg(log.length === 1 ? "errorsCountOne" : "errorsCountMany",
+    [String(log.length)]);
   list.textContent = log.map(function (e) {
     return e.t + "  " + e.msg +
-      (e.src ? "\n  at " + e.src + (e.line ? ":" + e.line : "") : "") +
-      (e.page ? "\n  page: " + e.page : "") +
-      (e.count > 1 ? "\n  (seen " + e.count + " times)" : "");
+      (e.src ? "\n  " + msg("errorAt") + " " + e.src + (e.line ? ":" + e.line : "") : "") +
+      (e.page ? "\n  " + msg("errorPage") + ": " + e.page : "") +
+      (e.count > 1 ? "\n  " + msg("errorSeenTimes", [String(e.count)]) : "");
   }).join("\n\n");
 }
 
@@ -379,30 +425,30 @@ function loadErrors() {
 
 function bindErrors() {
   $("copy-errors").addEventListener("click", function () {
-    var text = $("error-list").textContent || "No errors recorded.";
+    var text = $("error-list").textContent || msg("errorsNone");
     navigator.clipboard.writeText(
-      "Deviant Pink Scrollbars errors:\n" + text
+      msg("errorsCopyHeader") + "\n" + text
     ).then(function () {
-      $("error-count").textContent = "Copied — paste it into a bug report.";
+      $("error-count").textContent = msg("copiedOk");
     }, function () {
-      $("error-count").textContent = "Copy failed — select the list and copy it manually.";
+      $("error-count").textContent = msg("copyFailed");
     });
   });
   // Support-the-dev, by choice only: open a pre-filled GitHub issue form.
   // Nothing is transmitted by the extension; the user reviews and submits.
   $("report-error").addEventListener("click", function () {
-    var body = "What happened:\n\n\nWhat I expected:\n\n\n" +
-      "Settings: bar " + settings.width + "px, palette " + settings.palette +
-      ", drag speed " + settings.speed + "\n\n" +
-      "Recorded errors (paste from Copy errors if you want them included):\n";
+    var body = msg("bugWhatHappened") + "\n\n\n" + msg("bugWhatExpected") + "\n\n\n" +
+      msg("bugSettings", [String(settings.width), settings.palette,
+        String(settings.speed)]) + "\n\n" +
+      msg("bugRecordedErrors") + "\n";
     window.open("https://github.com/musclehed03/deviant-pink-scrollbars/issues/new" +
-      "?title=" + encodeURIComponent("Bug report") +
+      "?title=" + encodeURIComponent(msg("bugTitle")) +
       "&body=" + encodeURIComponent(body), "_blank");
   });
   $("suggest").addEventListener("click", function () {
-    var body = "What would help:\n\n\nWho it helps / when:\n\n";
+    var body = msg("suggestWhatHelps") + "\n\n\n" + msg("suggestWhoHelps") + "\n\n";
     window.open("https://github.com/musclehed03/deviant-pink-scrollbars/issues/new" +
-      "?title=" + encodeURIComponent("Suggestion") +
+      "?title=" + encodeURIComponent(msg("suggestTitle")) +
       "&body=" + encodeURIComponent(body), "_blank");
   });
   $("clear-errors").addEventListener("click", function () {
@@ -414,6 +460,7 @@ function bindErrors() {
 }
 
 document.addEventListener("DOMContentLoaded", function () {
+  applyI18n();
   try {
     $("version").textContent = chrome.runtime.getManifest().version;
   } catch (e) { /* version label is decorative */ }

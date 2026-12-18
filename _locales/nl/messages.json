@@ -1,0 +1,646 @@
+{
+  "appDesc": {
+    "description": "Extension description shown in the browser's extension manager and store listings.",
+    "message": "Roze schuifbalken zo groot als een vinger, met grote pijlknoppen op elke webpagina, passend bij de systeemvensters."
+  },
+  "appName": {
+    "description": "Extension name. Brand name, do not translate.",
+    "message": "Deviant Pink Scrollbars"
+  },
+  "arrowStepLabel": {
+    "description": "Label for the arrow step picker.",
+    "message": "Stap van pijlknop"
+  },
+  "arrowStepLarge": {
+    "description": "Arrow step option: large.",
+    "message": "Grote sprong"
+  },
+  "arrowStepMedium": {
+    "description": "Arrow step option: medium; translate '(default)'.",
+    "message": "Middelgrote sprong (standaard)"
+  },
+  "arrowStepSmall": {
+    "description": "Arrow step option: small.",
+    "message": "Kleine sprong"
+  },
+  "autoHideLabel": {
+    "description": "Label for the auto-hide toggle.",
+    "message": "Automatisch verbergen als je niets doet"
+  },
+  "bugRecordedErrors": {
+    "description": "Bug report form prompt. 'Copy errors' is the button name; use its translation.",
+    "message": "Opgeslagen fouten (plak ze uit Fouten kopiëren als je ze wilt meesturen):"
+  },
+  "bugSettings": {
+    "description": "Bug report line describing the current settings. The palette value is an internal palette name and stays as-is.",
+    "message": "Instellingen: balk $width$px, palet $palette$, sleepsnelheid $speed$",
+    "placeholders": {
+      "palette": {
+        "content": "$2",
+        "example": "pink"
+      },
+      "speed": {
+        "content": "$3",
+        "example": "0.5"
+      },
+      "width": {
+        "content": "$1",
+        "example": "50"
+      }
+    }
+  },
+  "bugTitle": {
+    "description": "Pre-filled GitHub issue title for a bug report.",
+    "message": "Foutrapport"
+  },
+  "bugWhatExpected": {
+    "description": "Bug report form prompt.",
+    "message": "Wat ik verwachtte:"
+  },
+  "bugWhatHappened": {
+    "description": "Bug report form prompt.",
+    "message": "Wat er gebeurde:"
+  },
+  "clearErrorsButton": {
+    "description": "Button: delete the recorded errors.",
+    "message": "Fouten wissen"
+  },
+  "copiedOk": {
+    "description": "Status after copying the error list.",
+    "message": "Gekopieerd — plak het in een foutrapport."
+  },
+  "copyErrorsButton": {
+    "description": "Button: copy the error list.",
+    "message": "Fouten kopiëren"
+  },
+  "copyFailed": {
+    "description": "Status when copying the error list fails.",
+    "message": "Kopiëren mislukt — selecteer de lijst en kopieer hem zelf."
+  },
+  "customColorHexLabel": {
+    "description": "Accessible label for the hex code text field.",
+    "message": "Hexcode van eigen kleur"
+  },
+  "customColorLabel": {
+    "description": "Label for the custom color picker.",
+    "message": "Eigen kleur voor de schuifknop"
+  },
+  "errorAt": {
+    "description": "Word before the file name in an error list entry.",
+    "message": "bij"
+  },
+  "errorListLabel": {
+    "description": "Accessible label for the error list.",
+    "message": "Opgeslagen fouten"
+  },
+  "errorPage": {
+    "description": "Word before the page address in an error list entry.",
+    "message": "pagina"
+  },
+  "errorSeenTimes": {
+    "description": "Note in the error list when the same error happened more than once.",
+    "message": "($count$ keer gezien)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "errorsCopyHeader": {
+    "description": "First line of the copied error list. Brand name stays.",
+    "message": "Deviant Pink Scrollbars fouten:"
+  },
+  "errorsCountMany": {
+    "description": "Error count line when more than one error is recorded.",
+    "message": "$count$ fouten opgeslagen op dit apparaat.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "errorsCountOne": {
+    "description": "Error count line when exactly one error is recorded.",
+    "message": "$count$ fout opgeslagen op dit apparaat.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "errorsHeading": {
+    "description": "Section heading: recorded errors.",
+    "message": "Verzamelde fouten"
+  },
+  "errorsNone": {
+    "description": "Shown when the error list is empty.",
+    "message": "Geen fouten opgeslagen."
+  },
+  "errorsNote": {
+    "description": "Note in the errors section.",
+    "message": "Als de schuifbalk zelf een fout maakt, staat dat hier, alleen op dit apparaat — het wordt nergens heen gestuurd. Kopieer de lijst in een foutrapport als iets er verkeerd uitziet."
+  },
+  "explainArrowStep": {
+    "description": "Plain-language explanation under the arrow step picker.",
+    "message": "Hoe ver één tik op een pijlknop de pagina laat springen. Kleine sprong, middelgrote sprong of grote sprong."
+  },
+  "explainArrows": {
+    "description": "Plain-language explanation under the arrows toggle.",
+    "message": "De grote driehoekknoppen aan de uiteinden van elke balk. Tik er een aan en de pagina springt een beetje. Zet ze uit als je alleen de schuifknop wilt."
+  },
+  "explainAutoHide": {
+    "description": "Plain-language explanation under the auto-hide toggle.",
+    "message": "De balken verdwijnen na 3 rustige seconden, zodat niets je afleidt terwijl je leest. Scroll of raak de rand aan en ze komen meteen terug."
+  },
+  "explainCustomColor": {
+    "description": "Plain-language explanation under the custom color picker.",
+    "message": "Kies een kleur die je mooi vindt, of typ de hexcode — de geheime naam die elke kleur heeft, zoals #FF1E89 voor felroze."
+  },
+  "explainEnabled": {
+    "description": "Plain-language explanation under the master switch.",
+    "message": "De grote schakelaar. Aan betekent dat je de grote, makkelijk vast te pakken balken krijgt. Uit betekent dat de dunne balken van de browser zelf terugkomen."
+  },
+  "explainHPosition": {
+    "description": "Plain-language explanation under the horizontal position picker.",
+    "message": "Waar de balk voor links en rechts woont. Onder is normaal. Boven houdt hem weg bij chatvakken en videoknoppen onderaan."
+  },
+  "explainHorizontal": {
+    "description": "Plain-language explanation under the horizontal toggle.",
+    "message": "De balk onderaan die de pagina naar links en rechts beweegt. Hij verschijnt alleen als de pagina te breed is om te passen."
+  },
+  "explainMinThumb": {
+    "description": "Plain-language explanation under the minimum thumb slider.",
+    "message": "Op een superlange pagina krimpt de schuifknop. Dit is het kleinste dat hij mag worden, zodat hij altijd vast te pakken blijft."
+  },
+  "explainPalette": {
+    "description": "Plain-language explanation under the palette picker.",
+    "message": "De kleurenfamilie voor de balken. Er zijn speciale sets voor elke soort kleurenblindheid, plus grijstinten, plus je eigen kleur."
+  },
+  "explainPausedSites": {
+    "description": "Plain-language explanation under the paused sites box.",
+    "message": "Sites waar je wilt dat de roze balken je met rust laten, één per regel. Op die sites komen de balken van de browser zelf terug. Subdomeinen tellen ook mee."
+  },
+  "explainPosition": {
+    "description": "Plain-language explanation under the position picker.",
+    "message": "Aan welke kant de balk voor omhoog en omlaag woont. Rechts is normaal. Links is fijn voor linkerhanden, of als een pagina zijn knoppen rechts zet."
+  },
+  "explainScrollDirection": {
+    "description": "Plain-language explanation under the scroll direction picker.",
+    "message": "Auto betekent dat de balk de pagina volgt: Arabische, Hebreeuwse en Urdu-pagina's lezen van rechts naar links, dus de balk spiegelt zichzelf. Tegengesteld draait het slepen om, alsof je de pagina zelf duwt."
+  },
+  "explainSpeed": {
+    "description": "Plain-language explanation under the speed slider.",
+    "message": "Hoe snel de pagina beweegt als je de schuifknop sleept. Halve snelheid betekent dat de pagina langzamer beweegt dan je vinger, zodat lezen makkelijker is."
+  },
+  "explainTooltips": {
+    "description": "Plain-language explanation under the tooltips toggle.",
+    "message": "De kleine pop-upnotities die elke instelling uitleggen als je eroverheen beweegt of ernaartoe tabt. Zet dit uit als de pop-ups je storen — de geschreven uitleg blijft staan."
+  },
+  "explainVertical": {
+    "description": "Plain-language explanation under the vertical toggle.",
+    "message": "De balk aan de zijkant die de pagina omhoog en omlaag beweegt. Zet hem uit als je alleen de balk onderaan wilt."
+  },
+  "explainWidth": {
+    "description": "Plain-language explanation under the width slider.",
+    "message": "Hoe dik de balk is. Groter is makkelijker vast te pakken met een vinger. Kleiner neemt minder van de pagina in."
+  },
+  "exportButton": {
+    "description": "Button: export settings to a file.",
+    "message": "Instellingen exporteren"
+  },
+  "footerBuiltBy": {
+    "description": "Footer credit line. Keep names, links and URLs exactly; translate 'Built by' and 'Open source'.",
+    "message": "Gebouwd door Sonja Kelley · Dollhouse Deviants · Open source (MIT): <a href=\"https://github.com/musclehed03/deviant-pink-scrollbars\">github.com/musclehed03/deviant-pink-scrollbars</a> · <a href=\"https://dollhousedeviants.com\">dollhousedeviants.com</a>"
+  },
+  "footerNote": {
+    "description": "Footer privacy note.",
+    "message": "Geen gegevens verzameld. Instellingen blijven in je browser (en synchroniseren met je browseraccount als je synchronisatie gebruikt). Fouten blijven op dit apparaat."
+  },
+  "hPositionBottom": {
+    "description": "Position option: bottom edge.",
+    "message": "Onderste rand"
+  },
+  "hPositionLabel": {
+    "description": "Label for the horizontal bar position picker.",
+    "message": "Positie van horizontale balk"
+  },
+  "hPositionTop": {
+    "description": "Position option: top edge.",
+    "message": "Bovenste rand"
+  },
+  "headerSub": {
+    "description": "Sub-heading under the extension name on the options page; the version number follows. 'Dollhouse Deviants' and 'Sensory Suite' are names, keep them.",
+    "message": "Bediening van Dollhouse Deviants™ Sensory Suite · versie"
+  },
+  "hexError": {
+    "description": "Status shown when a typed hex code is not valid.",
+    "message": "Hex heeft 6 cijfers nodig, zoals #FF1E89."
+  },
+  "importButton": {
+    "description": "Button: import settings from a file.",
+    "message": "Instellingen importeren"
+  },
+  "importFailed": {
+    "description": "Status shown when an imported settings file cannot be read.",
+    "message": "Importeren mislukt — dat bestand is geen geldige instellingen-JSON."
+  },
+  "incognitoHeading": {
+    "description": "Section heading: incognito / private windows.",
+    "message": "Incognito"
+  },
+  "incognitoNote1": {
+    "description": "First paragraph of the incognito section.",
+    "message": "Deze extensie kan werken in incognito-/privévensters, maar alleen als je dat zelf kiest — browsers laten een extensie dat nooit zelf aanzetten, en er is geen knop voor op deze pagina. De schakelaar zit in je browser:"
+  },
+  "incognitoNote2": {
+    "description": "Per-browser steps for allowing private windows. Keep browser names, the brave://, chrome://, edge:// and about: addresses, and the <strong> and <br> tags exactly; translate the menu words inside the <strong> tags to match the browser's own wording in that language where known.",
+    "message": "<strong>Brave:</strong> brave://extensions → Deviant Pink Scrollbars → <strong>Details</strong> → <strong>Toestaan in privémodus</strong>.<br><strong>Chrome:</strong> chrome://extensions → Details → <strong>Toestaan in incognitomodus</strong>.<br><strong>Edge:</strong> edge://extensions → Details → <strong>Toestaan in InPrivate</strong>.<br><strong>Firefox:</strong> about:addons → Deviant Pink Scrollbars → <strong>Uitvoeren in privévensters: Toestaan</strong>."
+  },
+  "incognitoNote3": {
+    "description": "Last paragraph of the incognito section.",
+    "message": "Instellingen gelden daar ook. Fouten worden nooit opgeslagen van privépagina's."
+  },
+  "labelArrows": {
+    "description": "Label for the arrow buttons toggle.",
+    "message": "Pijlknoppen"
+  },
+  "labelEnabled": {
+    "description": "Label for the master on/off switch.",
+    "message": "Schuifbalken aan"
+  },
+  "labelHorizontal": {
+    "description": "Label for the horizontal bar toggle.",
+    "message": "Horizontale balk (onderste rand)"
+  },
+  "labelTooltips": {
+    "description": "Label for the tooltips toggle.",
+    "message": "Tooltips op deze pagina"
+  },
+  "labelVertical": {
+    "description": "Label for the vertical bar toggle.",
+    "message": "Verticale balk (rechterrand)"
+  },
+  "minThumbLabel": {
+    "description": "Label for the minimum thumb slider; the pixel value follows.",
+    "message": "Minimale lengte van schuifknop:"
+  },
+  "pageTitle": {
+    "description": "Options page browser-tab title.",
+    "message": "Deviant Pink Scrollbars — Instellingen"
+  },
+  "paletteAchromatopsia": {
+    "description": "Palette option. Keep the medical terms; translate the part in parentheses.",
+    "message": "Achromatopsia / monochromacy (geen kleur)"
+  },
+  "paletteCustom": {
+    "description": "Palette option: custom color.",
+    "message": "Eigen — gebruik je eigen hex"
+  },
+  "paletteCyan": {
+    "description": "Palette option: cyan.",
+    "message": "Cyaan"
+  },
+  "paletteDeuteranomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Deuteranomaly (groenzwak)"
+  },
+  "paletteDeuteranopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Deuteranopia (groenblind)"
+  },
+  "paletteGrayscale": {
+    "description": "Palette option: grayscale.",
+    "message": "Grijstinten"
+  },
+  "paletteGroupColorblind": {
+    "description": "Group label for the color-blind palettes.",
+    "message": "Ondersteuning voor kleurenblindheid"
+  },
+  "paletteLabel": {
+    "description": "Label for the palette picker.",
+    "message": "Kleurenpalet"
+  },
+  "palettePink": {
+    "description": "Palette option. 'Deviant Pink' is the palette name, keep it; translate '(default)'.",
+    "message": "Deviant Pink (standaard)"
+  },
+  "paletteProtanomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Protanomaly (roodzwak)"
+  },
+  "paletteProtanopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Protanopia (roodblind)"
+  },
+  "paletteTritanomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Tritanomaly (blauwzwak)"
+  },
+  "paletteTritanopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Tritanopia (blauwblind)"
+  },
+  "paletteWhite": {
+    "description": "Palette option: white, high contrast.",
+    "message": "Wit / hoog contrast"
+  },
+  "pausedSitesLabel": {
+    "description": "Label for the paused sites text box.",
+    "message": "Gepauzeerde sites (één per regel)"
+  },
+  "pausedSitesPlaceholder": {
+    "description": "Example sites in the paused sites box. Example domains stay the same in every language.",
+    "message": "example.com\nbank.example.org"
+  },
+  "positionLabel": {
+    "description": "Label for the vertical bar position picker.",
+    "message": "Positie van verticale balk"
+  },
+  "positionLeft": {
+    "description": "Position option: left edge.",
+    "message": "Linkerrand"
+  },
+  "positionRight": {
+    "description": "Position option: right edge.",
+    "message": "Rechterrand"
+  },
+  "previewLabel": {
+    "description": "Heading for the live test area.",
+    "message": "Probeer het hier — je hoeft deze pagina niet te verlaten"
+  },
+  "previewNote": {
+    "description": "Note under the test area heading.",
+    "message": "Dit testvak gebruikt je instellingen op echte grootte, aan de kant die je koos. Sleep de schuifknoppen, tik op de pijlen, controleer je grip en snelheid — verander een instelling hierboven en het testvak verandert meteen mee, hier."
+  },
+  "reportErrorButton": {
+    "description": "Button: open a bug report form.",
+    "message": "Een fout melden (gratis)"
+  },
+  "resetButton": {
+    "description": "Button: reset all settings.",
+    "message": "Terug naar standaard"
+  },
+  "saveFailed": {
+    "description": "Status shown when saving fails; the browser's error wording follows.",
+    "message": "Kon niet opslaan: $error$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "QUOTA_BYTES quota exceeded"
+      }
+    }
+  },
+  "savedOk": {
+    "description": "Status shown after settings save.",
+    "message": "Opgeslagen — open pagina's worden meteen bijgewerkt."
+  },
+  "scrollDirectionAuto": {
+    "description": "Scroll direction option: automatic.",
+    "message": "Auto — volg paginarichting (houdt rekening met RTL)"
+  },
+  "scrollDirectionLabel": {
+    "description": "Label for the scroll direction picker.",
+    "message": "Schuifrichting"
+  },
+  "scrollDirectionNormal": {
+    "description": "Scroll direction option: normal.",
+    "message": "Normaal"
+  },
+  "scrollDirectionOpposite": {
+    "description": "Scroll direction option: opposite.",
+    "message": "Tegengesteld (natuurlijk scrollen)"
+  },
+  "speedFaster": {
+    "description": "Drag speed wording.",
+    "message": "sneller ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.75"
+      }
+    }
+  },
+  "speedFull": {
+    "description": "Drag speed wording for full speed.",
+    "message": "volle snelheid"
+  },
+  "speedHalf": {
+    "description": "Drag speed wording for the default half speed.",
+    "message": "halve snelheid"
+  },
+  "speedLabel": {
+    "description": "Label for the drag speed slider; the speed wording follows.",
+    "message": "Sleepsnelheid:"
+  },
+  "speedSlow": {
+    "description": "Drag speed wording.",
+    "message": "langzaam ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.4"
+      }
+    }
+  },
+  "speedVerySlow": {
+    "description": "Drag speed wording for the slowest settings.",
+    "message": "heel langzaam ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.25"
+      }
+    }
+  },
+  "suggestButton": {
+    "description": "Button: open a suggestion form.",
+    "message": "Een functie voorstellen (gratis)"
+  },
+  "suggestTitle": {
+    "description": "Pre-filled GitHub issue title for a suggestion.",
+    "message": "Voorstel"
+  },
+  "suggestWhatHelps": {
+    "description": "Suggestion form prompt.",
+    "message": "Wat zou helpen:"
+  },
+  "suggestWhoHelps": {
+    "description": "Suggestion form prompt.",
+    "message": "Wie het helpt / wanneer:"
+  },
+  "suiteHeading": {
+    "description": "Section heading. 'Sensory Suite' is the name of the settings suite, keep it.",
+    "message": "Sensory Suite"
+  },
+  "suiteNote": {
+    "description": "Intro paragraph on the options page.",
+    "message": "Gebouwd voor vingers, touchscreens, lichtgevoeligheid, kleurenblindheid en hersenen die geen extra prikkels kunnen hebben tijdens het lezen. Wijzigingen worden automatisch opgeslagen en gelden meteen voor open pagina's."
+  },
+  "supportHeading": {
+    "description": "Section heading: support the developer.",
+    "message": "Steun de ontwikkelaar — gratis, naar keuze"
+  },
+  "supportNote1": {
+    "description": "First paragraph of the support section.",
+    "message": "Deze extensie is gratis en verzamelt niets. Als je wilt helpen, kan dat — helemaal naar keuze, er wordt niets gestuurd tenzij je zelf op een knop drukt en het formulier zelf afmaakt:"
+  },
+  "supportNote2": {
+    "description": "Second paragraph of the support section. Keep the <strong> tags around the translated 'Copy errors' button name.",
+    "message": "Een fout melden voegt alleen toe wat je plakt — gebruik eerst <strong>Fouten kopiëren</strong> hieronder als je de opgeslagen lijst wilt meesturen. Donaties komen misschien later; voor nu is een goed foutrapport of voorstel de beste steun die er is. ❤️"
+  },
+  "testAreaLabel": {
+    "description": "Accessible label for the test box.",
+    "message": "Testgebied voor schuifbalk. Sleep de roze schuifknoppen of gebruik de pijltjestoetsen."
+  },
+  "testLine": {
+    "description": "One line of filler text inside the test box.",
+    "message": "Regel $num$ — sleep de roze schuifknop, tik op een pijl, voel de snelheid. Deze regel loopt expres breed, zodat de zijwaartse balk ergens heen kan → → →",
+    "placeholders": {
+      "num": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "testReadout": {
+    "description": "Status line under the test box reporting the test scroll position.",
+    "message": "Testpositie: omlaag $down$%, dwars $across$% · balk $width$px · sleepsnelheid $speed$.",
+    "placeholders": {
+      "across": {
+        "content": "$2",
+        "example": "10"
+      },
+      "down": {
+        "content": "$1",
+        "example": "25"
+      },
+      "speed": {
+        "content": "$4",
+        "example": "half speed"
+      },
+      "width": {
+        "content": "$3",
+        "example": "50"
+      }
+    }
+  },
+  "testScrollDown": {
+    "description": "Accessible label for the test down arrow.",
+    "message": "Test: omlaag scrollen"
+  },
+  "testScrollLeft": {
+    "description": "Accessible label for the test left arrow.",
+    "message": "Test: naar links scrollen"
+  },
+  "testScrollRight": {
+    "description": "Accessible label for the test right arrow.",
+    "message": "Test: naar rechts scrollen"
+  },
+  "testScrollUp": {
+    "description": "Accessible label for the test up arrow.",
+    "message": "Test: omhoog scrollen"
+  },
+  "tipArrowStep": {
+    "description": "Tooltip for the arrow step picker.",
+    "message": "Als je een grotere sprong kiest, beweegt elke tik op een pijl de pagina verder."
+  },
+  "tipArrows": {
+    "description": "Tooltip for the arrow buttons toggle.",
+    "message": "Als je dit aanzet, komen er grote, aantikbare driehoekknoppen aan de uiteinden van elke balk."
+  },
+  "tipAutoHide": {
+    "description": "Tooltip for the auto-hide toggle.",
+    "message": "Als je dit aanzet, verdwijnen de balken na 3 rustige seconden. Scrollen of de rand aanraken brengt ze terug. Ze verbergen nooit terwijl je sleept."
+  },
+  "tipClearErrors": {
+    "description": "Tooltip for the clear errors button.",
+    "message": "Verwijder de opgeslagen fouten van dit apparaat."
+  },
+  "tipCopyErrors": {
+    "description": "Tooltip for the copy errors button.",
+    "message": "Kopieer de foutenlijst, zodat je hem in een foutrapport kunt plakken."
+  },
+  "tipCustomColor": {
+    "description": "Tooltip for the custom color picker.",
+    "message": "Als je hier een kleur kiest, krijgt de schuifknop precies die kleur. Je kunt ernaast ook een hexcode typen."
+  },
+  "tipCustomColorHex": {
+    "description": "Tooltip for the hex code field.",
+    "message": "Als je een hexcode zoals #FF1E89 typt en op Tab drukt, krijgt de schuifknop precies die kleur."
+  },
+  "tipEnabled": {
+    "description": "Tooltip for the master switch.",
+    "message": "Als je dit aanzet, krijg je grote balken ter grootte van een vinger op elke pagina. Als je het uitzet, komen de dunne balken van de browser terug."
+  },
+  "tipExport": {
+    "description": "Tooltip for the export button.",
+    "message": "Download je instellingen als een bestand dat je kunt bewaren of delen."
+  },
+  "tipHPosition": {
+    "description": "Tooltip for the horizontal bar position picker.",
+    "message": "Als je Boven kiest, gaat de balk voor links en rechts naar de bovenste rand, weg bij chatvakken. Als je Onder kiest, gaat hij terug."
+  },
+  "tipHorizontal": {
+    "description": "Tooltip for the horizontal bar toggle.",
+    "message": "Als je dit aanzet, verschijnt de balk onderaan om naar links en rechts te bewegen, maar alleen als de pagina te breed is."
+  },
+  "tipImport": {
+    "description": "Tooltip for the import button.",
+    "message": "Laad instellingen uit een bestand dat je eerder exporteerde."
+  },
+  "tipMinThumb": {
+    "description": "Tooltip for the minimum thumb slider.",
+    "message": "Schuif naar rechts en de schuifknop krimpt nooit onder die grootte, zelfs niet op superlange pagina's."
+  },
+  "tipPalette": {
+    "description": "Tooltip for the palette picker.",
+    "message": "Als je een kleurenset kiest, veranderen de balken meteen van kleur. De sets voor kleurenblindheid zijn zo gemaakt dat de schuifknop altijd afsteekt tegen de baan."
+  },
+  "tipPausedSites": {
+    "description": "Tooltip for the paused sites text box.",
+    "message": "Als je hier een site typt, gaan de roze balken op die site uit en komen de normale balken terug. Eén site per regel."
+  },
+  "tipPosition": {
+    "description": "Tooltip for the vertical bar position picker.",
+    "message": "Als je Links kiest, gaat de zijbalk naar de linkerrand. Als je Rechts kiest, gaat hij terug waar de meeste mensen hem verwachten."
+  },
+  "tipReportError": {
+    "description": "Tooltip for the report button.",
+    "message": "Open een vooraf ingevuld foutrapport. Er wordt niets gestuurd tot je het daar indient."
+  },
+  "tipReset": {
+    "description": "Tooltip for the reset button.",
+    "message": "Terug naar 50px Deviant Pink, halve snelheid, alles aan."
+  },
+  "tipScrollDirection": {
+    "description": "Tooltip for the scroll direction picker.",
+    "message": "Auto spiegelt de balk op pagina's van rechts naar links, zoals Arabisch. Tegengesteld draait het slepen om, zodat het voelt alsof je de pagina duwt."
+  },
+  "tipSpeed": {
+    "description": "Tooltip for the drag speed slider.",
+    "message": "Schuif naar links en de pagina beweegt langzamer dan je vinger, wat makkelijker te lezen is. Schuif naar rechts voor volle snelheid."
+  },
+  "tipSuggest": {
+    "description": "Tooltip for the suggest button.",
+    "message": "Open een vooraf ingevuld voorstelformulier. Er wordt niets gestuurd tot je het daar indient."
+  },
+  "tipTooltips": {
+    "description": "Tooltip for the tooltips toggle.",
+    "message": "Als je dit aanzet, verschijnen er kleine pop-upuitleg zoals deze. De geschreven uitleg onder elke instelling blijft altijd staan."
+  },
+  "tipVertical": {
+    "description": "Tooltip for the vertical bar toggle.",
+    "message": "Als je dit aanzet, verschijnt de zijbalk om omhoog en omlaag te bewegen."
+  },
+  "tipWidth": {
+    "description": "Tooltip for the width slider.",
+    "message": "Schuif naar rechts en de balk wordt dikker en makkelijker vast te pakken. Schuif naar links en hij neemt minder ruimte in."
+  },
+  "widthLabel": {
+    "description": "Label for the width slider; the pixel value follows.",
+    "message": "Breedte van schuifbalk:"
+  }
+}

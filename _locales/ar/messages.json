@@ -1,0 +1,646 @@
+{
+  "appDesc": {
+    "description": "Extension description shown in the browser's extension manager and store listings.",
+    "message": "أشرطة تمرير وردية بحجم الإصبع مع أزرار أسهم كبيرة في كل صفحة ويب، تناسب نوافذ النظام."
+  },
+  "appName": {
+    "description": "Extension name. Brand name, do not translate.",
+    "message": "Deviant Pink Scrollbars"
+  },
+  "arrowStepLabel": {
+    "description": "Label for the arrow step picker.",
+    "message": "خطوة زر السهم"
+  },
+  "arrowStepLarge": {
+    "description": "Arrow step option: large.",
+    "message": "قفزة كبيرة"
+  },
+  "arrowStepMedium": {
+    "description": "Arrow step option: medium; translate '(default)'.",
+    "message": "قفزة متوسطة (الافتراضي)"
+  },
+  "arrowStepSmall": {
+    "description": "Arrow step option: small.",
+    "message": "قفزة صغيرة"
+  },
+  "autoHideLabel": {
+    "description": "Label for the auto-hide toggle.",
+    "message": "الإخفاء التلقائي عند عدم الاستخدام"
+  },
+  "bugRecordedErrors": {
+    "description": "Bug report form prompt. 'Copy errors' is the button name; use its translation.",
+    "message": "الأخطاء المسجلة (الصق من نسخ الأخطاء إذا أردت تضمينها):"
+  },
+  "bugSettings": {
+    "description": "Bug report line describing the current settings. The palette value is an internal palette name and stays as-is.",
+    "message": "الإعدادات: الشريط $width$px، لوحة الألوان $palette$، سرعة السحب $speed$",
+    "placeholders": {
+      "palette": {
+        "content": "$2",
+        "example": "pink"
+      },
+      "speed": {
+        "content": "$3",
+        "example": "0.5"
+      },
+      "width": {
+        "content": "$1",
+        "example": "50"
+      }
+    }
+  },
+  "bugTitle": {
+    "description": "Pre-filled GitHub issue title for a bug report.",
+    "message": "تقرير خطأ"
+  },
+  "bugWhatExpected": {
+    "description": "Bug report form prompt.",
+    "message": "ما توقعته:"
+  },
+  "bugWhatHappened": {
+    "description": "Bug report form prompt.",
+    "message": "ما حدث:"
+  },
+  "clearErrorsButton": {
+    "description": "Button: delete the recorded errors.",
+    "message": "مسح الأخطاء"
+  },
+  "copiedOk": {
+    "description": "Status after copying the error list.",
+    "message": "تم النسخ — الصقه في تقرير خطأ."
+  },
+  "copyErrorsButton": {
+    "description": "Button: copy the error list.",
+    "message": "نسخ الأخطاء"
+  },
+  "copyFailed": {
+    "description": "Status when copying the error list fails.",
+    "message": "فشل النسخ — حدد القائمة وانسخها يدويًا."
+  },
+  "customColorHexLabel": {
+    "description": "Accessible label for the hex code text field.",
+    "message": "رمز اللون المخصص السداسي"
+  },
+  "customColorLabel": {
+    "description": "Label for the custom color picker.",
+    "message": "لون المقبض المخصص"
+  },
+  "errorAt": {
+    "description": "Word before the file name in an error list entry.",
+    "message": "في"
+  },
+  "errorListLabel": {
+    "description": "Accessible label for the error list.",
+    "message": "الأخطاء المسجلة"
+  },
+  "errorPage": {
+    "description": "Word before the page address in an error list entry.",
+    "message": "الصفحة"
+  },
+  "errorSeenTimes": {
+    "description": "Note in the error list when the same error happened more than once.",
+    "message": "(شوهد $count$ مرة)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "errorsCopyHeader": {
+    "description": "First line of the copied error list. Brand name stays.",
+    "message": "أخطاء Deviant Pink Scrollbars:"
+  },
+  "errorsCountMany": {
+    "description": "Error count line when more than one error is recorded.",
+    "message": "تم تسجيل $count$ أخطاء على هذا الجهاز.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "errorsCountOne": {
+    "description": "Error count line when exactly one error is recorded.",
+    "message": "تم تسجيل خطأ واحد ($count$) على هذا الجهاز.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "errorsHeading": {
+    "description": "Section heading: recorded errors.",
+    "message": "الأخطاء التي تم جمعها"
+  },
+  "errorsNone": {
+    "description": "Shown when the error list is empty.",
+    "message": "لا توجد أخطاء مسجلة."
+  },
+  "errorsNote": {
+    "description": "Note in the errors section.",
+    "message": "إذا واجه شريط التمرير نفسه خطأ، يتم تدوينه هنا على هذا الجهاز فقط — ولا يُرسل إلى أي مكان أبدًا. انسخ القائمة في تقرير خطأ إذا بدا شيء ما غير صحيح."
+  },
+  "explainArrowStep": {
+    "description": "Plain-language explanation under the arrow step picker.",
+    "message": "إلى أي مدى تقفز الصفحة بلمسة واحدة على زر سهم. قفزة صغيرة أو قفزة متوسطة أو قفزة كبيرة."
+  },
+  "explainArrows": {
+    "description": "Plain-language explanation under the arrows toggle.",
+    "message": "الأزرار المثلثة الكبيرة في نهايات كل شريط. المس واحدًا منها فتقفز الصفحة قليلًا. أوقفها إذا أردت المقبض فقط."
+  },
+  "explainAutoHide": {
+    "description": "Plain-language explanation under the auto-hide toggle.",
+    "message": "تختفي الأشرطة بعد 3 ثوانٍ هادئة حتى لا يشتت انتباهك شيء أثناء القراءة. مرّر أو المس الحافة فتعود على الفور."
+  },
+  "explainCustomColor": {
+    "description": "Plain-language explanation under the custom color picker.",
+    "message": "اختر أي لون يعجبك، أو اكتب رمزه السداسي — الاسم السري الذي يحمله كل لون، مثل #FF1E89 للوردي الساخن."
+  },
+  "explainEnabled": {
+    "description": "Plain-language explanation under the master switch.",
+    "message": "المفتاح الكبير. التشغيل يعني أنك تحصل على الأشرطة الكبيرة سهلة الإمساك. الإيقاف يعني عودة الأشرطة الرفيعة الخاصة بالمتصفح."
+  },
+  "explainHPosition": {
+    "description": "Plain-language explanation under the horizontal position picker.",
+    "message": "المكان الذي يوجد فيه شريط اليسار واليمين. الأسفل هو الطبيعي. الأعلى يبعده عن مربعات المحادثة وعناصر التحكم في الفيديو في الأسفل."
+  },
+  "explainHorizontal": {
+    "description": "Plain-language explanation under the horizontal toggle.",
+    "message": "الشريط في الأسفل الذي يحرك الصفحة إلى اليسار واليمين. يظهر فقط عندما تكون الصفحة أوسع من أن تناسب الشاشة."
+  },
+  "explainMinThumb": {
+    "description": "Plain-language explanation under the minimum thumb slider.",
+    "message": "في صفحة طويلة جدًا يتقلص المقبض. هذا هو أصغر حجم مسموح له به، حتى يبقى دائمًا قابلًا للإمساك."
+  },
+  "explainPalette": {
+    "description": "Plain-language explanation under the palette picker.",
+    "message": "عائلة الألوان للأشرطة. توجد مجموعات خاصة لكل نوع من عمى الألوان، إضافة إلى التدرج الرمادي، إضافة إلى لونك الخاص."
+  },
+  "explainPausedSites": {
+    "description": "Plain-language explanation under the paused sites box.",
+    "message": "المواقع التي تريد أن تتركك فيها الأشرطة الوردية وشأنك، موقع واحد في كل سطر. في تلك المواقع تعود أشرطة المتصفح الخاصة. النطاقات الفرعية تُحتسب أيضًا."
+  },
+  "explainPosition": {
+    "description": "Plain-language explanation under the position picker.",
+    "message": "الجانب الذي يوجد فيه شريط الأعلى والأسفل. اليمين هو الطبيعي. اليسار لطيف للأيدي اليسرى، أو عندما تضع صفحة أزرارها على اليمين."
+  },
+  "explainScrollDirection": {
+    "description": "Plain-language explanation under the scroll direction picker.",
+    "message": "التلقائي يعني أن الشريط يتبع الصفحة: صفحات العربية والعبرية والأردية تُقرأ من اليمين إلى اليسار، فيعكس الشريط نفسه. العكسي يقلب السحب، كما لو كنت تدفع الصفحة نفسها."
+  },
+  "explainSpeed": {
+    "description": "Plain-language explanation under the speed slider.",
+    "message": "مدى سرعة تحرك الصفحة عندما تسحب المقبض. نصف السرعة يعني أن الصفحة تتحرك أبطأ من إصبعك، فيصبح القراءة أسهل."
+  },
+  "explainTooltips": {
+    "description": "Plain-language explanation under the tooltips toggle.",
+    "message": "الملاحظات الصغيرة المنبثقة التي تشرح كل إعداد عندما تمرر فوقه أو تصل إليه بمفتاح Tab. أوقفها إذا أزعجتك النوافذ المنبثقة — تبقى الشروحات المكتوبة."
+  },
+  "explainVertical": {
+    "description": "Plain-language explanation under the vertical toggle.",
+    "message": "الشريط على الجانب الذي يحرك الصفحة إلى الأعلى والأسفل. أوقفه إذا أردت الشريط السفلي فقط."
+  },
+  "explainWidth": {
+    "description": "Plain-language explanation under the width slider.",
+    "message": "مدى سماكة الشريط. الأكبر أسهل في الإمساك بالإصبع. الأصغر يشغل مساحة أقل من الصفحة."
+  },
+  "exportButton": {
+    "description": "Button: export settings to a file.",
+    "message": "تصدير الإعدادات"
+  },
+  "footerBuiltBy": {
+    "description": "Footer credit line. Keep names, links and URLs exactly; translate 'Built by' and 'Open source'.",
+    "message": "صنعته Sonja Kelley · Dollhouse Deviants · مفتوح المصدر (MIT): <a href=\"https://github.com/musclehed03/deviant-pink-scrollbars\">github.com/musclehed03/deviant-pink-scrollbars</a> · <a href=\"https://dollhousedeviants.com\">dollhousedeviants.com</a>"
+  },
+  "footerNote": {
+    "description": "Footer privacy note.",
+    "message": "لا يتم جمع أي بيانات. تبقى الإعدادات في متصفحك (وتتزامن مع حساب متصفحك إذا استخدمت المزامنة). تبقى الأخطاء على هذا الجهاز."
+  },
+  "hPositionBottom": {
+    "description": "Position option: bottom edge.",
+    "message": "الحافة السفلية"
+  },
+  "hPositionLabel": {
+    "description": "Label for the horizontal bar position picker.",
+    "message": "موضع الشريط الأفقي"
+  },
+  "hPositionTop": {
+    "description": "Position option: top edge.",
+    "message": "الحافة العلوية"
+  },
+  "headerSub": {
+    "description": "Sub-heading under the extension name on the options page; the version number follows. 'Dollhouse Deviants' and 'Sensory Suite' are names, keep them.",
+    "message": "عناصر تحكم Dollhouse Deviants™ Sensory Suite · الإصدار"
+  },
+  "hexError": {
+    "description": "Status shown when a typed hex code is not valid.",
+    "message": "يجب أن يكون الرمز السداسي 6 أرقام، مثل #FF1E89."
+  },
+  "importButton": {
+    "description": "Button: import settings from a file.",
+    "message": "استيراد الإعدادات"
+  },
+  "importFailed": {
+    "description": "Status shown when an imported settings file cannot be read.",
+    "message": "فشل الاستيراد — ذلك الملف ليس ملف JSON صالحًا للإعدادات."
+  },
+  "incognitoHeading": {
+    "description": "Section heading: incognito / private windows.",
+    "message": "التصفح الخفي"
+  },
+  "incognitoNote1": {
+    "description": "First paragraph of the incognito section.",
+    "message": "يمكن أن تعمل هذه الإضافة في نوافذ التصفح الخفي/الخاص، لكن فقط إذا اخترت ذلك — لا تسمح المتصفحات أبدًا لأي إضافة بتشغيل ذلك بنفسها، ولا يوجد زر لذلك في هذه الصفحة. يوجد المفتاح في متصفحك:"
+  },
+  "incognitoNote2": {
+    "description": "Per-browser steps for allowing private windows. Keep browser names, the brave://, chrome://, edge:// and about: addresses, and the <strong> and <br> tags exactly; translate the menu words inside the <strong> tags to match the browser's own wording in that language where known.",
+    "message": "<strong>Brave:</strong> brave://extensions → Deviant Pink Scrollbars → <strong>التفاصيل</strong> → <strong>السماح في الوضع الخاص</strong>.<br><strong>Chrome:</strong> chrome://extensions → التفاصيل → <strong>السماح في وضع التصفح الخفي</strong>.<br><strong>Edge:</strong> edge://extensions → التفاصيل → <strong>السماح في InPrivate</strong>.<br><strong>Firefox:</strong> about:addons → Deviant Pink Scrollbars → <strong>التشغيل في النوافذ الخاصة: السماح</strong>."
+  },
+  "incognitoNote3": {
+    "description": "Last paragraph of the incognito section.",
+    "message": "تنطبق الإعدادات هناك أيضًا. لا تُسجل الأخطاء أبدًا من الصفحات الخاصة."
+  },
+  "labelArrows": {
+    "description": "Label for the arrow buttons toggle.",
+    "message": "أزرار الأسهم"
+  },
+  "labelEnabled": {
+    "description": "Label for the master on/off switch.",
+    "message": "أشرطة التمرير قيد التشغيل"
+  },
+  "labelHorizontal": {
+    "description": "Label for the horizontal bar toggle.",
+    "message": "الشريط الأفقي (الحافة السفلية)"
+  },
+  "labelTooltips": {
+    "description": "Label for the tooltips toggle.",
+    "message": "التلميحات في هذه الصفحة"
+  },
+  "labelVertical": {
+    "description": "Label for the vertical bar toggle.",
+    "message": "الشريط العمودي (الحافة اليمنى)"
+  },
+  "minThumbLabel": {
+    "description": "Label for the minimum thumb slider; the pixel value follows.",
+    "message": "الحد الأدنى لطول المقبض:"
+  },
+  "pageTitle": {
+    "description": "Options page browser-tab title.",
+    "message": "Deviant Pink Scrollbars — الإعدادات"
+  },
+  "paletteAchromatopsia": {
+    "description": "Palette option. Keep the medical terms; translate the part in parentheses.",
+    "message": "Achromatopsia / monochromacy (بدون لون)"
+  },
+  "paletteCustom": {
+    "description": "Palette option: custom color.",
+    "message": "مخصص — أحضر الرمز السداسي الخاص بك"
+  },
+  "paletteCyan": {
+    "description": "Palette option: cyan.",
+    "message": "سماوي"
+  },
+  "paletteDeuteranomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Deuteranomaly (ضعف الأخضر)"
+  },
+  "paletteDeuteranopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Deuteranopia (عمى الأخضر)"
+  },
+  "paletteGrayscale": {
+    "description": "Palette option: grayscale.",
+    "message": "التدرج الرمادي"
+  },
+  "paletteGroupColorblind": {
+    "description": "Group label for the color-blind palettes.",
+    "message": "دعم عمى الألوان"
+  },
+  "paletteLabel": {
+    "description": "Label for the palette picker.",
+    "message": "لوحة الألوان"
+  },
+  "palettePink": {
+    "description": "Palette option. 'Deviant Pink' is the palette name, keep it; translate '(default)'.",
+    "message": "Deviant Pink (الافتراضي)"
+  },
+  "paletteProtanomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Protanomaly (ضعف الأحمر)"
+  },
+  "paletteProtanopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Protanopia (عمى الأحمر)"
+  },
+  "paletteTritanomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Tritanomaly (ضعف الأزرق)"
+  },
+  "paletteTritanopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Tritanopia (عمى الأزرق)"
+  },
+  "paletteWhite": {
+    "description": "Palette option: white, high contrast.",
+    "message": "أبيض / تباين عالٍ"
+  },
+  "pausedSitesLabel": {
+    "description": "Label for the paused sites text box.",
+    "message": "المواقع المتوقفة (موقع واحد في كل سطر)"
+  },
+  "pausedSitesPlaceholder": {
+    "description": "Example sites in the paused sites box. Example domains stay the same in every language.",
+    "message": "example.com\nbank.example.org"
+  },
+  "positionLabel": {
+    "description": "Label for the vertical bar position picker.",
+    "message": "موضع الشريط العمودي"
+  },
+  "positionLeft": {
+    "description": "Position option: left edge.",
+    "message": "الحافة اليسرى"
+  },
+  "positionRight": {
+    "description": "Position option: right edge.",
+    "message": "الحافة اليمنى"
+  },
+  "previewLabel": {
+    "description": "Heading for the live test area.",
+    "message": "جرّبه هنا — لا حاجة لمغادرة هذه الصفحة"
+  },
+  "previewNote": {
+    "description": "Note under the test area heading.",
+    "message": "يستخدم مربع الاختبار هذا إعداداتك بالحجم الفعلي، على الجانب الذي اخترته. اسحب المقابض، والمس الأسهم، وتحقق من قبضتك وسرعتك — غيّر أي إعداد أعلاه فيتغير مربع الاختبار معه، هنا مباشرة."
+  },
+  "reportErrorButton": {
+    "description": "Button: open a bug report form.",
+    "message": "الإبلاغ عن خطأ (مجانًا)"
+  },
+  "resetButton": {
+    "description": "Button: reset all settings.",
+    "message": "إعادة التعيين إلى الافتراضي"
+  },
+  "saveFailed": {
+    "description": "Status shown when saving fails; the browser's error wording follows.",
+    "message": "تعذر الحفظ: $error$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "QUOTA_BYTES quota exceeded"
+      }
+    }
+  },
+  "savedOk": {
+    "description": "Status shown after settings save.",
+    "message": "تم الحفظ — تتحدث الصفحات المفتوحة على الفور."
+  },
+  "scrollDirectionAuto": {
+    "description": "Scroll direction option: automatic.",
+    "message": "تلقائي — اتباع اتجاه الصفحة (يراعي RTL)"
+  },
+  "scrollDirectionLabel": {
+    "description": "Label for the scroll direction picker.",
+    "message": "اتجاه التمرير"
+  },
+  "scrollDirectionNormal": {
+    "description": "Scroll direction option: normal.",
+    "message": "عادي"
+  },
+  "scrollDirectionOpposite": {
+    "description": "Scroll direction option: opposite.",
+    "message": "عكسي (التمرير الطبيعي)"
+  },
+  "speedFaster": {
+    "description": "Drag speed wording.",
+    "message": "أسرع ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.75"
+      }
+    }
+  },
+  "speedFull": {
+    "description": "Drag speed wording for full speed.",
+    "message": "السرعة الكاملة"
+  },
+  "speedHalf": {
+    "description": "Drag speed wording for the default half speed.",
+    "message": "نصف السرعة"
+  },
+  "speedLabel": {
+    "description": "Label for the drag speed slider; the speed wording follows.",
+    "message": "سرعة السحب:"
+  },
+  "speedSlow": {
+    "description": "Drag speed wording.",
+    "message": "بطيء ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.4"
+      }
+    }
+  },
+  "speedVerySlow": {
+    "description": "Drag speed wording for the slowest settings.",
+    "message": "بطيء جدًا ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.25"
+      }
+    }
+  },
+  "suggestButton": {
+    "description": "Button: open a suggestion form.",
+    "message": "اقتراح ميزة (مجانًا)"
+  },
+  "suggestTitle": {
+    "description": "Pre-filled GitHub issue title for a suggestion.",
+    "message": "اقتراح"
+  },
+  "suggestWhatHelps": {
+    "description": "Suggestion form prompt.",
+    "message": "ما الذي سيساعد:"
+  },
+  "suggestWhoHelps": {
+    "description": "Suggestion form prompt.",
+    "message": "من سيساعد / متى:"
+  },
+  "suiteHeading": {
+    "description": "Section heading. 'Sensory Suite' is the name of the settings suite, keep it.",
+    "message": "Sensory Suite"
+  },
+  "suiteNote": {
+    "description": "Intro paragraph on the options page.",
+    "message": "صُنع للأصابع وشاشات اللمس وحساسية الضوء وعمى الألوان والعقول التي لا تستطيع تحمل التحفيز الإضافي أثناء القراءة. تُحفظ التغييرات تلقائيًا وتنطبق على الصفحات المفتوحة على الفور."
+  },
+  "supportHeading": {
+    "description": "Section heading: support the developer.",
+    "message": "ادعم المطوّرة — مجانًا، باختيارك"
+  },
+  "supportNote1": {
+    "description": "First paragraph of the support section.",
+    "message": "هذه الإضافة مجانية ولا تجمع شيئًا. إذا أردت المساعدة، يمكنك ذلك — باختيارك بالكامل، ولا يُرسل شيء إلا إذا ضغطت زرًا وأنهيت النموذج بنفسك:"
+  },
+  "supportNote2": {
+    "description": "Second paragraph of the support section. Keep the <strong> tags around the translated 'Copy errors' button name.",
+    "message": "الإبلاغ عن خطأ يرفق فقط ما تلصقه — استخدم <strong>نسخ الأخطاء</strong> أدناه أولًا إذا أردت تضمين القائمة المسجلة. قد تأتي التبرعات لاحقًا؛ في الوقت الحالي، تقرير خطأ جيد أو اقتراح جيد هو أفضل دعم موجود. ❤️"
+  },
+  "testAreaLabel": {
+    "description": "Accessible label for the test box.",
+    "message": "منطقة اختبار شريط التمرير. اسحب المقابض الوردية أو استخدم مفاتيح الأسهم."
+  },
+  "testLine": {
+    "description": "One line of filler text inside the test box.",
+    "message": "السطر $num$ — اسحب المقبض الوردي، والمس سهمًا، واشعر بالسرعة. يمتد هذا السطر عريضًا عن قصد حتى يكون للشريط الجانبي مكان يذهب إليه → → →",
+    "placeholders": {
+      "num": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "testReadout": {
+    "description": "Status line under the test box reporting the test scroll position.",
+    "message": "موضع الاختبار: إلى الأسفل $down$%، عبر $across$% · الشريط $width$px · سرعة السحب $speed$.",
+    "placeholders": {
+      "across": {
+        "content": "$2",
+        "example": "10"
+      },
+      "down": {
+        "content": "$1",
+        "example": "25"
+      },
+      "speed": {
+        "content": "$4",
+        "example": "half speed"
+      },
+      "width": {
+        "content": "$3",
+        "example": "50"
+      }
+    }
+  },
+  "testScrollDown": {
+    "description": "Accessible label for the test down arrow.",
+    "message": "اختبار التمرير إلى الأسفل"
+  },
+  "testScrollLeft": {
+    "description": "Accessible label for the test left arrow.",
+    "message": "اختبار التمرير إلى اليسار"
+  },
+  "testScrollRight": {
+    "description": "Accessible label for the test right arrow.",
+    "message": "اختبار التمرير إلى اليمين"
+  },
+  "testScrollUp": {
+    "description": "Accessible label for the test up arrow.",
+    "message": "اختبار التمرير إلى الأعلى"
+  },
+  "tipArrowStep": {
+    "description": "Tooltip for the arrow step picker.",
+    "message": "اختيار قفزة أكبر سيجعل كل لمسة سهم تحرك الصفحة إلى مسافة أبعد."
+  },
+  "tipArrows": {
+    "description": "Tooltip for the arrow buttons toggle.",
+    "message": "تشغيل هذا سيضع أزرارًا مثلثة كبيرة قابلة للمس في نهايات كل شريط."
+  },
+  "tipAutoHide": {
+    "description": "Tooltip for the auto-hide toggle.",
+    "message": "تشغيل هذا سيجعل الأشرطة تختفي بعد 3 ثوانٍ هادئة. التمرير أو لمس الحافة يعيدها. لا تختبئ أبدًا أثناء السحب."
+  },
+  "tipClearErrors": {
+    "description": "Tooltip for the clear errors button.",
+    "message": "احذف الأخطاء المسجلة من هذا الجهاز."
+  },
+  "tipCopyErrors": {
+    "description": "Tooltip for the copy errors button.",
+    "message": "انسخ قائمة الأخطاء حتى تتمكن من لصقها في تقرير خطأ."
+  },
+  "tipCustomColor": {
+    "description": "Tooltip for the custom color picker.",
+    "message": "اختيار لون هنا سيطلي المقبض بذلك اللون بالضبط. يمكنك أيضًا كتابة رمز سداسي بجانبه."
+  },
+  "tipCustomColorHex": {
+    "description": "Tooltip for the hex code field.",
+    "message": "كتابة رمز سداسي مثل #FF1E89 والضغط على Tab سيطلي المقبض بذلك اللون بالضبط."
+  },
+  "tipEnabled": {
+    "description": "Tooltip for the master switch.",
+    "message": "تشغيل هذا سيمنحك أشرطة كبيرة بحجم الإصبع في كل صفحة. إيقافه يعيد أشرطة المتصفح الرفيعة."
+  },
+  "tipExport": {
+    "description": "Tooltip for the export button.",
+    "message": "نزّل إعداداتك كملف يمكنك الاحتفاظ به أو مشاركته."
+  },
+  "tipHPosition": {
+    "description": "Tooltip for the horizontal bar position picker.",
+    "message": "اختيار الأعلى سينقل شريط اليسار واليمين إلى الحافة العلوية، بعيدًا عن مربعات المحادثة. اختيار الأسفل يعيده."
+  },
+  "tipHorizontal": {
+    "description": "Tooltip for the horizontal bar toggle.",
+    "message": "تشغيل هذا سيظهر الشريط السفلي للتحرك إلى اليسار واليمين، لكن فقط عندما تكون الصفحة واسعة جدًا."
+  },
+  "tipImport": {
+    "description": "Tooltip for the import button.",
+    "message": "حمّل الإعدادات من ملف صدّرته سابقًا."
+  },
+  "tipMinThumb": {
+    "description": "Tooltip for the minimum thumb slider.",
+    "message": "حرّك إلى اليمين فلن يتقلص المقبض أبدًا دون ذلك الحجم، حتى في الصفحات الطويلة جدًا."
+  },
+  "tipPalette": {
+    "description": "Tooltip for the palette picker.",
+    "message": "اختيار مجموعة ألوان سيعيد تلوين الأشرطة على الفور. مجموعات عمى الألوان مصنوعة بحيث يبرز المقبض دائمًا عن المسار."
+  },
+  "tipPausedSites": {
+    "description": "Tooltip for the paused sites text box.",
+    "message": "كتابة موقع هنا ستوقف الأشرطة الوردية في ذلك الموقع وتعيد أشرطته العادية. موقع واحد في كل سطر."
+  },
+  "tipPosition": {
+    "description": "Tooltip for the vertical bar position picker.",
+    "message": "اختيار اليسار سينقل الشريط الجانبي إلى الحافة اليسرى. اختيار اليمين يعيده إلى حيث يتوقعه معظم الناس."
+  },
+  "tipReportError": {
+    "description": "Tooltip for the report button.",
+    "message": "افتح تقرير خطأ معبأ مسبقًا. لا يُرسل شيء حتى ترسله هناك."
+  },
+  "tipReset": {
+    "description": "Tooltip for the reset button.",
+    "message": "العودة إلى 50px Deviant Pink، نصف السرعة، وكل شيء قيد التشغيل."
+  },
+  "tipScrollDirection": {
+    "description": "Tooltip for the scroll direction picker.",
+    "message": "التلقائي سيعكس الشريط في الصفحات من اليمين إلى اليسار مثل العربية. العكسي سيقلب السحب فيشعر وكأنك تدفع الصفحة."
+  },
+  "tipSpeed": {
+    "description": "Tooltip for the drag speed slider.",
+    "message": "حرّك إلى اليسار فتتحرك الصفحة أبطأ من إصبعك، وهو أسهل للقراءة. حرّك إلى اليمين للسرعة الكاملة."
+  },
+  "tipSuggest": {
+    "description": "Tooltip for the suggest button.",
+    "message": "افتح نموذج اقتراح معبأ مسبقًا. لا يُرسل شيء حتى ترسله هناك."
+  },
+  "tipTooltips": {
+    "description": "Tooltip for the tooltips toggle.",
+    "message": "تشغيل هذا سيظهر شروحات صغيرة منبثقة مثل هذا. تبقى الشروحات المكتوبة أسفل كل إعداد دائمًا."
+  },
+  "tipVertical": {
+    "description": "Tooltip for the vertical bar toggle.",
+    "message": "تشغيل هذا سيظهر الشريط الجانبي للتحرك إلى الأعلى والأسفل."
+  },
+  "tipWidth": {
+    "description": "Tooltip for the width slider.",
+    "message": "حرّك إلى اليمين فيصبح الشريط أكثر سماكة وأسهل في الإمساك. حرّك إلى اليسار فيشغل مساحة أقل."
+  },
+  "widthLabel": {
+    "description": "Label for the width slider; the pixel value follows.",
+    "message": "عرض شريط التمرير:"
+  }
+}

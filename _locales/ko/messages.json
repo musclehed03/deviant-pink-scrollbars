@@ -1,0 +1,646 @@
+{
+  "appDesc": {
+    "description": "Extension description shown in the browser's extension manager and store listings.",
+    "message": "모든 웹 페이지에 시스템 창과 어울리는 큰 화살표 버튼이 있는 손가락 크기의 분홍색 스크롤바예요."
+  },
+  "appName": {
+    "description": "Extension name. Brand name, do not translate.",
+    "message": "Deviant Pink Scrollbars"
+  },
+  "arrowStepLabel": {
+    "description": "Label for the arrow step picker.",
+    "message": "화살표 버튼 이동 크기"
+  },
+  "arrowStepLarge": {
+    "description": "Arrow step option: large.",
+    "message": "큰 이동"
+  },
+  "arrowStepMedium": {
+    "description": "Arrow step option: medium; translate '(default)'.",
+    "message": "중간 이동 (기본값)"
+  },
+  "arrowStepSmall": {
+    "description": "Arrow step option: small.",
+    "message": "작은 이동"
+  },
+  "autoHideLabel": {
+    "description": "Label for the auto-hide toggle.",
+    "message": "가만히 있으면 자동으로 숨기기"
+  },
+  "bugRecordedErrors": {
+    "description": "Bug report form prompt. 'Copy errors' is the button name; use its translation.",
+    "message": "기록된 오류 (포함하고 싶으면 오류 복사하기에서 붙여넣으세요):"
+  },
+  "bugSettings": {
+    "description": "Bug report line describing the current settings. The palette value is an internal palette name and stays as-is.",
+    "message": "설정: 바 $width$px, 팔레트 $palette$, 드래그 속도 $speed$",
+    "placeholders": {
+      "palette": {
+        "content": "$2",
+        "example": "pink"
+      },
+      "speed": {
+        "content": "$3",
+        "example": "0.5"
+      },
+      "width": {
+        "content": "$1",
+        "example": "50"
+      }
+    }
+  },
+  "bugTitle": {
+    "description": "Pre-filled GitHub issue title for a bug report.",
+    "message": "버그 신고"
+  },
+  "bugWhatExpected": {
+    "description": "Bug report form prompt.",
+    "message": "기대한 것:"
+  },
+  "bugWhatHappened": {
+    "description": "Bug report form prompt.",
+    "message": "일어난 일:"
+  },
+  "clearErrorsButton": {
+    "description": "Button: delete the recorded errors.",
+    "message": "오류 지우기"
+  },
+  "copiedOk": {
+    "description": "Status after copying the error list.",
+    "message": "복사했어요 — 버그 신고에 붙여넣으세요."
+  },
+  "copyErrorsButton": {
+    "description": "Button: copy the error list.",
+    "message": "오류 복사하기"
+  },
+  "copyFailed": {
+    "description": "Status when copying the error list fails.",
+    "message": "복사에 실패했어요 — 목록을 선택해서 직접 복사하세요."
+  },
+  "customColorHexLabel": {
+    "description": "Accessible label for the hex code text field.",
+    "message": "사용자 지정 색상 헥스 코드"
+  },
+  "customColorLabel": {
+    "description": "Label for the custom color picker.",
+    "message": "사용자 지정 엄지 색상"
+  },
+  "errorAt": {
+    "description": "Word before the file name in an error list entry.",
+    "message": "에서"
+  },
+  "errorListLabel": {
+    "description": "Accessible label for the error list.",
+    "message": "기록된 오류"
+  },
+  "errorPage": {
+    "description": "Word before the page address in an error list entry.",
+    "message": "페이지"
+  },
+  "errorSeenTimes": {
+    "description": "Note in the error list when the same error happened more than once.",
+    "message": "($count$번 봤어요)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "errorsCopyHeader": {
+    "description": "First line of the copied error list. Brand name stays.",
+    "message": "Deviant Pink Scrollbars 오류:"
+  },
+  "errorsCountMany": {
+    "description": "Error count line when more than one error is recorded.",
+    "message": "이 기기에 오류 $count$개가 기록되어 있어요.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "errorsCountOne": {
+    "description": "Error count line when exactly one error is recorded.",
+    "message": "이 기기에 오류 $count$개가 기록되어 있어요.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "errorsHeading": {
+    "description": "Section heading: recorded errors.",
+    "message": "모인 오류"
+  },
+  "errorsNone": {
+    "description": "Shown when the error list is empty.",
+    "message": "기록된 오류가 없어요."
+  },
+  "errorsNote": {
+    "description": "Note in the errors section.",
+    "message": "스크롤바 자체에 오류가 생기면, 이 기기에만 여기에 기록돼요 — 어디에도 보내지 않아요. 뭔가 잘못된 것 같으면 목록을 버그 신고에 복사하세요."
+  },
+  "explainArrowStep": {
+    "description": "Plain-language explanation under the arrow step picker.",
+    "message": "화살표 버튼을 한 번 누르면 페이지가 얼마나 이동하는지예요. 작은 이동, 중간 이동, 큰 이동 중에서 고를 수 있어요."
+  },
+  "explainArrows": {
+    "description": "Plain-language explanation under the arrows toggle.",
+    "message": "각 바 끝에 있는 큰 삼각형 버튼이에요. 하나를 누르면 페이지가 조금 이동해요. 엄지만 쓰고 싶으면 끄세요."
+  },
+  "explainAutoHide": {
+    "description": "Plain-language explanation under the auto-hide toggle.",
+    "message": "읽는 동안 방해되지 않도록, 3초 동안 조용하면 바가 사라져요. 스크롤하거나 가장자리를 만지면 바로 돌아와요."
+  },
+  "explainCustomColor": {
+    "description": "Plain-language explanation under the custom color picker.",
+    "message": "좋아하는 색상을 고르거나 헥스 코드를 입력하세요 — 모든 색상이 가진 비밀 이름이에요. 예를 들어 핫핑크는 #FF1E89예요."
+  },
+  "explainEnabled": {
+    "description": "Plain-language explanation under the master switch.",
+    "message": "큰 스위치예요. 켜면 크고 잡기 쉬운 바가 나와요. 끄면 브라우저의 얇은 바가 돌아와요."
+  },
+  "explainHPosition": {
+    "description": "Plain-language explanation under the horizontal position picker.",
+    "message": "좌우 바가 어디에 있는지예요. 아래쪽이 보통이에요. 위쪽은 아래쪽의 채팅 상자와 동영상 컨트롤에서 멀리 떨어져 있어요."
+  },
+  "explainHorizontal": {
+    "description": "Plain-language explanation under the horizontal toggle.",
+    "message": "페이지를 좌우로 움직이는 아래쪽 바예요. 페이지가 너무 넓어서 다 들어가지 않을 때만 나타나요."
+  },
+  "explainMinThumb": {
+    "description": "Plain-language explanation under the minimum thumb slider.",
+    "message": "아주 긴 페이지에서는 엄지가 작아져요. 이것은 엄지가 될 수 있는 가장 작은 크기예요. 그래서 항상 잡을 수 있어요."
+  },
+  "explainPalette": {
+    "description": "Plain-language explanation under the palette picker.",
+    "message": "바의 색상 모음이에요. 모든 종류의 색맹을 위한 특별한 세트와, 흑백, 그리고 직접 고른 색상이 있어요."
+  },
+  "explainPausedSites": {
+    "description": "Plain-language explanation under the paused sites box.",
+    "message": "분홍색 바가 방해하지 않았으면 하는 사이트예요. 한 줄에 하나씩 쓰세요. 그 사이트에서는 브라우저의 바가 돌아와요. 하위 도메인도 포함돼요."
+  },
+  "explainPosition": {
+    "description": "Plain-language explanation under the position picker.",
+    "message": "상하 바가 어느 쪽에 있는지예요. 오른쪽이 보통이에요. 왼쪽은 왼손잡이에게 좋고, 페이지가 버튼을 오른쪽에 둘 때도 좋아요."
+  },
+  "explainScrollDirection": {
+    "description": "Plain-language explanation under the scroll direction picker.",
+    "message": "자동은 바가 페이지를 따라가는 거예요. 아랍어, 히브리어, 우르두어 페이지는 오른쪽에서 왼쪽으로 읽기 때문에 바가 좌우로 뒤집혀요. 반대는 드래그를 뒤집어서, 페이지를 직접 미는 것 같은 느낌이 돼요."
+  },
+  "explainSpeed": {
+    "description": "Plain-language explanation under the speed slider.",
+    "message": "엄지를 드래그할 때 페이지가 얼마나 빨리 움직이는지예요. 절반 속도는 페이지가 손가락보다 느리게 움직인다는 뜻이라 읽기 쉬워요."
+  },
+  "explainTooltips": {
+    "description": "Plain-language explanation under the tooltips toggle.",
+    "message": "각 설정 위에 마우스를 올리거나 탭으로 이동하면 나타나는 작은 설명 메모예요. 팝업이 귀찮으면 끄세요 — 글로 된 설명은 그대로 남아요."
+  },
+  "explainVertical": {
+    "description": "Plain-language explanation under the vertical toggle.",
+    "message": "페이지를 위아래로 움직이는 옆쪽 바예요. 아래쪽 바만 쓰고 싶으면 끄세요."
+  },
+  "explainWidth": {
+    "description": "Plain-language explanation under the width slider.",
+    "message": "바가 얼마나 두꺼운지예요. 클수록 손가락으로 잡기 쉬워요. 작을수록 페이지 공간을 덜 차지해요."
+  },
+  "exportButton": {
+    "description": "Button: export settings to a file.",
+    "message": "설정 내보내기"
+  },
+  "footerBuiltBy": {
+    "description": "Footer credit line. Keep names, links and URLs exactly; translate 'Built by' and 'Open source'.",
+    "message": "Sonja Kelley가 만들었어요 · Dollhouse Deviants · 오픈 소스 (MIT): <a href=\"https://github.com/musclehed03/deviant-pink-scrollbars\">github.com/musclehed03/deviant-pink-scrollbars</a> · <a href=\"https://dollhousedeviants.com\">dollhousedeviants.com</a>"
+  },
+  "footerNote": {
+    "description": "Footer privacy note.",
+    "message": "수집하는 데이터가 없어요. 설정은 브라우저에 남아요 (동기화를 쓰면 브라우저 계정과 동기화돼요). 오류는 이 기기에 남아요."
+  },
+  "hPositionBottom": {
+    "description": "Position option: bottom edge.",
+    "message": "아래쪽 가장자리"
+  },
+  "hPositionLabel": {
+    "description": "Label for the horizontal bar position picker.",
+    "message": "가로 바 위치"
+  },
+  "hPositionTop": {
+    "description": "Position option: top edge.",
+    "message": "위쪽 가장자리"
+  },
+  "headerSub": {
+    "description": "Sub-heading under the extension name on the options page; the version number follows. 'Dollhouse Deviants' and 'Sensory Suite' are names, keep them.",
+    "message": "Dollhouse Deviants™ Sensory Suite 컨트롤 · 버전"
+  },
+  "hexError": {
+    "description": "Status shown when a typed hex code is not valid.",
+    "message": "헥스는 #FF1E89처럼 6자리 숫자여야 해요."
+  },
+  "importButton": {
+    "description": "Button: import settings from a file.",
+    "message": "설정 가져오기"
+  },
+  "importFailed": {
+    "description": "Status shown when an imported settings file cannot be read.",
+    "message": "가져오기에 실패했어요 — 그 파일은 올바른 설정 JSON이 아니에요."
+  },
+  "incognitoHeading": {
+    "description": "Section heading: incognito / private windows.",
+    "message": "시크릿 모드"
+  },
+  "incognitoNote1": {
+    "description": "First paragraph of the incognito section.",
+    "message": "이 확장 프로그램은 시크릿/비공개 창에서 실행할 수 있지만, 직접 선택해야만 해요 — 브라우저는 확장 프로그램이 스스로 켜도록 허용하지 않고, 이 페이지에는 그 버튼이 없어요. 스위치는 브라우저에 있어요:"
+  },
+  "incognitoNote2": {
+    "description": "Per-browser steps for allowing private windows. Keep browser names, the brave://, chrome://, edge:// and about: addresses, and the <strong> and <br> tags exactly; translate the menu words inside the <strong> tags to match the browser's own wording in that language where known.",
+    "message": "<strong>Brave:</strong> brave://extensions → Deviant Pink Scrollbars → <strong>세부정보</strong> → <strong>비공개 모드에서 허용</strong>.<br><strong>Chrome:</strong> chrome://extensions → 세부정보 → <strong>시크릿 모드에서 허용</strong>.<br><strong>Edge:</strong> edge://extensions → 세부정보 → <strong>InPrivate에서 허용</strong>.<br><strong>Firefox:</strong> about:addons → Deviant Pink Scrollbars → <strong>비공개 창에서 실행: 허용</strong>."
+  },
+  "incognitoNote3": {
+    "description": "Last paragraph of the incognito section.",
+    "message": "설정은 거기에도 적용돼요. 비공개 페이지에서는 오류가 절대 기록되지 않아요."
+  },
+  "labelArrows": {
+    "description": "Label for the arrow buttons toggle.",
+    "message": "화살표 버튼"
+  },
+  "labelEnabled": {
+    "description": "Label for the master on/off switch.",
+    "message": "스크롤바 켜기"
+  },
+  "labelHorizontal": {
+    "description": "Label for the horizontal bar toggle.",
+    "message": "가로 바 (아래쪽 가장자리)"
+  },
+  "labelTooltips": {
+    "description": "Label for the tooltips toggle.",
+    "message": "이 페이지의 툴팁"
+  },
+  "labelVertical": {
+    "description": "Label for the vertical bar toggle.",
+    "message": "세로 바 (오른쪽 가장자리)"
+  },
+  "minThumbLabel": {
+    "description": "Label for the minimum thumb slider; the pixel value follows.",
+    "message": "엄지 최소 길이:"
+  },
+  "pageTitle": {
+    "description": "Options page browser-tab title.",
+    "message": "Deviant Pink Scrollbars — 설정"
+  },
+  "paletteAchromatopsia": {
+    "description": "Palette option. Keep the medical terms; translate the part in parentheses.",
+    "message": "Achromatopsia / monochromacy (색상 없음)"
+  },
+  "paletteCustom": {
+    "description": "Palette option: custom color.",
+    "message": "사용자 지정 — 직접 헥스 가져오기"
+  },
+  "paletteCyan": {
+    "description": "Palette option: cyan.",
+    "message": "청록색"
+  },
+  "paletteDeuteranomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Deuteranomaly (녹색 약함)"
+  },
+  "paletteDeuteranopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Deuteranopia (녹색맹)"
+  },
+  "paletteGrayscale": {
+    "description": "Palette option: grayscale.",
+    "message": "흑백"
+  },
+  "paletteGroupColorblind": {
+    "description": "Group label for the color-blind palettes.",
+    "message": "색맹 지원"
+  },
+  "paletteLabel": {
+    "description": "Label for the palette picker.",
+    "message": "색상 팔레트"
+  },
+  "palettePink": {
+    "description": "Palette option. 'Deviant Pink' is the palette name, keep it; translate '(default)'.",
+    "message": "Deviant Pink (기본값)"
+  },
+  "paletteProtanomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Protanomaly (적색 약함)"
+  },
+  "paletteProtanopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Protanopia (적색맹)"
+  },
+  "paletteTritanomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Tritanomaly (청색 약함)"
+  },
+  "paletteTritanopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Tritanopia (청색맹)"
+  },
+  "paletteWhite": {
+    "description": "Palette option: white, high contrast.",
+    "message": "흰색 / 고대비"
+  },
+  "pausedSitesLabel": {
+    "description": "Label for the paused sites text box.",
+    "message": "일시 중지한 사이트 (한 줄에 하나)"
+  },
+  "pausedSitesPlaceholder": {
+    "description": "Example sites in the paused sites box. Example domains stay the same in every language.",
+    "message": "example.com\nbank.example.org"
+  },
+  "positionLabel": {
+    "description": "Label for the vertical bar position picker.",
+    "message": "세로 바 위치"
+  },
+  "positionLeft": {
+    "description": "Position option: left edge.",
+    "message": "왼쪽 가장자리"
+  },
+  "positionRight": {
+    "description": "Position option: right edge.",
+    "message": "오른쪽 가장자리"
+  },
+  "previewLabel": {
+    "description": "Heading for the live test area.",
+    "message": "여기서 사용해 보세요 — 이 페이지를 떠날 필요가 없어요"
+  },
+  "previewNote": {
+    "description": "Note under the test area heading.",
+    "message": "이 테스트 상자는 실제 크기로, 선택한 쪽에서 설정을 사용해요. 엄지를 드래그하고, 화살표를 누르고, 잡는 느낌과 속도를 확인하세요 — 위에서 설정을 바꾸면 테스트 상자가 바로 여기서 함께 바뀌어요."
+  },
+  "reportErrorButton": {
+    "description": "Button: open a bug report form.",
+    "message": "오류 신고하기 (무료)"
+  },
+  "resetButton": {
+    "description": "Button: reset all settings.",
+    "message": "기본값으로 재설정"
+  },
+  "saveFailed": {
+    "description": "Status shown when saving fails; the browser's error wording follows.",
+    "message": "저장할 수 없었어요: $error$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "QUOTA_BYTES quota exceeded"
+      }
+    }
+  },
+  "savedOk": {
+    "description": "Status shown after settings save.",
+    "message": "저장했어요 — 열린 페이지가 바로 업데이트돼요."
+  },
+  "scrollDirectionAuto": {
+    "description": "Scroll direction option: automatic.",
+    "message": "자동 — 페이지 방향 따라가기 (RTL 인식)"
+  },
+  "scrollDirectionLabel": {
+    "description": "Label for the scroll direction picker.",
+    "message": "스크롤 방향"
+  },
+  "scrollDirectionNormal": {
+    "description": "Scroll direction option: normal.",
+    "message": "보통"
+  },
+  "scrollDirectionOpposite": {
+    "description": "Scroll direction option: opposite.",
+    "message": "반대 (자연스러운 스크롤)"
+  },
+  "speedFaster": {
+    "description": "Drag speed wording.",
+    "message": "더 빠르게 ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.75"
+      }
+    }
+  },
+  "speedFull": {
+    "description": "Drag speed wording for full speed.",
+    "message": "최대 속도"
+  },
+  "speedHalf": {
+    "description": "Drag speed wording for the default half speed.",
+    "message": "절반 속도"
+  },
+  "speedLabel": {
+    "description": "Label for the drag speed slider; the speed wording follows.",
+    "message": "드래그 속도:"
+  },
+  "speedSlow": {
+    "description": "Drag speed wording.",
+    "message": "느리게 ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.4"
+      }
+    }
+  },
+  "speedVerySlow": {
+    "description": "Drag speed wording for the slowest settings.",
+    "message": "아주 느리게 ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.25"
+      }
+    }
+  },
+  "suggestButton": {
+    "description": "Button: open a suggestion form.",
+    "message": "기능 제안하기 (무료)"
+  },
+  "suggestTitle": {
+    "description": "Pre-filled GitHub issue title for a suggestion.",
+    "message": "제안"
+  },
+  "suggestWhatHelps": {
+    "description": "Suggestion form prompt.",
+    "message": "무엇이 도움이 될까요:"
+  },
+  "suggestWhoHelps": {
+    "description": "Suggestion form prompt.",
+    "message": "누구에게 / 언제 도움이 될까요:"
+  },
+  "suiteHeading": {
+    "description": "Section heading. 'Sensory Suite' is the name of the settings suite, keep it.",
+    "message": "Sensory Suite"
+  },
+  "suiteNote": {
+    "description": "Intro paragraph on the options page.",
+    "message": "손가락, 터치스크린, 빛에 대한 민감함, 색맹, 그리고 읽는 동안 추가 자극을 견디기 힘든 뇌를 위해 만들었어요. 변경 사항은 자동으로 저장되고 열린 페이지에 바로 적용돼요."
+  },
+  "supportHeading": {
+    "description": "Section heading: support the developer.",
+    "message": "개발자 응원하기 — 무료, 본인 선택으로"
+  },
+  "supportNote1": {
+    "description": "First paragraph of the support section.",
+    "message": "이 확장 프로그램은 무료이고 아무것도 수집하지 않아요. 돕고 싶으면 도울 수 있어요 — 전적으로 본인 선택이에요. 직접 버튼을 누르고 양식을 끝내기 전에는 아무것도 보내지 않아요:"
+  },
+  "supportNote2": {
+    "description": "Second paragraph of the support section. Keep the <strong> tags around the translated 'Copy errors' button name.",
+    "message": "오류를 신고하면 붙여넣은 것만 첨부돼요 — 기록된 목록을 포함하고 싶으면 먼저 아래의 <strong>오류 복사하기</strong>를 사용하세요. 기부는 나중에 올 수 있어요. 지금은 좋은 버그 신고나 제안이 최고의 응원이에요. ❤️"
+  },
+  "testAreaLabel": {
+    "description": "Accessible label for the test box.",
+    "message": "스크롤바 테스트 영역. 분홍색 엄지를 드래그하거나 화살표 키를 사용하세요."
+  },
+  "testLine": {
+    "description": "One line of filler text inside the test box.",
+    "message": "$num$줄 — 분홍색 엄지를 드래그하고, 화살표를 누르고, 속도를 느껴보세요. 이 줄은 옆쪽 바가 갈 곳이 있도록 일부러 길게 만들었어요 → → →",
+    "placeholders": {
+      "num": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "testReadout": {
+    "description": "Status line under the test box reporting the test scroll position.",
+    "message": "테스트 위치: 아래로 $down$%, 옆으로 $across$% · 바 $width$px · 드래그 속도 $speed$.",
+    "placeholders": {
+      "across": {
+        "content": "$2",
+        "example": "10"
+      },
+      "down": {
+        "content": "$1",
+        "example": "25"
+      },
+      "speed": {
+        "content": "$4",
+        "example": "half speed"
+      },
+      "width": {
+        "content": "$3",
+        "example": "50"
+      }
+    }
+  },
+  "testScrollDown": {
+    "description": "Accessible label for the test down arrow.",
+    "message": "테스트 아래로 스크롤"
+  },
+  "testScrollLeft": {
+    "description": "Accessible label for the test left arrow.",
+    "message": "테스트 왼쪽으로 스크롤"
+  },
+  "testScrollRight": {
+    "description": "Accessible label for the test right arrow.",
+    "message": "테스트 오른쪽으로 스크롤"
+  },
+  "testScrollUp": {
+    "description": "Accessible label for the test up arrow.",
+    "message": "테스트 위로 스크롤"
+  },
+  "tipArrowStep": {
+    "description": "Tooltip for the arrow step picker.",
+    "message": "더 큰 이동을 고르면 화살표를 누를 때마다 페이지가 더 멀리 이동해요."
+  },
+  "tipArrows": {
+    "description": "Tooltip for the arrow buttons toggle.",
+    "message": "이것을 켜면 각 바 끝에 크고 누르기 쉬운 삼각형 버튼이 생겨요."
+  },
+  "tipAutoHide": {
+    "description": "Tooltip for the auto-hide toggle.",
+    "message": "이것을 켜면 3초 동안 조용하면 바가 사라져요. 스크롤하거나 가장자리를 만지면 돌아와요. 드래그하는 동안에는 절대 숨지 않아요."
+  },
+  "tipClearErrors": {
+    "description": "Tooltip for the clear errors button.",
+    "message": "이 기기에서 기록된 오류를 삭제해요."
+  },
+  "tipCopyErrors": {
+    "description": "Tooltip for the copy errors button.",
+    "message": "오류 목록을 복사해서 버그 신고에 붙여넣을 수 있어요."
+  },
+  "tipCustomColor": {
+    "description": "Tooltip for the custom color picker.",
+    "message": "여기서 색상을 고르면 엄지가 정확히 그 색상이 돼요. 옆에 헥스 코드를 입력할 수도 있어요."
+  },
+  "tipCustomColorHex": {
+    "description": "Tooltip for the hex code field.",
+    "message": "#FF1E89 같은 헥스 코드를 입력하고 Tab을 누르면 엄지가 정확히 그 색상이 돼요."
+  },
+  "tipEnabled": {
+    "description": "Tooltip for the master switch.",
+    "message": "이것을 켜면 모든 페이지에 크고 손가락 크기의 바가 생겨요. 끄면 브라우저의 얇은 바가 돌아와요."
+  },
+  "tipExport": {
+    "description": "Tooltip for the export button.",
+    "message": "설정을 보관하거나 공유할 수 있는 파일로 다운로드해요."
+  },
+  "tipHPosition": {
+    "description": "Tooltip for the horizontal bar position picker.",
+    "message": "위쪽을 고르면 좌우 바가 위쪽 가장자리로 이동해서 채팅 상자에서 멀어져요. 아래쪽을 고르면 돌아와요."
+  },
+  "tipHorizontal": {
+    "description": "Tooltip for the horizontal bar toggle.",
+    "message": "이것을 켜면 좌우로 움직이는 아래쪽 바가 나타나지만, 페이지가 너무 넓을 때만 나타나요."
+  },
+  "tipImport": {
+    "description": "Tooltip for the import button.",
+    "message": "이전에 내보낸 파일에서 설정을 불러와요."
+  },
+  "tipMinThumb": {
+    "description": "Tooltip for the minimum thumb slider.",
+    "message": "오른쪽으로 밀면 아주 긴 페이지에서도 엄지가 그 크기보다 작아지지 않아요."
+  },
+  "tipPalette": {
+    "description": "Tooltip for the palette picker.",
+    "message": "색상 세트를 고르면 바 색상이 바로 바뀌어요. 색맹 세트는 엄지가 트랙에서 항상 눈에 띄도록 만들었어요."
+  },
+  "tipPausedSites": {
+    "description": "Tooltip for the paused sites text box.",
+    "message": "여기에 사이트를 입력하면 그 사이트에서는 분홍색 바가 꺼지고 원래 바가 돌아와요. 한 줄에 사이트 하나씩 쓰세요."
+  },
+  "tipPosition": {
+    "description": "Tooltip for the vertical bar position picker.",
+    "message": "왼쪽을 고르면 옆쪽 바가 왼쪽 가장자리로 이동해요. 오른쪽을 고르면 대부분의 사람들이 기대하는 곳으로 돌아와요."
+  },
+  "tipReportError": {
+    "description": "Tooltip for the report button.",
+    "message": "미리 채워진 버그 신고를 열어요. 거기서 제출하기 전에는 아무것도 보내지 않아요."
+  },
+  "tipReset": {
+    "description": "Tooltip for the reset button.",
+    "message": "50px Deviant Pink, 절반 속도, 모든 것 켜기로 돌아가요."
+  },
+  "tipScrollDirection": {
+    "description": "Tooltip for the scroll direction picker.",
+    "message": "자동은 아랍어처럼 오른쪽에서 왼쪽으로 읽는 페이지에서 바를 뒤집어요. 반대는 드래그를 뒤집어서 페이지를 미는 것 같은 느낌이 돼요."
+  },
+  "tipSpeed": {
+    "description": "Tooltip for the drag speed slider.",
+    "message": "왼쪽으로 밀면 페이지가 손가락보다 느리게 움직여서 읽기 쉬워요. 최대 속도는 오른쪽으로 미세요."
+  },
+  "tipSuggest": {
+    "description": "Tooltip for the suggest button.",
+    "message": "미리 채워진 제안 양식을 열어요. 거기서 제출하기 전에는 아무것도 보내지 않아요."
+  },
+  "tipTooltips": {
+    "description": "Tooltip for the tooltips toggle.",
+    "message": "이것을 켜면 이런 작은 팝업 설명이 나타나요. 각 설정 아래에 글로 된 설명은 항상 남아요."
+  },
+  "tipVertical": {
+    "description": "Tooltip for the vertical bar toggle.",
+    "message": "이것을 켜면 위아래로 움직이는 옆쪽 바가 나타나요."
+  },
+  "tipWidth": {
+    "description": "Tooltip for the width slider.",
+    "message": "오른쪽으로 밀면 바가 더 두꺼워지고 잡기 쉬워져요. 왼쪽으로 밀면 공간을 덜 차지해요."
+  },
+  "widthLabel": {
+    "description": "Label for the width slider; the pixel value follows.",
+    "message": "스크롤바 너비:"
+  }
+}

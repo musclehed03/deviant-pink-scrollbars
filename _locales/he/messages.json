@@ -1,0 +1,646 @@
+{
+  "appDesc": {
+    "description": "Extension description shown in the browser's extension manager and store listings.",
+    "message": "פסי גלילה ורודים בגודל אצבע עם כפתורי חץ גדולים בכל דף אינטרנט, שמתאימים לחלונות המערכת."
+  },
+  "appName": {
+    "description": "Extension name. Brand name, do not translate.",
+    "message": "Deviant Pink Scrollbars"
+  },
+  "arrowStepLabel": {
+    "description": "Label for the arrow step picker.",
+    "message": "צעד כפתור החץ"
+  },
+  "arrowStepLarge": {
+    "description": "Arrow step option: large.",
+    "message": "קפיצה גדולה"
+  },
+  "arrowStepMedium": {
+    "description": "Arrow step option: medium; translate '(default)'.",
+    "message": "קפיצה בינונית (ברירת מחדל)"
+  },
+  "arrowStepSmall": {
+    "description": "Arrow step option: small.",
+    "message": "קפיצה קטנה"
+  },
+  "autoHideLabel": {
+    "description": "Label for the auto-hide toggle.",
+    "message": "הסתרה אוטומטית כשלא בשימוש"
+  },
+  "bugRecordedErrors": {
+    "description": "Bug report form prompt. 'Copy errors' is the button name; use its translation.",
+    "message": "שגיאות שנרשמו (הדביקו מתוך העתקת שגיאות אם תרצו לכלול אותן):"
+  },
+  "bugSettings": {
+    "description": "Bug report line describing the current settings. The palette value is an internal palette name and stays as-is.",
+    "message": "הגדרות: פס $width$px, ערכת צבעים $palette$, מהירות גרירה $speed$",
+    "placeholders": {
+      "palette": {
+        "content": "$2",
+        "example": "pink"
+      },
+      "speed": {
+        "content": "$3",
+        "example": "0.5"
+      },
+      "width": {
+        "content": "$1",
+        "example": "50"
+      }
+    }
+  },
+  "bugTitle": {
+    "description": "Pre-filled GitHub issue title for a bug report.",
+    "message": "דיווח על באג"
+  },
+  "bugWhatExpected": {
+    "description": "Bug report form prompt.",
+    "message": "מה ציפיתי שיקרה:"
+  },
+  "bugWhatHappened": {
+    "description": "Bug report form prompt.",
+    "message": "מה קרה:"
+  },
+  "clearErrorsButton": {
+    "description": "Button: delete the recorded errors.",
+    "message": "ניקוי שגיאות"
+  },
+  "copiedOk": {
+    "description": "Status after copying the error list.",
+    "message": "הועתק — הדביקו את זה בדיווח על באג."
+  },
+  "copyErrorsButton": {
+    "description": "Button: copy the error list.",
+    "message": "העתקת שגיאות"
+  },
+  "copyFailed": {
+    "description": "Status when copying the error list fails.",
+    "message": "ההעתקה נכשלה — בחרו את הרשימה והעתיקו אותה ידנית."
+  },
+  "customColorHexLabel": {
+    "description": "Accessible label for the hex code text field.",
+    "message": "קוד הקס של צבע מותאם אישית"
+  },
+  "customColorLabel": {
+    "description": "Label for the custom color picker.",
+    "message": "צבע ידית מותאם אישית"
+  },
+  "errorAt": {
+    "description": "Word before the file name in an error list entry.",
+    "message": "ב־"
+  },
+  "errorListLabel": {
+    "description": "Accessible label for the error list.",
+    "message": "שגיאות שנרשמו"
+  },
+  "errorPage": {
+    "description": "Word before the page address in an error list entry.",
+    "message": "דף"
+  },
+  "errorSeenTimes": {
+    "description": "Note in the error list when the same error happened more than once.",
+    "message": "(נראה $count$ פעמים)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "errorsCopyHeader": {
+    "description": "First line of the copied error list. Brand name stays.",
+    "message": "שגיאות Deviant Pink Scrollbars:"
+  },
+  "errorsCountMany": {
+    "description": "Error count line when more than one error is recorded.",
+    "message": "נרשמו $count$ שגיאות במכשיר הזה.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "errorsCountOne": {
+    "description": "Error count line when exactly one error is recorded.",
+    "message": "נרשמה שגיאה אחת ($count$) במכשיר הזה.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "errorsHeading": {
+    "description": "Section heading: recorded errors.",
+    "message": "שגיאות שנאספו"
+  },
+  "errorsNone": {
+    "description": "Shown when the error list is empty.",
+    "message": "לא נרשמו שגיאות."
+  },
+  "errorsNote": {
+    "description": "Note in the errors section.",
+    "message": "אם פס הגלילה עצמו נתקל בשגיאה, היא נרשמת כאן במכשיר הזה בלבד — אף פעם לא נשלחת לשום מקום. העתיקו את הרשימה לדיווח על באג אם משהו נראה לא תקין."
+  },
+  "explainArrowStep": {
+    "description": "Plain-language explanation under the arrow step picker.",
+    "message": "כמה רחוק עובר הדף בלחיצה אחת על כפתור חץ. קפיצה קטנה, קפיצה בינונית או קפיצה גדולה."
+  },
+  "explainArrows": {
+    "description": "Plain-language explanation under the arrows toggle.",
+    "message": "כפתורי המשולש הגדולים בקצות כל פס. לחצו על אחד והדף יקפוץ קצת. כבו אותם אם תרצו רק את הידית."
+  },
+  "explainAutoHide": {
+    "description": "Plain-language explanation under the auto-hide toggle.",
+    "message": "הפסים נעלמים אחרי 3 שניות שקטות כדי ששום דבר לא יסיח את דעתכם בזמן הקריאה. גללו או געו בקצה והם חוזרים מיד."
+  },
+  "explainCustomColor": {
+    "description": "Plain-language explanation under the custom color picker.",
+    "message": "בחרו כל צבע שתרצו, או הקלידו את קוד ההקס שלו — השם הסודי שיש לכל צבע, כמו #FF1E89 לוורוד חם."
+  },
+  "explainEnabled": {
+    "description": "Plain-language explanation under the master switch.",
+    "message": "המתג הגדול. מופעל פירושו פסים גדולים שקל לאחוז בהם. כבוי פירושו שהפסים הדקים של הדפדפן עצמו חוזרים."
+  },
+  "explainHPosition": {
+    "description": "Plain-language explanation under the horizontal position picker.",
+    "message": "איפה נמצא פס שמאל־ימין. למטה זה הרגיל. למעלה מרחיק אותו מתיבות צ'אט ומפקדי וידאו שבתחתית."
+  },
+  "explainHorizontal": {
+    "description": "Plain-language explanation under the horizontal toggle.",
+    "message": "הפס שבתחתית שמזיז את הדף שמאלה וימינה. הוא מופיע רק כשהדף רחב מדי מכדי להתאים."
+  },
+  "explainMinThumb": {
+    "description": "Plain-language explanation under the minimum thumb slider.",
+    "message": "בדף ארוך מאוד הידית מתכווצת. זהו הגודל הקטן ביותר שמותר לה, כדי שתמיד תישאר נוחה לאחיזה."
+  },
+  "explainPalette": {
+    "description": "Plain-language explanation under the palette picker.",
+    "message": "משפחת הצבעים של הפסים. יש ערכות מיוחדות לכל סוג של עיוורון צבעים, וגם גוני אפור, וגם צבע משלכם."
+  },
+  "explainPausedSites": {
+    "description": "Plain-language explanation under the paused sites box.",
+    "message": "אתרים שבהם תרצו שהפסים הוורודים יעזבו אתכם בשקט, אחד בכל שורה. באתרים האלה הפסים של הדפדפן עצמו חוזרים. גם תתי־דומיינים נחשבים."
+  },
+  "explainPosition": {
+    "description": "Plain-language explanation under the position picker.",
+    "message": "באיזה צד נמצא פס מעלה־מטה. ימין זה הרגיל. שמאל נחמד לידיים שמאליות, או כשדף שם את הכפתורים שלו בצד ימין."
+  },
+  "explainScrollDirection": {
+    "description": "Plain-language explanation under the scroll direction picker.",
+    "message": "אוטומטי פירושו שהפס עוקב אחרי הדף: דפים בערבית, בעברית ובאורדו נקראים מימין לשמאל, אז הפס משקף את עצמו. הפוך הופך את הגרירה, כמו לדחוף את הדף עצמו."
+  },
+  "explainSpeed": {
+    "description": "Plain-language explanation under the speed slider.",
+    "message": "כמה מהר הדף זז כשגוררים את הידית. חצי מהירות פירושה שהדף זז לאט יותר מהאצבע שלכם, אז קל יותר לקרוא."
+  },
+  "explainTooltips": {
+    "description": "Plain-language explanation under the tooltips toggle.",
+    "message": "ההערות הקטנות שקופצות ומסבירות כל הגדרה כשמרחפים מעליה או מגיעים אליה עם Tab. כבו את זה אם החלונות הקופצים מפריעים לכם — ההסברים הכתובים נשארים."
+  },
+  "explainVertical": {
+    "description": "Plain-language explanation under the vertical toggle.",
+    "message": "הפס שבצד שמזיז את הדף למעלה ולמטה. כבו אותו אם תרצו רק את הפס התחתון."
+  },
+  "explainWidth": {
+    "description": "Plain-language explanation under the width slider.",
+    "message": "כמה עבה הפס. גדול יותר קל לאחוז באצבע. קטן יותר תופס פחות מקום בדף."
+  },
+  "exportButton": {
+    "description": "Button: export settings to a file.",
+    "message": "ייצוא הגדרות"
+  },
+  "footerBuiltBy": {
+    "description": "Footer credit line. Keep names, links and URLs exactly; translate 'Built by' and 'Open source'.",
+    "message": "נבנה על ידי Sonja Kelley · Dollhouse Deviants · קוד פתוח (MIT): <a href=\"https://github.com/musclehed03/deviant-pink-scrollbars\">github.com/musclehed03/deviant-pink-scrollbars</a> · <a href=\"https://dollhousedeviants.com\">dollhousedeviants.com</a>"
+  },
+  "footerNote": {
+    "description": "Footer privacy note.",
+    "message": "לא נאספים נתונים. ההגדרות נשארות בדפדפן שלכם (ומתסנכרנות עם חשבון הדפדפן אם אתם משתמשים בסנכרון). שגיאות נשארות במכשיר הזה."
+  },
+  "hPositionBottom": {
+    "description": "Position option: bottom edge.",
+    "message": "הקצה התחתון"
+  },
+  "hPositionLabel": {
+    "description": "Label for the horizontal bar position picker.",
+    "message": "מיקום הפס האופקי"
+  },
+  "hPositionTop": {
+    "description": "Position option: top edge.",
+    "message": "הקצה העליון"
+  },
+  "headerSub": {
+    "description": "Sub-heading under the extension name on the options page; the version number follows. 'Dollhouse Deviants' and 'Sensory Suite' are names, keep them.",
+    "message": "פקדי Dollhouse Deviants™ Sensory Suite · גרסה"
+  },
+  "hexError": {
+    "description": "Status shown when a typed hex code is not valid.",
+    "message": "הקס צריך 6 ספרות, כמו #FF1E89."
+  },
+  "importButton": {
+    "description": "Button: import settings from a file.",
+    "message": "ייבוא הגדרות"
+  },
+  "importFailed": {
+    "description": "Status shown when an imported settings file cannot be read.",
+    "message": "הייבוא נכשל — הקובץ הזה אינו JSON תקין של הגדרות."
+  },
+  "incognitoHeading": {
+    "description": "Section heading: incognito / private windows.",
+    "message": "גלישה פרטית"
+  },
+  "incognitoNote1": {
+    "description": "First paragraph of the incognito section.",
+    "message": "התוסף הזה יכול לפעול בחלונות גלישה בסתר/פרטיים, אבל רק אם תבחרו בכך — דפדפנים אף פעם לא נותנים לתוסף להפעיל את זה בעצמו, ואין כפתור לזה בדף הזה. המתג נמצא בדפדפן שלכם:"
+  },
+  "incognitoNote2": {
+    "description": "Per-browser steps for allowing private windows. Keep browser names, the brave://, chrome://, edge:// and about: addresses, and the <strong> and <br> tags exactly; translate the menu words inside the <strong> tags to match the browser's own wording in that language where known.",
+    "message": "<strong>Brave:</strong> brave://extensions → Deviant Pink Scrollbars → <strong>פרטים</strong> → <strong>אפשר במצב פרטי</strong>.<br><strong>Chrome:</strong> chrome://extensions → פרטים → <strong>אפשר במצב גלישה בסתר</strong>.<br><strong>Edge:</strong> edge://extensions → פרטים → <strong>אפשר ב־InPrivate</strong>.<br><strong>Firefox:</strong> about:addons → Deviant Pink Scrollbars → <strong>הפעלה בחלונות פרטיים: אפשר</strong>."
+  },
+  "incognitoNote3": {
+    "description": "Last paragraph of the incognito section.",
+    "message": "ההגדרות חלות גם שם. שגיאות אף פעם לא נרשמות מדפים פרטיים."
+  },
+  "labelArrows": {
+    "description": "Label for the arrow buttons toggle.",
+    "message": "כפתורי חץ"
+  },
+  "labelEnabled": {
+    "description": "Label for the master on/off switch.",
+    "message": "פסי גלילה מופעלים"
+  },
+  "labelHorizontal": {
+    "description": "Label for the horizontal bar toggle.",
+    "message": "פס אופקי (הקצה התחתון)"
+  },
+  "labelTooltips": {
+    "description": "Label for the tooltips toggle.",
+    "message": "רמזים צצים בדף הזה"
+  },
+  "labelVertical": {
+    "description": "Label for the vertical bar toggle.",
+    "message": "פס אנכי (הקצה הימני)"
+  },
+  "minThumbLabel": {
+    "description": "Label for the minimum thumb slider; the pixel value follows.",
+    "message": "אורך ידית מינימלי:"
+  },
+  "pageTitle": {
+    "description": "Options page browser-tab title.",
+    "message": "Deviant Pink Scrollbars — הגדרות"
+  },
+  "paletteAchromatopsia": {
+    "description": "Palette option. Keep the medical terms; translate the part in parentheses.",
+    "message": "Achromatopsia / monochromacy (בלי צבע)"
+  },
+  "paletteCustom": {
+    "description": "Palette option: custom color.",
+    "message": "מותאם אישית — הביאו הקס משלכם"
+  },
+  "paletteCyan": {
+    "description": "Palette option: cyan.",
+    "message": "ציאן"
+  },
+  "paletteDeuteranomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Deuteranomaly (חולשת ירוק)"
+  },
+  "paletteDeuteranopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Deuteranopia (עיוורון ירוק)"
+  },
+  "paletteGrayscale": {
+    "description": "Palette option: grayscale.",
+    "message": "גוני אפור"
+  },
+  "paletteGroupColorblind": {
+    "description": "Group label for the color-blind palettes.",
+    "message": "תמיכה בעיוורון צבעים"
+  },
+  "paletteLabel": {
+    "description": "Label for the palette picker.",
+    "message": "ערכת צבעים"
+  },
+  "palettePink": {
+    "description": "Palette option. 'Deviant Pink' is the palette name, keep it; translate '(default)'.",
+    "message": "Deviant Pink (ברירת מחדל)"
+  },
+  "paletteProtanomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Protanomaly (חולשת אדום)"
+  },
+  "paletteProtanopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Protanopia (עיוורון אדום)"
+  },
+  "paletteTritanomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Tritanomaly (חולשת כחול)"
+  },
+  "paletteTritanopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Tritanopia (עיוורון כחול)"
+  },
+  "paletteWhite": {
+    "description": "Palette option: white, high contrast.",
+    "message": "לבן / ניגודיות גבוהה"
+  },
+  "pausedSitesLabel": {
+    "description": "Label for the paused sites text box.",
+    "message": "אתרים מושהים (אחד בכל שורה)"
+  },
+  "pausedSitesPlaceholder": {
+    "description": "Example sites in the paused sites box. Example domains stay the same in every language.",
+    "message": "example.com\nbank.example.org"
+  },
+  "positionLabel": {
+    "description": "Label for the vertical bar position picker.",
+    "message": "מיקום הפס האנכי"
+  },
+  "positionLeft": {
+    "description": "Position option: left edge.",
+    "message": "הקצה השמאלי"
+  },
+  "positionRight": {
+    "description": "Position option: right edge.",
+    "message": "הקצה הימני"
+  },
+  "previewLabel": {
+    "description": "Heading for the live test area.",
+    "message": "נסו את זה כאן — אין צורך לעזוב את הדף הזה"
+  },
+  "previewNote": {
+    "description": "Note under the test area heading.",
+    "message": "תיבת הבדיקה הזאת משתמשת בהגדרות שלכם בגודל האמיתי, בצד שבחרתם. גררו את הידיות, לחצו על החצים, בדקו את האחיזה והמהירות — שנו כל הגדרה למעלה ותיבת הבדיקה תשתנה יחד איתה, ממש כאן."
+  },
+  "reportErrorButton": {
+    "description": "Button: open a bug report form.",
+    "message": "דיווח על שגיאה (חינם)"
+  },
+  "resetButton": {
+    "description": "Button: reset all settings.",
+    "message": "איפוס לברירות המחדל"
+  },
+  "saveFailed": {
+    "description": "Status shown when saving fails; the browser's error wording follows.",
+    "message": "לא ניתן לשמור: $error$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "QUOTA_BYTES quota exceeded"
+      }
+    }
+  },
+  "savedOk": {
+    "description": "Status shown after settings save.",
+    "message": "נשמר — דפים פתוחים מתעדכנים מיד."
+  },
+  "scrollDirectionAuto": {
+    "description": "Scroll direction option: automatic.",
+    "message": "אוטומטי — לפי כיוון הדף (מודע ל־RTL)"
+  },
+  "scrollDirectionLabel": {
+    "description": "Label for the scroll direction picker.",
+    "message": "כיוון גלילה"
+  },
+  "scrollDirectionNormal": {
+    "description": "Scroll direction option: normal.",
+    "message": "רגיל"
+  },
+  "scrollDirectionOpposite": {
+    "description": "Scroll direction option: opposite.",
+    "message": "הפוך (גלילה טבעית)"
+  },
+  "speedFaster": {
+    "description": "Drag speed wording.",
+    "message": "מהר יותר ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.75"
+      }
+    }
+  },
+  "speedFull": {
+    "description": "Drag speed wording for full speed.",
+    "message": "מהירות מלאה"
+  },
+  "speedHalf": {
+    "description": "Drag speed wording for the default half speed.",
+    "message": "חצי מהירות"
+  },
+  "speedLabel": {
+    "description": "Label for the drag speed slider; the speed wording follows.",
+    "message": "מהירות גרירה:"
+  },
+  "speedSlow": {
+    "description": "Drag speed wording.",
+    "message": "איטי ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.4"
+      }
+    }
+  },
+  "speedVerySlow": {
+    "description": "Drag speed wording for the slowest settings.",
+    "message": "איטי מאוד ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.25"
+      }
+    }
+  },
+  "suggestButton": {
+    "description": "Button: open a suggestion form.",
+    "message": "הצעת תכונה (חינם)"
+  },
+  "suggestTitle": {
+    "description": "Pre-filled GitHub issue title for a suggestion.",
+    "message": "הצעה"
+  },
+  "suggestWhatHelps": {
+    "description": "Suggestion form prompt.",
+    "message": "מה היה עוזר:"
+  },
+  "suggestWhoHelps": {
+    "description": "Suggestion form prompt.",
+    "message": "למי זה עוזר / מתי:"
+  },
+  "suiteHeading": {
+    "description": "Section heading. 'Sensory Suite' is the name of the settings suite, keep it.",
+    "message": "Sensory Suite"
+  },
+  "suiteNote": {
+    "description": "Intro paragraph on the options page.",
+    "message": "נבנה לאצבעות, למסכי מגע, לרגישות לאור, לעיוורון צבעים, ולמוחות שלא יכולים לסבול גירוי נוסף בזמן קריאה. שינויים נשמרים אוטומטית וחלים על דפים פתוחים מיד."
+  },
+  "supportHeading": {
+    "description": "Section heading: support the developer.",
+    "message": "תמכו במפתחת — בחינם, מתוך בחירה"
+  },
+  "supportNote1": {
+    "description": "First paragraph of the support section.",
+    "message": "התוסף הזה חינמי ולא אוסף שום דבר. אם תרצו לעזור, תוכלו — לגמרי מתוך בחירה, ושום דבר לא נשלח אלא אם תלחצו על כפתור ותסיימו את הטופס בעצמכם:"
+  },
+  "supportNote2": {
+    "description": "Second paragraph of the support section. Keep the <strong> tags around the translated 'Copy errors' button name.",
+    "message": "דיווח על שגיאה מצרף רק את מה שאתם מדביקים — השתמשו קודם ב<strong>העתקת שגיאות</strong> למטה אם תרצו לכלול את הרשימה שנרשמה. תרומות אולי יגיעו בהמשך; בינתיים, דיווח באג טוב או הצעה טובה הם התמיכה הכי טובה שיש. ❤️"
+  },
+  "testAreaLabel": {
+    "description": "Accessible label for the test box.",
+    "message": "אזור בדיקה של פס גלילה. גררו את הידיות הוורודות או השתמשו במקשי החצים."
+  },
+  "testLine": {
+    "description": "One line of filler text inside the test box.",
+    "message": "שורה $num$ — גררו את הידית הוורודה, לחצו על חץ, הרגישו את המהירות. השורה הזאת רצה רחב בכוונה כדי שלפס הצדדי יהיה לאן ללכת → → →",
+    "placeholders": {
+      "num": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "testReadout": {
+    "description": "Status line under the test box reporting the test scroll position.",
+    "message": "מיקום בדיקה: למטה $down$%, לרוחב $across$% · פס $width$px · מהירות גרירה $speed$.",
+    "placeholders": {
+      "across": {
+        "content": "$2",
+        "example": "10"
+      },
+      "down": {
+        "content": "$1",
+        "example": "25"
+      },
+      "speed": {
+        "content": "$4",
+        "example": "half speed"
+      },
+      "width": {
+        "content": "$3",
+        "example": "50"
+      }
+    }
+  },
+  "testScrollDown": {
+    "description": "Accessible label for the test down arrow.",
+    "message": "בדיקת גלילה למטה"
+  },
+  "testScrollLeft": {
+    "description": "Accessible label for the test left arrow.",
+    "message": "בדיקת גלילה שמאלה"
+  },
+  "testScrollRight": {
+    "description": "Accessible label for the test right arrow.",
+    "message": "בדיקת גלילה ימינה"
+  },
+  "testScrollUp": {
+    "description": "Accessible label for the test up arrow.",
+    "message": "בדיקת גלילה למעלה"
+  },
+  "tipArrowStep": {
+    "description": "Tooltip for the arrow step picker.",
+    "message": "בחירת קפיצה גדולה יותר תגרום לכל לחיצת חץ להזיז את הדף רחוק יותר."
+  },
+  "tipArrows": {
+    "description": "Tooltip for the arrow buttons toggle.",
+    "message": "הפעלת זה תשים כפתורי משולש גדולים שאפשר ללחוץ עליהם בקצות כל פס."
+  },
+  "tipAutoHide": {
+    "description": "Tooltip for the auto-hide toggle.",
+    "message": "הפעלת זה תעלים את הפסים אחרי 3 שניות שקטות. גלילה או נגיעה בקצה מחזירים אותם. הם אף פעם לא מתחבאים בזמן גרירה."
+  },
+  "tipClearErrors": {
+    "description": "Tooltip for the clear errors button.",
+    "message": "מחקו את השגיאות שנרשמו מהמכשיר הזה."
+  },
+  "tipCopyErrors": {
+    "description": "Tooltip for the copy errors button.",
+    "message": "העתיקו את רשימת השגיאות כדי שתוכלו להדביק אותה בדיווח על באג."
+  },
+  "tipCustomColor": {
+    "description": "Tooltip for the custom color picker.",
+    "message": "בחירת צבע כאן תצבע את הידית בדיוק בצבע הזה. אפשר גם להקליד קוד הקס לידה."
+  },
+  "tipCustomColorHex": {
+    "description": "Tooltip for the hex code field.",
+    "message": "הקלדת קוד הקס כמו #FF1E89 ולחיצה על Tab תצבע את הידית בדיוק בצבע הזה."
+  },
+  "tipEnabled": {
+    "description": "Tooltip for the master switch.",
+    "message": "הפעלת זה תיתן לכם פסים גדולים בגודל אצבע בכל דף. כיבוי מחזיר את הפסים הדקים של הדפדפן."
+  },
+  "tipExport": {
+    "description": "Tooltip for the export button.",
+    "message": "הורידו את ההגדרות שלכם כקובץ שתוכלו לשמור או לשתף."
+  },
+  "tipHPosition": {
+    "description": "Tooltip for the horizontal bar position picker.",
+    "message": "בחירת למעלה תזיז את פס שמאל־ימין לקצה העליון, הרחק מתיבות צ'אט. בחירת למטה מחזירה אותו."
+  },
+  "tipHorizontal": {
+    "description": "Tooltip for the horizontal bar toggle.",
+    "message": "הפעלת זה תראה את הפס התחתון לתנועה שמאלה וימינה, אבל רק כשהדף רחב מדי."
+  },
+  "tipImport": {
+    "description": "Tooltip for the import button.",
+    "message": "טענו הגדרות מקובץ שייצאתם קודם."
+  },
+  "tipMinThumb": {
+    "description": "Tooltip for the minimum thumb slider.",
+    "message": "הזיזו ימינה והידית אף פעם לא תתכווץ מתחת לגודל הזה, אפילו בדפים ארוכים מאוד."
+  },
+  "tipPalette": {
+    "description": "Tooltip for the palette picker.",
+    "message": "בחירת ערכת צבעים תצבע מחדש את הפסים מיד. ערכות עיוורון הצבעים עשויות כך שהידית תמיד בולטת מהמסילה."
+  },
+  "tipPausedSites": {
+    "description": "Tooltip for the paused sites text box.",
+    "message": "הקלדת אתר כאן תכבה את הפסים הוורודים באתר הזה ותחזיר את הפסים הרגילים שלו. אתר אחד בכל שורה."
+  },
+  "tipPosition": {
+    "description": "Tooltip for the vertical bar position picker.",
+    "message": "בחירת שמאל תזיז את פס הצד לקצה השמאלי. בחירת ימין מחזירה אותו למקום שרוב האנשים מצפים לו."
+  },
+  "tipReportError": {
+    "description": "Tooltip for the report button.",
+    "message": "פתחו דיווח באג שמולא מראש. שום דבר לא נשלח עד שתשלחו אותו שם."
+  },
+  "tipReset": {
+    "description": "Tooltip for the reset button.",
+    "message": "חזרה ל־50px Deviant Pink, חצי מהירות, הכול מופעל."
+  },
+  "tipScrollDirection": {
+    "description": "Tooltip for the scroll direction picker.",
+    "message": "אוטומטי ישקף את הפס בדפים מימין לשמאל כמו ערבית. הפוך יהפוך את הגרירה כך שזה ירגיש כמו לדחוף את הדף."
+  },
+  "tipSpeed": {
+    "description": "Tooltip for the drag speed slider.",
+    "message": "הזיזו שמאלה והדף יזוז לאט יותר מהאצבע שלכם, מה שקל יותר לקריאה. הזיזו ימינה למהירות מלאה."
+  },
+  "tipSuggest": {
+    "description": "Tooltip for the suggest button.",
+    "message": "פתחו טופס הצעה שמולא מראש. שום דבר לא נשלח עד שתשלחו אותו שם."
+  },
+  "tipTooltips": {
+    "description": "Tooltip for the tooltips toggle.",
+    "message": "הפעלת זה תראה הסברים קטנים שקופצים כמו זה. ההסברים הכתובים מתחת לכל הגדרה תמיד נשארים."
+  },
+  "tipVertical": {
+    "description": "Tooltip for the vertical bar toggle.",
+    "message": "הפעלת זה תראה את פס הצד לתנועה למעלה ולמטה."
+  },
+  "tipWidth": {
+    "description": "Tooltip for the width slider.",
+    "message": "הזיזו ימינה והפס נעשה עבה יותר וקל יותר לאחיזה. הזיזו שמאלה והוא תופס פחות מקום."
+  },
+  "widthLabel": {
+    "description": "Label for the width slider; the pixel value follows.",
+    "message": "רוחב פס הגלילה:"
+  }
+}

@@ -1,0 +1,646 @@
+{
+  "appDesc": {
+    "description": "Extension description shown in the browser's extension manager and store listings.",
+    "message": "Рожеві смуги прокручування розміром з палець із великими кнопками-стрілками на кожній вебсторінці, що пасують до вікон системи."
+  },
+  "appName": {
+    "description": "Extension name. Brand name, do not translate.",
+    "message": "Deviant Pink Scrollbars"
+  },
+  "arrowStepLabel": {
+    "description": "Label for the arrow step picker.",
+    "message": "Крок кнопки-стрілки"
+  },
+  "arrowStepLarge": {
+    "description": "Arrow step option: large.",
+    "message": "Великий стрибок"
+  },
+  "arrowStepMedium": {
+    "description": "Arrow step option: medium; translate '(default)'.",
+    "message": "Середній стрибок (за замовчуванням)"
+  },
+  "arrowStepSmall": {
+    "description": "Arrow step option: small.",
+    "message": "Малий стрибок"
+  },
+  "autoHideLabel": {
+    "description": "Label for the auto-hide toggle.",
+    "message": "Автоматично ховати, коли нічого не відбувається"
+  },
+  "bugRecordedErrors": {
+    "description": "Bug report form prompt. 'Copy errors' is the button name; use its translation.",
+    "message": "Записані помилки (вставте їх із Копіювати помилки, якщо хочете додати):"
+  },
+  "bugSettings": {
+    "description": "Bug report line describing the current settings. The palette value is an internal palette name and stays as-is.",
+    "message": "Налаштування: смуга $width$px, палітра $palette$, швидкість перетягування $speed$",
+    "placeholders": {
+      "palette": {
+        "content": "$2",
+        "example": "pink"
+      },
+      "speed": {
+        "content": "$3",
+        "example": "0.5"
+      },
+      "width": {
+        "content": "$1",
+        "example": "50"
+      }
+    }
+  },
+  "bugTitle": {
+    "description": "Pre-filled GitHub issue title for a bug report.",
+    "message": "Звіт про помилку"
+  },
+  "bugWhatExpected": {
+    "description": "Bug report form prompt.",
+    "message": "Що я очікував/очікувала:"
+  },
+  "bugWhatHappened": {
+    "description": "Bug report form prompt.",
+    "message": "Що сталося:"
+  },
+  "clearErrorsButton": {
+    "description": "Button: delete the recorded errors.",
+    "message": "Очистити помилки"
+  },
+  "copiedOk": {
+    "description": "Status after copying the error list.",
+    "message": "Скопійовано — вставте це у звіт про помилку."
+  },
+  "copyErrorsButton": {
+    "description": "Button: copy the error list.",
+    "message": "Копіювати помилки"
+  },
+  "copyFailed": {
+    "description": "Status when copying the error list fails.",
+    "message": "Не вдалося скопіювати — виділіть список і скопіюйте його вручну."
+  },
+  "customColorHexLabel": {
+    "description": "Accessible label for the hex code text field.",
+    "message": "Hex-код власного кольору"
+  },
+  "customColorLabel": {
+    "description": "Label for the custom color picker.",
+    "message": "Власний колір повзунка"
+  },
+  "errorAt": {
+    "description": "Word before the file name in an error list entry.",
+    "message": "у"
+  },
+  "errorListLabel": {
+    "description": "Accessible label for the error list.",
+    "message": "Записані помилки"
+  },
+  "errorPage": {
+    "description": "Word before the page address in an error list entry.",
+    "message": "сторінка"
+  },
+  "errorSeenTimes": {
+    "description": "Note in the error list when the same error happened more than once.",
+    "message": "(бачили $count$ рази)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "errorsCopyHeader": {
+    "description": "First line of the copied error list. Brand name stays.",
+    "message": "Помилки Deviant Pink Scrollbars:"
+  },
+  "errorsCountMany": {
+    "description": "Error count line when more than one error is recorded.",
+    "message": "Записано $count$ помилки на цьому пристрої.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "errorsCountOne": {
+    "description": "Error count line when exactly one error is recorded.",
+    "message": "Записано $count$ помилку на цьому пристрої.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "errorsHeading": {
+    "description": "Section heading: recorded errors.",
+    "message": "Зібрані помилки"
+  },
+  "errorsNone": {
+    "description": "Shown when the error list is empty.",
+    "message": "Помилок не записано."
+  },
+  "errorsNote": {
+    "description": "Note in the errors section.",
+    "message": "Якщо сама смуга прокручування зіткнеться з помилкою, це записується тут, лише на цьому пристрої — ніколи нікуди не надсилається. Скопіюйте список у звіт про помилку, якщо щось виглядає неправильно."
+  },
+  "explainArrowStep": {
+    "description": "Plain-language explanation under the arrow step picker.",
+    "message": "Наскільки далеко одне натискання кнопки-стрілки стрибає сторінкою. Малий стрибок, середній стрибок або великий стрибок."
+  },
+  "explainArrows": {
+    "description": "Plain-language explanation under the arrows toggle.",
+    "message": "Великі трикутні кнопки на кінцях кожної смуги. Натисніть одну, і сторінка трохи стрибне. Вимкніть їх, якщо хочете лише повзунок."
+  },
+  "explainAutoHide": {
+    "description": "Plain-language explanation under the auto-hide toggle.",
+    "message": "Смуги зникають після 3 тихих секунд, щоб нічого не відволікало вас під час читання. Прокрутіть або торкніться краю, і вони одразу повернуться."
+  },
+  "explainCustomColor": {
+    "description": "Plain-language explanation under the custom color picker.",
+    "message": "Виберіть будь-який колір, який вам подобається, або введіть його hex-код — таємну назву, яку має кожен колір, наприклад #FF1E89 для яскраво-рожевого."
+  },
+  "explainEnabled": {
+    "description": "Plain-language explanation under the master switch.",
+    "message": "Великий перемикач. Увімкнено означає, що ви отримуєте великі, легкі для захоплення смуги. Вимкнено означає, що повертаються тонкі смуги самого браузера."
+  },
+  "explainHPosition": {
+    "description": "Plain-language explanation under the horizontal position picker.",
+    "message": "Де живе смуга для руху ліворуч і праворуч. Внизу — це нормально. Вгорі тримає її подалі від полів чату та кнопок відео внизу."
+  },
+  "explainHorizontal": {
+    "description": "Plain-language explanation under the horizontal toggle.",
+    "message": "Смуга внизу, яка рухає сторінку ліворуч і праворуч. Вона з'являється лише тоді, коли сторінка занадто широка, щоб поміститися."
+  },
+  "explainMinThumb": {
+    "description": "Plain-language explanation under the minimum thumb slider.",
+    "message": "На дуже довгій сторінці повзунок стискається. Це найменший розмір, який йому дозволено мати, щоб його завжди можна було схопити."
+  },
+  "explainPalette": {
+    "description": "Plain-language explanation under the palette picker.",
+    "message": "Сімейство кольорів для смуг. Є спеціальні набори для кожного виду дальтонізму, плюс відтінки сірого, плюс ваш власний колір."
+  },
+  "explainPausedSites": {
+    "description": "Plain-language explanation under the paused sites box.",
+    "message": "Сайти, на яких ви хочете, щоб рожеві смуги залишили вас у спокої, по одному в рядку. На цих сайтах повертаються смуги самого браузера. Піддомени теж рахуються."
+  },
+  "explainPosition": {
+    "description": "Plain-language explanation under the position picker.",
+    "message": "З якого боку живе смуга для руху вгору та вниз. Праворуч — це нормально. Ліворуч зручно для лівих рук або коли сторінка ставить свої кнопки праворуч."
+  },
+  "explainScrollDirection": {
+    "description": "Plain-language explanation under the scroll direction picker.",
+    "message": "Авто означає, що смуга слідує за сторінкою: сторінки арабською, івритом та урду читаються справа наліво, тож смуга віддзеркалює себе. Навпаки перевертає перетягування, ніби ви штовхаєте саму сторінку."
+  },
+  "explainSpeed": {
+    "description": "Plain-language explanation under the speed slider.",
+    "message": "Як швидко рухається сторінка, коли ви перетягуєте повзунок. Половина швидкості означає, що сторінка рухається повільніше за ваш палець, тож читати легше."
+  },
+  "explainTooltips": {
+    "description": "Plain-language explanation under the tooltips toggle.",
+    "message": "Маленькі спливні примітки, які пояснюють кожне налаштування, коли ви наводите на нього або переходите до нього клавішею Tab. Вимкніть це, якщо спливні вікна вас дратують — письмові пояснення залишаться."
+  },
+  "explainVertical": {
+    "description": "Plain-language explanation under the vertical toggle.",
+    "message": "Смуга збоку, яка рухає сторінку вгору та вниз. Вимкніть її, якщо хочете лише нижню смугу."
+  },
+  "explainWidth": {
+    "description": "Plain-language explanation under the width slider.",
+    "message": "Наскільки товста смуга. Більша легше схопити пальцем. Менша займає менше сторінки."
+  },
+  "exportButton": {
+    "description": "Button: export settings to a file.",
+    "message": "Експортувати налаштування"
+  },
+  "footerBuiltBy": {
+    "description": "Footer credit line. Keep names, links and URLs exactly; translate 'Built by' and 'Open source'.",
+    "message": "Зроблено: Sonja Kelley · Dollhouse Deviants · Відкритий код (MIT): <a href=\"https://github.com/musclehed03/deviant-pink-scrollbars\">github.com/musclehed03/deviant-pink-scrollbars</a> · <a href=\"https://dollhousedeviants.com\">dollhousedeviants.com</a>"
+  },
+  "footerNote": {
+    "description": "Footer privacy note.",
+    "message": "Жодних даних не збирається. Налаштування залишаються у вашому браузері (і синхронізуються з обліковим записом браузера, якщо ви користуєтеся синхронізацією). Помилки залишаються на цьому пристрої."
+  },
+  "hPositionBottom": {
+    "description": "Position option: bottom edge.",
+    "message": "Нижній край"
+  },
+  "hPositionLabel": {
+    "description": "Label for the horizontal bar position picker.",
+    "message": "Положення горизонтальної смуги"
+  },
+  "hPositionTop": {
+    "description": "Position option: top edge.",
+    "message": "Верхній край"
+  },
+  "headerSub": {
+    "description": "Sub-heading under the extension name on the options page; the version number follows. 'Dollhouse Deviants' and 'Sensory Suite' are names, keep them.",
+    "message": "Керування Dollhouse Deviants™ Sensory Suite · версія"
+  },
+  "hexError": {
+    "description": "Status shown when a typed hex code is not valid.",
+    "message": "Hex потребує 6 цифр, наприклад #FF1E89."
+  },
+  "importButton": {
+    "description": "Button: import settings from a file.",
+    "message": "Імпортувати налаштування"
+  },
+  "importFailed": {
+    "description": "Status shown when an imported settings file cannot be read.",
+    "message": "Не вдалося імпортувати — цей файл не є дійсним JSON налаштувань."
+  },
+  "incognitoHeading": {
+    "description": "Section heading: incognito / private windows.",
+    "message": "Анонімний режим"
+  },
+  "incognitoNote1": {
+    "description": "First paragraph of the incognito section.",
+    "message": "Це розширення може працювати у вікнах анонімного/приватного режиму, але лише якщо ви самі це виберете — браузери ніколи не дозволяють розширенню ввімкнути це самостійно, і на цій сторінці немає кнопки для цього. Перемикач є у вашому браузері:"
+  },
+  "incognitoNote2": {
+    "description": "Per-browser steps for allowing private windows. Keep browser names, the brave://, chrome://, edge:// and about: addresses, and the <strong> and <br> tags exactly; translate the menu words inside the <strong> tags to match the browser's own wording in that language where known.",
+    "message": "<strong>Brave:</strong> brave://extensions → Deviant Pink Scrollbars → <strong>Докладніше</strong> → <strong>Дозволити у приватному режимі</strong>.<br><strong>Chrome:</strong> chrome://extensions → Докладніше → <strong>Дозволити в режимі анонімного перегляду</strong>.<br><strong>Edge:</strong> edge://extensions → Докладніше → <strong>Дозволити в InPrivate</strong>.<br><strong>Firefox:</strong> about:addons → Deviant Pink Scrollbars → <strong>Запуск у приватних вікнах: Дозволити</strong>."
+  },
+  "incognitoNote3": {
+    "description": "Last paragraph of the incognito section.",
+    "message": "Налаштування діють і там. Помилки ніколи не записуються з приватних сторінок."
+  },
+  "labelArrows": {
+    "description": "Label for the arrow buttons toggle.",
+    "message": "Кнопки-стрілки"
+  },
+  "labelEnabled": {
+    "description": "Label for the master on/off switch.",
+    "message": "Смуги прокручування увімкнено"
+  },
+  "labelHorizontal": {
+    "description": "Label for the horizontal bar toggle.",
+    "message": "Горизонтальна смуга (нижній край)"
+  },
+  "labelTooltips": {
+    "description": "Label for the tooltips toggle.",
+    "message": "Підказки на цій сторінці"
+  },
+  "labelVertical": {
+    "description": "Label for the vertical bar toggle.",
+    "message": "Вертикальна смуга (правий край)"
+  },
+  "minThumbLabel": {
+    "description": "Label for the minimum thumb slider; the pixel value follows.",
+    "message": "Мінімальна довжина повзунка:"
+  },
+  "pageTitle": {
+    "description": "Options page browser-tab title.",
+    "message": "Deviant Pink Scrollbars — Налаштування"
+  },
+  "paletteAchromatopsia": {
+    "description": "Palette option. Keep the medical terms; translate the part in parentheses.",
+    "message": "Achromatopsia / monochromacy (без кольору)"
+  },
+  "paletteCustom": {
+    "description": "Palette option: custom color.",
+    "message": "Власний — використайте власний hex"
+  },
+  "paletteCyan": {
+    "description": "Palette option: cyan.",
+    "message": "Ціан"
+  },
+  "paletteDeuteranomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Deuteranomaly (слабке бачення зеленого)"
+  },
+  "paletteDeuteranopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Deuteranopia (сліпота на зелений)"
+  },
+  "paletteGrayscale": {
+    "description": "Palette option: grayscale.",
+    "message": "Відтінки сірого"
+  },
+  "paletteGroupColorblind": {
+    "description": "Group label for the color-blind palettes.",
+    "message": "Підтримка при дальтонізмі"
+  },
+  "paletteLabel": {
+    "description": "Label for the palette picker.",
+    "message": "Палітра кольорів"
+  },
+  "palettePink": {
+    "description": "Palette option. 'Deviant Pink' is the palette name, keep it; translate '(default)'.",
+    "message": "Deviant Pink (за замовчуванням)"
+  },
+  "paletteProtanomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Protanomaly (слабке бачення червоного)"
+  },
+  "paletteProtanopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Protanopia (сліпота на червоний)"
+  },
+  "paletteTritanomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Tritanomaly (слабке бачення синього)"
+  },
+  "paletteTritanopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Tritanopia (сліпота на синій)"
+  },
+  "paletteWhite": {
+    "description": "Palette option: white, high contrast.",
+    "message": "Білий / високий контраст"
+  },
+  "pausedSitesLabel": {
+    "description": "Label for the paused sites text box.",
+    "message": "Призупинені сайти (по одному в рядку)"
+  },
+  "pausedSitesPlaceholder": {
+    "description": "Example sites in the paused sites box. Example domains stay the same in every language.",
+    "message": "example.com\nbank.example.org"
+  },
+  "positionLabel": {
+    "description": "Label for the vertical bar position picker.",
+    "message": "Положення вертикальної смуги"
+  },
+  "positionLeft": {
+    "description": "Position option: left edge.",
+    "message": "Лівий край"
+  },
+  "positionRight": {
+    "description": "Position option: right edge.",
+    "message": "Правий край"
+  },
+  "previewLabel": {
+    "description": "Heading for the live test area.",
+    "message": "Спробуйте тут — не треба залишати цю сторінку"
+  },
+  "previewNote": {
+    "description": "Note under the test area heading.",
+    "message": "Це тестове поле використовує ваші налаштування у справжньому розмірі, з того боку, який ви вибрали. Перетягуйте повзунки, натискайте стрілки, перевіряйте хват і швидкість — змініть будь-яке налаштування вище, і тестове поле зміниться разом із ним, прямо тут."
+  },
+  "reportErrorButton": {
+    "description": "Button: open a bug report form.",
+    "message": "Повідомити про помилку (безкоштовно)"
+  },
+  "resetButton": {
+    "description": "Button: reset all settings.",
+    "message": "Скинути до початкових"
+  },
+  "saveFailed": {
+    "description": "Status shown when saving fails; the browser's error wording follows.",
+    "message": "Не вдалося зберегти: $error$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "QUOTA_BYTES quota exceeded"
+      }
+    }
+  },
+  "savedOk": {
+    "description": "Status shown after settings save.",
+    "message": "Збережено — відкриті сторінки оновлюються одразу."
+  },
+  "scrollDirectionAuto": {
+    "description": "Scroll direction option: automatic.",
+    "message": "Авто — слідувати за напрямком сторінки (враховує RTL)"
+  },
+  "scrollDirectionLabel": {
+    "description": "Label for the scroll direction picker.",
+    "message": "Напрямок прокручування"
+  },
+  "scrollDirectionNormal": {
+    "description": "Scroll direction option: normal.",
+    "message": "Звичайний"
+  },
+  "scrollDirectionOpposite": {
+    "description": "Scroll direction option: opposite.",
+    "message": "Навпаки (природне прокручування)"
+  },
+  "speedFaster": {
+    "description": "Drag speed wording.",
+    "message": "швидше ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.75"
+      }
+    }
+  },
+  "speedFull": {
+    "description": "Drag speed wording for full speed.",
+    "message": "повна швидкість"
+  },
+  "speedHalf": {
+    "description": "Drag speed wording for the default half speed.",
+    "message": "половина швидкості"
+  },
+  "speedLabel": {
+    "description": "Label for the drag speed slider; the speed wording follows.",
+    "message": "Швидкість перетягування:"
+  },
+  "speedSlow": {
+    "description": "Drag speed wording.",
+    "message": "повільно ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.4"
+      }
+    }
+  },
+  "speedVerySlow": {
+    "description": "Drag speed wording for the slowest settings.",
+    "message": "дуже повільно ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.25"
+      }
+    }
+  },
+  "suggestButton": {
+    "description": "Button: open a suggestion form.",
+    "message": "Запропонувати функцію (безкоштовно)"
+  },
+  "suggestTitle": {
+    "description": "Pre-filled GitHub issue title for a suggestion.",
+    "message": "Пропозиція"
+  },
+  "suggestWhatHelps": {
+    "description": "Suggestion form prompt.",
+    "message": "Що б допомогло:"
+  },
+  "suggestWhoHelps": {
+    "description": "Suggestion form prompt.",
+    "message": "Кому це допомагає / коли:"
+  },
+  "suiteHeading": {
+    "description": "Section heading. 'Sensory Suite' is the name of the settings suite, keep it.",
+    "message": "Sensory Suite"
+  },
+  "suiteNote": {
+    "description": "Intro paragraph on the options page.",
+    "message": "Зроблено для пальців, сенсорних екранів, чутливості до світла, дальтонізму та мозку, який не може витримати зайвої стимуляції під час читання. Зміни зберігаються автоматично і одразу діють на відкритих сторінках."
+  },
+  "supportHeading": {
+    "description": "Section heading: support the developer.",
+    "message": "Підтримати розробницю — безкоштовно, за бажанням"
+  },
+  "supportNote1": {
+    "description": "First paragraph of the support section.",
+    "message": "Це розширення безкоштовне і нічого не збирає. Якщо ви хочете допомогти, ви можете — повністю за бажанням, нічого не надсилається, доки ви самі не натиснете кнопку і не заповните форму самостійно:"
+  },
+  "supportNote2": {
+    "description": "Second paragraph of the support section. Keep the <strong> tags around the translated 'Copy errors' button name.",
+    "message": "Повідомлення про помилку додає лише те, що ви вставите — спочатку скористайтеся <strong>Копіювати помилки</strong> нижче, якщо хочете додати записаний список. Пожертви можуть з'явитися пізніше; наразі гарний звіт про помилку або пропозиція — це найкраща підтримка, яка є. ❤️"
+  },
+  "testAreaLabel": {
+    "description": "Accessible label for the test box.",
+    "message": "Тестова область смуги прокручування. Перетягуйте рожеві повзунки або користуйтеся клавішами-стрілками."
+  },
+  "testLine": {
+    "description": "One line of filler text inside the test box.",
+    "message": "Рядок $num$ — перетягніть рожевий повзунок, натисніть стрілку, відчуйте швидкість. Цей рядок навмисно широкий, щоб бічна смуга мала куди йти → → →",
+    "placeholders": {
+      "num": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "testReadout": {
+    "description": "Status line under the test box reporting the test scroll position.",
+    "message": "Тестове положення: вниз $down$%, убік $across$% · смуга $width$px · швидкість перетягування $speed$.",
+    "placeholders": {
+      "across": {
+        "content": "$2",
+        "example": "10"
+      },
+      "down": {
+        "content": "$1",
+        "example": "25"
+      },
+      "speed": {
+        "content": "$4",
+        "example": "half speed"
+      },
+      "width": {
+        "content": "$3",
+        "example": "50"
+      }
+    }
+  },
+  "testScrollDown": {
+    "description": "Accessible label for the test down arrow.",
+    "message": "Тест: прокрутити вниз"
+  },
+  "testScrollLeft": {
+    "description": "Accessible label for the test left arrow.",
+    "message": "Тест: прокрутити ліворуч"
+  },
+  "testScrollRight": {
+    "description": "Accessible label for the test right arrow.",
+    "message": "Тест: прокрутити праворуч"
+  },
+  "testScrollUp": {
+    "description": "Accessible label for the test up arrow.",
+    "message": "Тест: прокрутити вгору"
+  },
+  "tipArrowStep": {
+    "description": "Tooltip for the arrow step picker.",
+    "message": "Вибір більшого стрибка зробить так, що кожне натискання стрілки рухатиме сторінку далі."
+  },
+  "tipArrows": {
+    "description": "Tooltip for the arrow buttons toggle.",
+    "message": "Увімкнення цього додасть великі трикутні кнопки, які можна натискати, на кінцях кожної смуги."
+  },
+  "tipAutoHide": {
+    "description": "Tooltip for the auto-hide toggle.",
+    "message": "Увімкнення цього зробить так, що смуги зникатимуть після 3 тихих секунд. Прокручування або дотик до краю поверне їх. Вони ніколи не ховаються, поки ви перетягуєте."
+  },
+  "tipClearErrors": {
+    "description": "Tooltip for the clear errors button.",
+    "message": "Видалити записані помилки з цього пристрою."
+  },
+  "tipCopyErrors": {
+    "description": "Tooltip for the copy errors button.",
+    "message": "Скопіювати список помилок, щоб ви могли вставити його у звіт про помилку."
+  },
+  "tipCustomColor": {
+    "description": "Tooltip for the custom color picker.",
+    "message": "Вибір кольору тут пофарбує повзунок саме в цей колір. Ви також можете ввести hex-код поруч."
+  },
+  "tipCustomColorHex": {
+    "description": "Tooltip for the hex code field.",
+    "message": "Введення hex-коду, наприклад #FF1E89, і натискання Tab пофарбує повзунок саме в цей колір."
+  },
+  "tipEnabled": {
+    "description": "Tooltip for the master switch.",
+    "message": "Увімкнення цього дасть вам великі смуги розміром з палець на кожній сторінці. Вимкнення поверне тонкі смуги браузера."
+  },
+  "tipExport": {
+    "description": "Tooltip for the export button.",
+    "message": "Завантажити ваші налаштування як файл, який ви можете зберегти або поділитися ним."
+  },
+  "tipHPosition": {
+    "description": "Tooltip for the horizontal bar position picker.",
+    "message": "Вибір Вгорі перемістить смугу ліворуч-праворуч на верхній край, подалі від полів чату. Вибір Внизу поверне її назад."
+  },
+  "tipHorizontal": {
+    "description": "Tooltip for the horizontal bar toggle.",
+    "message": "Увімкнення цього покаже нижню смугу для руху ліворуч і праворуч, але лише коли сторінка занадто широка."
+  },
+  "tipImport": {
+    "description": "Tooltip for the import button.",
+    "message": "Завантажити налаштування з файлу, який ви експортували раніше."
+  },
+  "tipMinThumb": {
+    "description": "Tooltip for the minimum thumb slider.",
+    "message": "Посуньте праворуч, і повзунок ніколи не стиснеться нижче цього розміру, навіть на дуже довгих сторінках."
+  },
+  "tipPalette": {
+    "description": "Tooltip for the palette picker.",
+    "message": "Вибір набору кольорів одразу перефарбує смуги. Набори для дальтонізму зроблені так, щоб повзунок завжди виділявся на тлі доріжки."
+  },
+  "tipPausedSites": {
+    "description": "Tooltip for the paused sites text box.",
+    "message": "Введення сайту тут вимкне рожеві смуги на цьому сайті та поверне його звичайні смуги. По одному сайту в рядку."
+  },
+  "tipPosition": {
+    "description": "Tooltip for the vertical bar position picker.",
+    "message": "Вибір Ліворуч перемістить бічну смугу на лівий край. Вибір Праворуч поверне її туди, де більшість людей її очікує."
+  },
+  "tipReportError": {
+    "description": "Tooltip for the report button.",
+    "message": "Відкрити попередньо заповнений звіт про помилку. Нічого не надсилається, доки ви не надішлете його там."
+  },
+  "tipReset": {
+    "description": "Tooltip for the reset button.",
+    "message": "Повернутися до 50px Deviant Pink, половини швидкості, все увімкнено."
+  },
+  "tipScrollDirection": {
+    "description": "Tooltip for the scroll direction picker.",
+    "message": "Авто віддзеркалить смугу на сторінках справа наліво, наприклад арабською. Навпаки переверне перетягування, щоб це відчувалося як штовхання сторінки."
+  },
+  "tipSpeed": {
+    "description": "Tooltip for the drag speed slider.",
+    "message": "Посуньте ліворуч, і сторінка рухатиметься повільніше за ваш палець, що легше читати. Посуньте праворуч для повної швидкості."
+  },
+  "tipSuggest": {
+    "description": "Tooltip for the suggest button.",
+    "message": "Відкрити попередньо заповнену форму пропозиції. Нічого не надсилається, доки ви не надішлете її там."
+  },
+  "tipTooltips": {
+    "description": "Tooltip for the tooltips toggle.",
+    "message": "Увімкнення цього покаже маленькі спливні пояснення, як це. Письмові пояснення під кожним налаштуванням завжди залишаються."
+  },
+  "tipVertical": {
+    "description": "Tooltip for the vertical bar toggle.",
+    "message": "Увімкнення цього покаже бічну смугу для руху вгору та вниз."
+  },
+  "tipWidth": {
+    "description": "Tooltip for the width slider.",
+    "message": "Посуньте праворуч, і смуга стане товщою та легшою для захоплення. Посуньте ліворуч, і вона займатиме менше місця."
+  },
+  "widthLabel": {
+    "description": "Label for the width slider; the pixel value follows.",
+    "message": "Ширина смуги прокручування:"
+  }
+}

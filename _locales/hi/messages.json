@@ -1,0 +1,646 @@
+{
+  "appDesc": {
+    "description": "Extension description shown in the browser's extension manager and store listings.",
+    "message": "हर वेब पेज पर उंगली के आकार की गुलाबी स्क्रॉलबार, बड़े तीर बटनों के साथ, जो सिस्टम विंडो से मेल खाती हैं।"
+  },
+  "appName": {
+    "description": "Extension name. Brand name, do not translate.",
+    "message": "Deviant Pink Scrollbars"
+  },
+  "arrowStepLabel": {
+    "description": "Label for the arrow step picker.",
+    "message": "तीर बटन का कदम"
+  },
+  "arrowStepLarge": {
+    "description": "Arrow step option: large.",
+    "message": "बड़ी छलांग"
+  },
+  "arrowStepMedium": {
+    "description": "Arrow step option: medium; translate '(default)'.",
+    "message": "मध्यम छलांग (डिफ़ॉल्ट)"
+  },
+  "arrowStepSmall": {
+    "description": "Arrow step option: small.",
+    "message": "छोटी छलांग"
+  },
+  "autoHideLabel": {
+    "description": "Label for the auto-hide toggle.",
+    "message": "खाली समय में अपने आप छिपाएँ"
+  },
+  "bugRecordedErrors": {
+    "description": "Bug report form prompt. 'Copy errors' is the button name; use its translation.",
+    "message": "दर्ज की गई त्रुटियाँ (अगर आप उन्हें शामिल करना चाहते हैं तो त्रुटियाँ कॉपी करें से चिपकाएँ):"
+  },
+  "bugSettings": {
+    "description": "Bug report line describing the current settings. The palette value is an internal palette name and stays as-is.",
+    "message": "सेटिंग्स: बार $width$px, पैलेट $palette$, खींचने की गति $speed$",
+    "placeholders": {
+      "palette": {
+        "content": "$2",
+        "example": "pink"
+      },
+      "speed": {
+        "content": "$3",
+        "example": "0.5"
+      },
+      "width": {
+        "content": "$1",
+        "example": "50"
+      }
+    }
+  },
+  "bugTitle": {
+    "description": "Pre-filled GitHub issue title for a bug report.",
+    "message": "बग रिपोर्ट"
+  },
+  "bugWhatExpected": {
+    "description": "Bug report form prompt.",
+    "message": "मैंने क्या उम्मीद की थी:"
+  },
+  "bugWhatHappened": {
+    "description": "Bug report form prompt.",
+    "message": "क्या हुआ:"
+  },
+  "clearErrorsButton": {
+    "description": "Button: delete the recorded errors.",
+    "message": "त्रुटियाँ साफ़ करें"
+  },
+  "copiedOk": {
+    "description": "Status after copying the error list.",
+    "message": "कॉपी हो गया — इसे बग रिपोर्ट में चिपकाएँ।"
+  },
+  "copyErrorsButton": {
+    "description": "Button: copy the error list.",
+    "message": "त्रुटियाँ कॉपी करें"
+  },
+  "copyFailed": {
+    "description": "Status when copying the error list fails.",
+    "message": "कॉपी नहीं हुआ — सूची चुनें और हाथ से कॉपी करें।"
+  },
+  "customColorHexLabel": {
+    "description": "Accessible label for the hex code text field.",
+    "message": "अपने रंग का हेक्स कोड"
+  },
+  "customColorLabel": {
+    "description": "Label for the custom color picker.",
+    "message": "अपना थंब रंग"
+  },
+  "errorAt": {
+    "description": "Word before the file name in an error list entry.",
+    "message": "पर"
+  },
+  "errorListLabel": {
+    "description": "Accessible label for the error list.",
+    "message": "दर्ज की गई त्रुटियाँ"
+  },
+  "errorPage": {
+    "description": "Word before the page address in an error list entry.",
+    "message": "पेज"
+  },
+  "errorSeenTimes": {
+    "description": "Note in the error list when the same error happened more than once.",
+    "message": "($count$ बार देखा गया)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "errorsCopyHeader": {
+    "description": "First line of the copied error list. Brand name stays.",
+    "message": "Deviant Pink Scrollbars त्रुटियाँ:"
+  },
+  "errorsCountMany": {
+    "description": "Error count line when more than one error is recorded.",
+    "message": "इस डिवाइस पर $count$ त्रुटियाँ दर्ज हैं।",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "errorsCountOne": {
+    "description": "Error count line when exactly one error is recorded.",
+    "message": "इस डिवाइस पर $count$ त्रुटि दर्ज है।",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "errorsHeading": {
+    "description": "Section heading: recorded errors.",
+    "message": "इकट्ठा की गई त्रुटियाँ"
+  },
+  "errorsNone": {
+    "description": "Shown when the error list is empty.",
+    "message": "कोई त्रुटि दर्ज नहीं है।"
+  },
+  "errorsNote": {
+    "description": "Note in the errors section.",
+    "message": "अगर स्क्रॉलबार में ही कोई त्रुटि आती है, तो वह सिर्फ़ इस डिवाइस पर यहाँ दर्ज होती है — कहीं भेजी नहीं जाती। अगर कुछ ग़लत लगे तो सूची को बग रिपोर्ट में कॉपी करें।"
+  },
+  "explainArrowStep": {
+    "description": "Plain-language explanation under the arrow step picker.",
+    "message": "तीर बटन पर एक बार दबाने से पेज कितना आगे बढ़ता है। छोटी छलांग, मध्यम छलांग, या बड़ी छलांग।"
+  },
+  "explainArrows": {
+    "description": "Plain-language explanation under the arrows toggle.",
+    "message": "हर बार के सिरों पर बड़े त्रिकोण बटन। एक दबाएँ और पेज थोड़ा आगे बढ़ेगा। सिर्फ़ थंब के लिए इन्हें बंद करें।"
+  },
+  "explainAutoHide": {
+    "description": "Plain-language explanation under the auto-hide toggle.",
+    "message": "पढ़ते समय कोई ध्यान न बँटाए, इसलिए 3 शांत सेकंड के बाद बार धीरे-धीरे गायब हो जाते हैं। स्क्रॉल करें या किनारे को छुएँ और वे तुरंत वापस आ जाते हैं।"
+  },
+  "explainCustomColor": {
+    "description": "Plain-language explanation under the custom color picker.",
+    "message": "कोई भी रंग चुनें, या उसका हेक्स कोड लिखें — हर रंग का गुप्त नाम, जैसे गहरे गुलाबी के लिए #FF1E89।"
+  },
+  "explainEnabled": {
+    "description": "Plain-language explanation under the master switch.",
+    "message": "बड़ा स्विच। चालू का मतलब है आपको बड़ी, आसानी से पकड़ने वाली बार मिलती हैं। बंद का मतलब है ब्राउज़र की अपनी पतली बार वापस आ जाती हैं।"
+  },
+  "explainHPosition": {
+    "description": "Plain-language explanation under the horizontal position picker.",
+    "message": "बाएँ-दाएँ वाली बार कहाँ रहती है। नीचे सामान्य है। ऊपर इसे नीचे के चैट बॉक्स और वीडियो नियंत्रणों से दूर रखता है।"
+  },
+  "explainHorizontal": {
+    "description": "Plain-language explanation under the horizontal toggle.",
+    "message": "नीचे वाली बार जो पेज को बाएँ और दाएँ ले जाती है। यह तभी दिखती है जब पेज इतना चौड़ा हो कि समा न सके।"
+  },
+  "explainMinThumb": {
+    "description": "Plain-language explanation under the minimum thumb slider.",
+    "message": "बहुत लंबे पेज पर थंब छोटा हो जाता है। यह सबसे छोटा आकार है जितना वह हो सकता है, ताकि वह हमेशा पकड़ने लायक रहे।"
+  },
+  "explainPalette": {
+    "description": "Plain-language explanation under the palette picker.",
+    "message": "बार के लिए रंग परिवार। हर तरह के रंग-अंधेपन के लिए खास सेट हैं, साथ में ग्रेस्केल, साथ में आपका अपना रंग।"
+  },
+  "explainPausedSites": {
+    "description": "Plain-language explanation under the paused sites box.",
+    "message": "वे साइटें जहाँ आप चाहते हैं कि गुलाबी बार आपको अकेला छोड़ दें, हर पंक्ति में एक। उन साइटों पर ब्राउज़र की अपनी बार वापस आ जाती हैं। उपडोमेन भी गिने जाते हैं।"
+  },
+  "explainPosition": {
+    "description": "Plain-language explanation under the position picker.",
+    "message": "ऊपर-नीचे वाली बार किस तरफ़ रहती है। दायाँ सामान्य है। बायाँ बाएँ हाथ के लिए अच्छा है, या जब कोई पेज अपने बटन दाईं तरफ़ रखता है।"
+  },
+  "explainScrollDirection": {
+    "description": "Plain-language explanation under the scroll direction picker.",
+    "message": "अपने आप का मतलब है बार पेज का अनुसरण करती है: अरबी, हिब्रू और उर्दू पेज दाएँ से बाएँ पढ़े जाते हैं, इसलिए बार अपने आप को उलट देती है। विपरीत खींचने को उलट देता है, जैसे पेज को ही धकेलना।"
+  },
+  "explainSpeed": {
+    "description": "Plain-language explanation under the speed slider.",
+    "message": "थंब खींचने पर पेज कितनी तेज़ी से चलता है। आधी गति का मतलब है पेज आपकी उंगली से धीरे चलता है, इसलिए पढ़ना आसान होता है।"
+  },
+  "explainTooltips": {
+    "description": "Plain-language explanation under the tooltips toggle.",
+    "message": "छोटे पॉप-अप नोट जो हर सेटिंग को समझाते हैं जब आप उस पर माउस ले जाते हैं या टैब से जाते हैं। अगर पॉप-अप परेशान करें तो इसे बंद करें — लिखी हुई व्याख्याएँ रहती हैं।"
+  },
+  "explainVertical": {
+    "description": "Plain-language explanation under the vertical toggle.",
+    "message": "किनारे वाली बार जो पेज को ऊपर और नीचे ले जाती है। अगर आप सिर्फ़ नीचे वाली बार चाहते हैं तो इसे बंद करें।"
+  },
+  "explainWidth": {
+    "description": "Plain-language explanation under the width slider.",
+    "message": "बार कितनी मोटी है। बड़ी बार उंगली से पकड़ना आसान होती है। छोटी बार पेज की कम जगह लेती है।"
+  },
+  "exportButton": {
+    "description": "Button: export settings to a file.",
+    "message": "सेटिंग्स निर्यात करें"
+  },
+  "footerBuiltBy": {
+    "description": "Footer credit line. Keep names, links and URLs exactly; translate 'Built by' and 'Open source'.",
+    "message": "Sonja Kelley ने बनाया · Dollhouse Deviants · ओपन सोर्स (MIT): <a href=\"https://github.com/musclehed03/deviant-pink-scrollbars\">github.com/musclehed03/deviant-pink-scrollbars</a> · <a href=\"https://dollhousedeviants.com\">dollhousedeviants.com</a>"
+  },
+  "footerNote": {
+    "description": "Footer privacy note.",
+    "message": "कोई डेटा इकट्ठा नहीं किया जाता। सेटिंग्स आपके ब्राउज़र में रहती हैं (और अगर आप सिंक इस्तेमाल करते हैं तो आपके ब्राउज़र खाते के साथ सिंक होती हैं)। त्रुटियाँ इस डिवाइस पर रहती हैं।"
+  },
+  "hPositionBottom": {
+    "description": "Position option: bottom edge.",
+    "message": "नीचे का किनारा"
+  },
+  "hPositionLabel": {
+    "description": "Label for the horizontal bar position picker.",
+    "message": "क्षैतिज बार की स्थिति"
+  },
+  "hPositionTop": {
+    "description": "Position option: top edge.",
+    "message": "ऊपर का किनारा"
+  },
+  "headerSub": {
+    "description": "Sub-heading under the extension name on the options page; the version number follows. 'Dollhouse Deviants' and 'Sensory Suite' are names, keep them.",
+    "message": "Dollhouse Deviants™ Sensory Suite नियंत्रण · संस्करण"
+  },
+  "hexError": {
+    "description": "Status shown when a typed hex code is not valid.",
+    "message": "हेक्स में 6 अंक चाहिए, जैसे #FF1E89।"
+  },
+  "importButton": {
+    "description": "Button: import settings from a file.",
+    "message": "सेटिंग्स आयात करें"
+  },
+  "importFailed": {
+    "description": "Status shown when an imported settings file cannot be read.",
+    "message": "आयात नहीं हुआ — वह फ़ाइल मान्य सेटिंग्स JSON नहीं है।"
+  },
+  "incognitoHeading": {
+    "description": "Section heading: incognito / private windows.",
+    "message": "गुप्त मोड"
+  },
+  "incognitoNote1": {
+    "description": "First paragraph of the incognito section.",
+    "message": "यह एक्सटेंशन गुप्त/निजी विंडो में चल सकता है, लेकिन सिर्फ़ अगर आप इसे चुनें — ब्राउज़र किसी एक्सटेंशन को इसे अपने आप चालू नहीं करने देते, और इस पेज पर इसके लिए कोई बटन नहीं है। स्विच आपके ब्राउज़र में है:"
+  },
+  "incognitoNote2": {
+    "description": "Per-browser steps for allowing private windows. Keep browser names, the brave://, chrome://, edge:// and about: addresses, and the <strong> and <br> tags exactly; translate the menu words inside the <strong> tags to match the browser's own wording in that language where known.",
+    "message": "<strong>Brave:</strong> brave://extensions → Deviant Pink Scrollbars → <strong>विवरण</strong> → <strong>निजी मोड में अनुमति दें</strong>.<br><strong>Chrome:</strong> chrome://extensions → विवरण → <strong>गुप्त मोड में अनुमति दें</strong>.<br><strong>Edge:</strong> edge://extensions → विवरण → <strong>InPrivate में अनुमति दें</strong>.<br><strong>Firefox:</strong> about:addons → Deviant Pink Scrollbars → <strong>निजी विंडो में चलाएँ: अनुमति दें</strong>."
+  },
+  "incognitoNote3": {
+    "description": "Last paragraph of the incognito section.",
+    "message": "सेटिंग्स वहाँ भी लागू होती हैं। निजी पेजों से त्रुटियाँ कभी दर्ज नहीं होतीं।"
+  },
+  "labelArrows": {
+    "description": "Label for the arrow buttons toggle.",
+    "message": "तीर बटन"
+  },
+  "labelEnabled": {
+    "description": "Label for the master on/off switch.",
+    "message": "स्क्रॉलबार चालू"
+  },
+  "labelHorizontal": {
+    "description": "Label for the horizontal bar toggle.",
+    "message": "क्षैतिज बार (नीचे का किनारा)"
+  },
+  "labelTooltips": {
+    "description": "Label for the tooltips toggle.",
+    "message": "इस पेज पर टूलटिप"
+  },
+  "labelVertical": {
+    "description": "Label for the vertical bar toggle.",
+    "message": "ऊर्ध्वाधर बार (दायाँ किनारा)"
+  },
+  "minThumbLabel": {
+    "description": "Label for the minimum thumb slider; the pixel value follows.",
+    "message": "थंब की न्यूनतम लंबाई:"
+  },
+  "pageTitle": {
+    "description": "Options page browser-tab title.",
+    "message": "Deviant Pink Scrollbars — सेटिंग्स"
+  },
+  "paletteAchromatopsia": {
+    "description": "Palette option. Keep the medical terms; translate the part in parentheses.",
+    "message": "Achromatopsia / monochromacy (कोई रंग नहीं)"
+  },
+  "paletteCustom": {
+    "description": "Palette option: custom color.",
+    "message": "अपना — अपना हेक्स लाएँ"
+  },
+  "paletteCyan": {
+    "description": "Palette option: cyan.",
+    "message": "सियान"
+  },
+  "paletteDeuteranomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Deuteranomaly (हरा कमज़ोर)"
+  },
+  "paletteDeuteranopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Deuteranopia (हरा-अंधा)"
+  },
+  "paletteGrayscale": {
+    "description": "Palette option: grayscale.",
+    "message": "ग्रेस्केल"
+  },
+  "paletteGroupColorblind": {
+    "description": "Group label for the color-blind palettes.",
+    "message": "रंग-अंधेपन के लिए सहायता"
+  },
+  "paletteLabel": {
+    "description": "Label for the palette picker.",
+    "message": "रंग पैलेट"
+  },
+  "palettePink": {
+    "description": "Palette option. 'Deviant Pink' is the palette name, keep it; translate '(default)'.",
+    "message": "Deviant Pink (डिफ़ॉल्ट)"
+  },
+  "paletteProtanomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Protanomaly (लाल कमज़ोर)"
+  },
+  "paletteProtanopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Protanopia (लाल-अंधा)"
+  },
+  "paletteTritanomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Tritanomaly (नीला कमज़ोर)"
+  },
+  "paletteTritanopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Tritanopia (नीला-अंधा)"
+  },
+  "paletteWhite": {
+    "description": "Palette option: white, high contrast.",
+    "message": "सफ़ेद / उच्च कंट्रास्ट"
+  },
+  "pausedSitesLabel": {
+    "description": "Label for the paused sites text box.",
+    "message": "रोकी गई साइटें (हर पंक्ति में एक)"
+  },
+  "pausedSitesPlaceholder": {
+    "description": "Example sites in the paused sites box. Example domains stay the same in every language.",
+    "message": "example.com\nbank.example.org"
+  },
+  "positionLabel": {
+    "description": "Label for the vertical bar position picker.",
+    "message": "ऊर्ध्वाधर बार की स्थिति"
+  },
+  "positionLeft": {
+    "description": "Position option: left edge.",
+    "message": "बायाँ किनारा"
+  },
+  "positionRight": {
+    "description": "Position option: right edge.",
+    "message": "दायाँ किनारा"
+  },
+  "previewLabel": {
+    "description": "Heading for the live test area.",
+    "message": "यहाँ आज़माएँ — इस पेज को छोड़ने की ज़रूरत नहीं"
+  },
+  "previewNote": {
+    "description": "Note under the test area heading.",
+    "message": "यह परीक्षण बॉक्स आपकी सेटिंग्स को असली आकार में, आपकी चुनी हुई तरफ़ पर इस्तेमाल करता है। थंब खींचें, तीर दबाएँ, अपनी पकड़ और गति जाँचें — ऊपर कोई भी सेटिंग बदलें और परीक्षण बॉक्स यहीं, उसी के साथ बदल जाता है।"
+  },
+  "reportErrorButton": {
+    "description": "Button: open a bug report form.",
+    "message": "त्रुटि की रिपोर्ट करें (मुफ़्त)"
+  },
+  "resetButton": {
+    "description": "Button: reset all settings.",
+    "message": "डिफ़ॉल्ट पर वापस करें"
+  },
+  "saveFailed": {
+    "description": "Status shown when saving fails; the browser's error wording follows.",
+    "message": "सहेजा नहीं जा सका: $error$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "QUOTA_BYTES quota exceeded"
+      }
+    }
+  },
+  "savedOk": {
+    "description": "Status shown after settings save.",
+    "message": "सहेजा गया — खुले पेज तुरंत अपडेट हो जाते हैं।"
+  },
+  "scrollDirectionAuto": {
+    "description": "Scroll direction option: automatic.",
+    "message": "अपने आप — पेज की दिशा का अनुसरण करें (RTL का ध्यान रखता है)"
+  },
+  "scrollDirectionLabel": {
+    "description": "Label for the scroll direction picker.",
+    "message": "स्क्रॉल दिशा"
+  },
+  "scrollDirectionNormal": {
+    "description": "Scroll direction option: normal.",
+    "message": "सामान्य"
+  },
+  "scrollDirectionOpposite": {
+    "description": "Scroll direction option: opposite.",
+    "message": "विपरीत (प्राकृतिक स्क्रॉलिंग)"
+  },
+  "speedFaster": {
+    "description": "Drag speed wording.",
+    "message": "तेज़ ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.75"
+      }
+    }
+  },
+  "speedFull": {
+    "description": "Drag speed wording for full speed.",
+    "message": "पूरी गति"
+  },
+  "speedHalf": {
+    "description": "Drag speed wording for the default half speed.",
+    "message": "आधी गति"
+  },
+  "speedLabel": {
+    "description": "Label for the drag speed slider; the speed wording follows.",
+    "message": "खींचने की गति:"
+  },
+  "speedSlow": {
+    "description": "Drag speed wording.",
+    "message": "धीमी ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.4"
+      }
+    }
+  },
+  "speedVerySlow": {
+    "description": "Drag speed wording for the slowest settings.",
+    "message": "बहुत धीमी ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.25"
+      }
+    }
+  },
+  "suggestButton": {
+    "description": "Button: open a suggestion form.",
+    "message": "एक सुविधा सुझाएँ (मुफ़्त)"
+  },
+  "suggestTitle": {
+    "description": "Pre-filled GitHub issue title for a suggestion.",
+    "message": "सुझाव"
+  },
+  "suggestWhatHelps": {
+    "description": "Suggestion form prompt.",
+    "message": "क्या मदद करेगा:"
+  },
+  "suggestWhoHelps": {
+    "description": "Suggestion form prompt.",
+    "message": "यह किसकी मदद करता है / कब:"
+  },
+  "suiteHeading": {
+    "description": "Section heading. 'Sensory Suite' is the name of the settings suite, keep it.",
+    "message": "Sensory Suite"
+  },
+  "suiteNote": {
+    "description": "Intro paragraph on the options page.",
+    "message": "उंगलियों, टचस्क्रीन, रोशनी के प्रति संवेदनशीलता, रंग-अंधेपन, और उन दिमागों के लिए बनाया गया जो पढ़ते समय अतिरिक्त उत्तेजना नहीं सह सकते। बदलाव अपने आप सहेजे जाते हैं और खुले पेजों पर तुरंत लागू होते हैं।"
+  },
+  "supportHeading": {
+    "description": "Section heading: support the developer.",
+    "message": "डेवलपर का समर्थन करें — मुफ़्त, आपकी पसंद से"
+  },
+  "supportNote1": {
+    "description": "First paragraph of the support section.",
+    "message": "यह एक्सटेंशन मुफ़्त है और कुछ भी इकट्ठा नहीं करता। अगर आप मदद करना चाहते हैं, तो कर सकते हैं — पूरी तरह आपकी पसंद से, कुछ भी तब तक नहीं भेजा जाता जब तक आप खुद बटन न दबाएँ और फ़ॉर्म पूरा न करें:"
+  },
+  "supportNote2": {
+    "description": "Second paragraph of the support section. Keep the <strong> tags around the translated 'Copy errors' button name.",
+    "message": "त्रुटि की रिपोर्ट करने पर सिर्फ़ वही जुड़ता है जो आप चिपकाते हैं — अगर आप दर्ज की गई सूची शामिल करना चाहते हैं तो पहले नीचे <strong>त्रुटियाँ कॉपी करें</strong> इस्तेमाल करें। दान बाद में आ सकता है; अभी के लिए, एक अच्छी बग रिपोर्ट या सुझाव सबसे अच्छा समर्थन है। ❤️"
+  },
+  "testAreaLabel": {
+    "description": "Accessible label for the test box.",
+    "message": "स्क्रॉलबार परीक्षण क्षेत्र। गुलाबी थंब खींचें या तीर कुंजियाँ इस्तेमाल करें।"
+  },
+  "testLine": {
+    "description": "One line of filler text inside the test box.",
+    "message": "पंक्ति $num$ — गुलाबी थंब खींचें, एक तीर दबाएँ, गति महसूस करें। यह पंक्ति जानबूझकर चौड़ी है ताकि किनारे वाली बार को जाने की जगह मिले → → →",
+    "placeholders": {
+      "num": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "testReadout": {
+    "description": "Status line under the test box reporting the test scroll position.",
+    "message": "परीक्षण स्थिति: नीचे $down$%, पार $across$% · बार $width$px · खींचने की गति $speed$।",
+    "placeholders": {
+      "across": {
+        "content": "$2",
+        "example": "10"
+      },
+      "down": {
+        "content": "$1",
+        "example": "25"
+      },
+      "speed": {
+        "content": "$4",
+        "example": "half speed"
+      },
+      "width": {
+        "content": "$3",
+        "example": "50"
+      }
+    }
+  },
+  "testScrollDown": {
+    "description": "Accessible label for the test down arrow.",
+    "message": "परीक्षण नीचे स्क्रॉल करें"
+  },
+  "testScrollLeft": {
+    "description": "Accessible label for the test left arrow.",
+    "message": "परीक्षण बाएँ स्क्रॉल करें"
+  },
+  "testScrollRight": {
+    "description": "Accessible label for the test right arrow.",
+    "message": "परीक्षण दाएँ स्क्रॉल करें"
+  },
+  "testScrollUp": {
+    "description": "Accessible label for the test up arrow.",
+    "message": "परीक्षण ऊपर स्क्रॉल करें"
+  },
+  "tipArrowStep": {
+    "description": "Tooltip for the arrow step picker.",
+    "message": "बड़ी छलांग चुनने से हर तीर दबाने पर पेज और आगे बढ़ेगा।"
+  },
+  "tipArrows": {
+    "description": "Tooltip for the arrow buttons toggle.",
+    "message": "इसे चालू करने से हर बार के सिरों पर बड़े, दबाने योग्य त्रिकोण बटन आ जाएँगे।"
+  },
+  "tipAutoHide": {
+    "description": "Tooltip for the auto-hide toggle.",
+    "message": "इसे चालू करने से 3 शांत सेकंड के बाद बार धीरे-धीरे गायब हो जाएँगे। स्क्रॉल करने या किनारे को छूने से वे वापस आ जाते हैं। खींचते समय वे कभी नहीं छिपते।"
+  },
+  "tipClearErrors": {
+    "description": "Tooltip for the clear errors button.",
+    "message": "इस डिवाइस से दर्ज की गई त्रुटियाँ हटाएँ।"
+  },
+  "tipCopyErrors": {
+    "description": "Tooltip for the copy errors button.",
+    "message": "त्रुटि सूची कॉपी करें ताकि आप इसे बग रिपोर्ट में चिपका सकें।"
+  },
+  "tipCustomColor": {
+    "description": "Tooltip for the custom color picker.",
+    "message": "यहाँ रंग चुनने से थंब ठीक उसी रंग का हो जाएगा। आप इसके बगल में हेक्स कोड भी लिख सकते हैं।"
+  },
+  "tipCustomColorHex": {
+    "description": "Tooltip for the hex code field.",
+    "message": "#FF1E89 जैसा हेक्स कोड लिखकर Tab दबाने से थंब ठीक उसी रंग का हो जाएगा।"
+  },
+  "tipEnabled": {
+    "description": "Tooltip for the master switch.",
+    "message": "इसे चालू करने से आपको हर पेज पर बड़ी, उंगली के आकार की बार मिलेंगी। इसे बंद करने से ब्राउज़र की पतली बार वापस आ जाती हैं।"
+  },
+  "tipExport": {
+    "description": "Tooltip for the export button.",
+    "message": "अपनी सेटिंग्स एक फ़ाइल के रूप में डाउनलोड करें जिसे आप रख या साझा कर सकते हैं।"
+  },
+  "tipHPosition": {
+    "description": "Tooltip for the horizontal bar position picker.",
+    "message": "ऊपर चुनने से बाएँ-दाएँ वाली बार ऊपर के किनारे पर चली जाएगी, चैट बॉक्स से दूर। नीचे चुनने से वह वापस आ जाती है।"
+  },
+  "tipHorizontal": {
+    "description": "Tooltip for the horizontal bar toggle.",
+    "message": "इसे चालू करने से बाएँ और दाएँ जाने के लिए नीचे वाली बार दिखेगी, लेकिन सिर्फ़ तब जब पेज बहुत चौड़ा हो।"
+  },
+  "tipImport": {
+    "description": "Tooltip for the import button.",
+    "message": "पहले निर्यात की गई फ़ाइल से सेटिंग्स लोड करें।"
+  },
+  "tipMinThumb": {
+    "description": "Tooltip for the minimum thumb slider.",
+    "message": "दाएँ खिसकाएँ और थंब उस आकार से छोटा कभी नहीं होगा, बहुत लंबे पेजों पर भी नहीं।"
+  },
+  "tipPalette": {
+    "description": "Tooltip for the palette picker.",
+    "message": "रंग सेट चुनने से बार तुरंत नए रंग की हो जाएँगी। रंग-अंधेपन वाले सेट इस तरह बनाए गए हैं कि थंब हमेशा ट्रैक से अलग दिखे।"
+  },
+  "tipPausedSites": {
+    "description": "Tooltip for the paused sites text box.",
+    "message": "यहाँ कोई साइट लिखने से उस साइट पर गुलाबी बार बंद हो जाएँगी और उसकी सामान्य बार वापस आ जाएँगी। हर पंक्ति में एक साइट।"
+  },
+  "tipPosition": {
+    "description": "Tooltip for the vertical bar position picker.",
+    "message": "बायाँ चुनने से किनारे वाली बार बाएँ किनारे पर चली जाएगी। दायाँ चुनने से वह वहाँ वापस आ जाती है जहाँ ज़्यादातर लोग उम्मीद करते हैं।"
+  },
+  "tipReportError": {
+    "description": "Tooltip for the report button.",
+    "message": "पहले से भरी हुई बग रिपोर्ट खोलें। जब तक आप वहाँ जमा नहीं करते, कुछ भी नहीं भेजा जाता।"
+  },
+  "tipReset": {
+    "description": "Tooltip for the reset button.",
+    "message": "50px Deviant Pink पर वापस, आधी गति, सब कुछ चालू।"
+  },
+  "tipScrollDirection": {
+    "description": "Tooltip for the scroll direction picker.",
+    "message": "अपने आप अरबी जैसी दाएँ-से-बाएँ पेजों पर बार को उलट देगा। विपरीत खींचने को उलट देगा ताकि ऐसा लगे जैसे पेज को धकेल रहे हों।"
+  },
+  "tipSpeed": {
+    "description": "Tooltip for the drag speed slider.",
+    "message": "बाएँ खिसकाएँ और पेज आपकी उंगली से धीरे चलेगा, जो पढ़ने में आसान है। पूरी गति के लिए दाएँ खिसकाएँ।"
+  },
+  "tipSuggest": {
+    "description": "Tooltip for the suggest button.",
+    "message": "पहले से भरा हुआ सुझाव फ़ॉर्म खोलें। जब तक आप वहाँ जमा नहीं करते, कुछ भी नहीं भेजा जाता।"
+  },
+  "tipTooltips": {
+    "description": "Tooltip for the tooltips toggle.",
+    "message": "इसे चालू करने से इस तरह की छोटी पॉप-अप व्याख्याएँ दिखेंगी। हर सेटिंग के नीचे लिखी हुई व्याख्याएँ हमेशा रहती हैं।"
+  },
+  "tipVertical": {
+    "description": "Tooltip for the vertical bar toggle.",
+    "message": "इसे चालू करने से ऊपर और नीचे जाने के लिए किनारे वाली बार दिखेगी।"
+  },
+  "tipWidth": {
+    "description": "Tooltip for the width slider.",
+    "message": "दाएँ खिसकाएँ और बार मोटी और पकड़ने में आसान हो जाएगी। बाएँ खिसकाएँ और वह कम जगह लेगी।"
+  },
+  "widthLabel": {
+    "description": "Label for the width slider; the pixel value follows.",
+    "message": "स्क्रॉलबार की चौड़ाई:"
+  }
+}

@@ -1,0 +1,646 @@
+{
+  "appDesc": {
+    "description": "Extension description shown in the browser's extension manager and store listings.",
+    "message": "Thanh cuộn màu hồng cỡ ngón tay với các nút mũi tên lớn trên mọi trang web, khớp với các cửa sổ hệ thống."
+  },
+  "appName": {
+    "description": "Extension name. Brand name, do not translate.",
+    "message": "Deviant Pink Scrollbars"
+  },
+  "arrowStepLabel": {
+    "description": "Label for the arrow step picker.",
+    "message": "Bước của nút mũi tên"
+  },
+  "arrowStepLarge": {
+    "description": "Arrow step option: large.",
+    "message": "Bước nhảy lớn"
+  },
+  "arrowStepMedium": {
+    "description": "Arrow step option: medium; translate '(default)'.",
+    "message": "Bước nhảy vừa (mặc định)"
+  },
+  "arrowStepSmall": {
+    "description": "Arrow step option: small.",
+    "message": "Bước nhảy nhỏ"
+  },
+  "autoHideLabel": {
+    "description": "Label for the auto-hide toggle.",
+    "message": "Tự động ẩn khi không dùng"
+  },
+  "bugRecordedErrors": {
+    "description": "Bug report form prompt. 'Copy errors' is the button name; use its translation.",
+    "message": "Lỗi đã ghi (dán từ Sao chép lỗi nếu bạn muốn đưa vào):"
+  },
+  "bugSettings": {
+    "description": "Bug report line describing the current settings. The palette value is an internal palette name and stays as-is.",
+    "message": "Cài đặt: thanh $width$px, bảng màu $palette$, tốc độ kéo $speed$",
+    "placeholders": {
+      "palette": {
+        "content": "$2",
+        "example": "pink"
+      },
+      "speed": {
+        "content": "$3",
+        "example": "0.5"
+      },
+      "width": {
+        "content": "$1",
+        "example": "50"
+      }
+    }
+  },
+  "bugTitle": {
+    "description": "Pre-filled GitHub issue title for a bug report.",
+    "message": "Báo cáo lỗi"
+  },
+  "bugWhatExpected": {
+    "description": "Bug report form prompt.",
+    "message": "Điều tôi mong đợi:"
+  },
+  "bugWhatHappened": {
+    "description": "Bug report form prompt.",
+    "message": "Điều đã xảy ra:"
+  },
+  "clearErrorsButton": {
+    "description": "Button: delete the recorded errors.",
+    "message": "Xóa lỗi"
+  },
+  "copiedOk": {
+    "description": "Status after copying the error list.",
+    "message": "Đã sao chép — dán vào báo cáo lỗi."
+  },
+  "copyErrorsButton": {
+    "description": "Button: copy the error list.",
+    "message": "Sao chép lỗi"
+  },
+  "copyFailed": {
+    "description": "Status when copying the error list fails.",
+    "message": "Sao chép thất bại — chọn danh sách và sao chép thủ công."
+  },
+  "customColorHexLabel": {
+    "description": "Accessible label for the hex code text field.",
+    "message": "Mã hex màu tùy chỉnh"
+  },
+  "customColorLabel": {
+    "description": "Label for the custom color picker.",
+    "message": "Màu nút trượt tùy chỉnh"
+  },
+  "errorAt": {
+    "description": "Word before the file name in an error list entry.",
+    "message": "tại"
+  },
+  "errorListLabel": {
+    "description": "Accessible label for the error list.",
+    "message": "Lỗi đã ghi"
+  },
+  "errorPage": {
+    "description": "Word before the page address in an error list entry.",
+    "message": "trang"
+  },
+  "errorSeenTimes": {
+    "description": "Note in the error list when the same error happened more than once.",
+    "message": "(đã thấy $count$ lần)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "errorsCopyHeader": {
+    "description": "First line of the copied error list. Brand name stays.",
+    "message": "Lỗi Deviant Pink Scrollbars:"
+  },
+  "errorsCountMany": {
+    "description": "Error count line when more than one error is recorded.",
+    "message": "$count$ lỗi đã ghi trên thiết bị này.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "errorsCountOne": {
+    "description": "Error count line when exactly one error is recorded.",
+    "message": "$count$ lỗi đã ghi trên thiết bị này.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "errorsHeading": {
+    "description": "Section heading: recorded errors.",
+    "message": "Lỗi đã thu thập"
+  },
+  "errorsNone": {
+    "description": "Shown when the error list is empty.",
+    "message": "Chưa ghi lỗi nào."
+  },
+  "errorsNote": {
+    "description": "Note in the errors section.",
+    "message": "Nếu chính thanh cuộn gặp lỗi, lỗi đó được ghi ở đây chỉ trên thiết bị này — không bao giờ gửi đi đâu. Sao chép danh sách vào báo cáo lỗi nếu có gì đó trông sai."
+  },
+  "explainArrowStep": {
+    "description": "Plain-language explanation under the arrow step picker.",
+    "message": "Trang nhảy bao xa với một lần chạm vào nút mũi tên. Bước nhảy nhỏ, bước nhảy vừa, hoặc bước nhảy lớn."
+  },
+  "explainArrows": {
+    "description": "Plain-language explanation under the arrows toggle.",
+    "message": "Các nút tam giác lớn ở hai đầu mỗi thanh. Chạm vào một nút và trang nhảy một chút. Tắt chúng nếu chỉ muốn nút trượt."
+  },
+  "explainAutoHide": {
+    "description": "Plain-language explanation under the auto-hide toggle.",
+    "message": "Các thanh mờ dần sau 3 giây yên tĩnh để không có gì làm bạn phân tâm khi đọc. Cuộn hoặc chạm vào cạnh và chúng quay lại ngay."
+  },
+  "explainCustomColor": {
+    "description": "Plain-language explanation under the custom color picker.",
+    "message": "Chọn bất kỳ màu nào bạn thích, hoặc nhập mã hex của nó — tên bí mật mà mỗi màu đều có, như #FF1E89 cho màu hồng nóng."
+  },
+  "explainEnabled": {
+    "description": "Plain-language explanation under the master switch.",
+    "message": "Công tắc lớn. Bật có nghĩa là bạn có các thanh lớn dễ nắm. Tắt có nghĩa là các thanh mỏng của trình duyệt quay lại."
+  },
+  "explainHPosition": {
+    "description": "Plain-language explanation under the horizontal position picker.",
+    "message": "Thanh trái-và-phải nằm ở đâu. Dưới là bình thường. Trên giữ nó tránh xa các hộp trò chuyện và điều khiển video ở phía dưới."
+  },
+  "explainHorizontal": {
+    "description": "Plain-language explanation under the horizontal toggle.",
+    "message": "Thanh ở phía dưới di chuyển trang sang trái và phải. Nó chỉ xuất hiện khi trang quá rộng để vừa."
+  },
+  "explainMinThumb": {
+    "description": "Plain-language explanation under the minimum thumb slider.",
+    "message": "Trên một trang siêu dài, nút trượt thu nhỏ lại. Đây là kích thước nhỏ nhất nó được phép đạt tới, vì vậy nó luôn dễ nắm."
+  },
+  "explainPalette": {
+    "description": "Plain-language explanation under the palette picker.",
+    "message": "Họ màu cho các thanh. Có các bộ đặc biệt cho mọi loại mù màu, cộng với thang xám, cộng với màu của riêng bạn."
+  },
+  "explainPausedSites": {
+    "description": "Plain-language explanation under the paused sites box.",
+    "message": "Các trang web mà bạn muốn thanh hồng để bạn yên, mỗi trang một dòng. Trên các trang đó, thanh của trình duyệt quay lại. Tên miền con cũng tính."
+  },
+  "explainPosition": {
+    "description": "Plain-language explanation under the position picker.",
+    "message": "Thanh lên-và-xuống nằm ở phía nào. Phải là bình thường. Trái tốt cho tay trái, hoặc khi một trang đặt các nút của nó ở bên phải."
+  },
+  "explainScrollDirection": {
+    "description": "Plain-language explanation under the scroll direction picker.",
+    "message": "Tự động có nghĩa là thanh đi theo trang: các trang tiếng Ả Rập, Hebrew và Urdu đọc từ phải sang trái, vì vậy thanh tự phản chiếu. Ngược lại lật việc kéo, như đẩy chính trang đó."
+  },
+  "explainSpeed": {
+    "description": "Plain-language explanation under the speed slider.",
+    "message": "Trang di chuyển nhanh thế nào khi bạn kéo nút trượt. Nửa tốc độ có nghĩa là trang di chuyển chậm hơn ngón tay của bạn, vì vậy đọc dễ hơn."
+  },
+  "explainTooltips": {
+    "description": "Plain-language explanation under the tooltips toggle.",
+    "message": "Các ghi chú nhỏ bật lên giải thích mỗi cài đặt khi bạn di chuột qua hoặc tab tới nó. Tắt cái này nếu các cửa sổ bật lên làm phiền bạn — phần giải thích bằng chữ vẫn ở lại."
+  },
+  "explainVertical": {
+    "description": "Plain-language explanation under the vertical toggle.",
+    "message": "Thanh ở bên cạnh di chuyển trang lên và xuống. Tắt nó nếu bạn chỉ muốn thanh dưới."
+  },
+  "explainWidth": {
+    "description": "Plain-language explanation under the width slider.",
+    "message": "Thanh dày bao nhiêu. Lớn hơn dễ nắm bằng ngón tay hơn. Nhỏ hơn chiếm ít chỗ trên trang hơn."
+  },
+  "exportButton": {
+    "description": "Button: export settings to a file.",
+    "message": "Xuất cài đặt"
+  },
+  "footerBuiltBy": {
+    "description": "Footer credit line. Keep names, links and URLs exactly; translate 'Built by' and 'Open source'.",
+    "message": "Được tạo bởi Sonja Kelley · Dollhouse Deviants · Mã nguồn mở (MIT): <a href=\"https://github.com/musclehed03/deviant-pink-scrollbars\">github.com/musclehed03/deviant-pink-scrollbars</a> · <a href=\"https://dollhousedeviants.com\">dollhousedeviants.com</a>"
+  },
+  "footerNote": {
+    "description": "Footer privacy note.",
+    "message": "Không thu thập dữ liệu. Cài đặt ở lại trong trình duyệt của bạn (và đồng bộ với tài khoản trình duyệt của bạn nếu bạn dùng đồng bộ). Lỗi ở lại trên thiết bị này."
+  },
+  "hPositionBottom": {
+    "description": "Position option: bottom edge.",
+    "message": "Cạnh dưới"
+  },
+  "hPositionLabel": {
+    "description": "Label for the horizontal bar position picker.",
+    "message": "Vị trí thanh ngang"
+  },
+  "hPositionTop": {
+    "description": "Position option: top edge.",
+    "message": "Cạnh trên"
+  },
+  "headerSub": {
+    "description": "Sub-heading under the extension name on the options page; the version number follows. 'Dollhouse Deviants' and 'Sensory Suite' are names, keep them.",
+    "message": "Điều khiển Dollhouse Deviants™ Sensory Suite · phiên bản"
+  },
+  "hexError": {
+    "description": "Status shown when a typed hex code is not valid.",
+    "message": "Hex cần 6 chữ số, như #FF1E89."
+  },
+  "importButton": {
+    "description": "Button: import settings from a file.",
+    "message": "Nhập cài đặt"
+  },
+  "importFailed": {
+    "description": "Status shown when an imported settings file cannot be read.",
+    "message": "Nhập thất bại — tệp đó không phải là JSON cài đặt hợp lệ."
+  },
+  "incognitoHeading": {
+    "description": "Section heading: incognito / private windows.",
+    "message": "Ẩn danh"
+  },
+  "incognitoNote1": {
+    "description": "First paragraph of the incognito section.",
+    "message": "Tiện ích này có thể chạy trong cửa sổ ẩn danh/riêng tư, nhưng chỉ khi bạn chọn nó — trình duyệt không bao giờ cho phép tiện ích tự bật điều đó, và không có nút cho nó trên trang này. Công tắc nằm trong trình duyệt của bạn:"
+  },
+  "incognitoNote2": {
+    "description": "Per-browser steps for allowing private windows. Keep browser names, the brave://, chrome://, edge:// and about: addresses, and the <strong> and <br> tags exactly; translate the menu words inside the <strong> tags to match the browser's own wording in that language where known.",
+    "message": "<strong>Brave:</strong> brave://extensions → Deviant Pink Scrollbars → <strong>Chi tiết</strong> → <strong>Cho phép trong cửa sổ riêng tư</strong>.<br><strong>Chrome:</strong> chrome://extensions → Chi tiết → <strong>Cho phép ở chế độ Ẩn danh</strong>.<br><strong>Edge:</strong> edge://extensions → Chi tiết → <strong>Cho phép trong InPrivate</strong>.<br><strong>Firefox:</strong> about:addons → Deviant Pink Scrollbars → <strong>Chạy trong cửa sổ riêng tư: Cho phép</strong>."
+  },
+  "incognitoNote3": {
+    "description": "Last paragraph of the incognito section.",
+    "message": "Cài đặt cũng áp dụng ở đó. Lỗi không bao giờ được ghi từ các trang riêng tư."
+  },
+  "labelArrows": {
+    "description": "Label for the arrow buttons toggle.",
+    "message": "Nút mũi tên"
+  },
+  "labelEnabled": {
+    "description": "Label for the master on/off switch.",
+    "message": "Thanh cuộn bật"
+  },
+  "labelHorizontal": {
+    "description": "Label for the horizontal bar toggle.",
+    "message": "Thanh ngang (cạnh dưới)"
+  },
+  "labelTooltips": {
+    "description": "Label for the tooltips toggle.",
+    "message": "Chú giải công cụ trên trang này"
+  },
+  "labelVertical": {
+    "description": "Label for the vertical bar toggle.",
+    "message": "Thanh dọc (cạnh phải)"
+  },
+  "minThumbLabel": {
+    "description": "Label for the minimum thumb slider; the pixel value follows.",
+    "message": "Chiều dài nút trượt tối thiểu:"
+  },
+  "pageTitle": {
+    "description": "Options page browser-tab title.",
+    "message": "Deviant Pink Scrollbars — Cài đặt"
+  },
+  "paletteAchromatopsia": {
+    "description": "Palette option. Keep the medical terms; translate the part in parentheses.",
+    "message": "Achromatopsia / monochromacy (không có màu)"
+  },
+  "paletteCustom": {
+    "description": "Palette option: custom color.",
+    "message": "Tùy chỉnh — mang hex của riêng bạn"
+  },
+  "paletteCyan": {
+    "description": "Palette option: cyan.",
+    "message": "Xanh lơ"
+  },
+  "paletteDeuteranomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Deuteranomaly (yếu xanh lá)"
+  },
+  "paletteDeuteranopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Deuteranopia (mù xanh lá)"
+  },
+  "paletteGrayscale": {
+    "description": "Palette option: grayscale.",
+    "message": "Thang xám"
+  },
+  "paletteGroupColorblind": {
+    "description": "Group label for the color-blind palettes.",
+    "message": "Hỗ trợ mù màu"
+  },
+  "paletteLabel": {
+    "description": "Label for the palette picker.",
+    "message": "Bảng màu"
+  },
+  "palettePink": {
+    "description": "Palette option. 'Deviant Pink' is the palette name, keep it; translate '(default)'.",
+    "message": "Deviant Pink (mặc định)"
+  },
+  "paletteProtanomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Protanomaly (yếu đỏ)"
+  },
+  "paletteProtanopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Protanopia (mù đỏ)"
+  },
+  "paletteTritanomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Tritanomaly (yếu xanh dương)"
+  },
+  "paletteTritanopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Tritanopia (mù xanh dương)"
+  },
+  "paletteWhite": {
+    "description": "Palette option: white, high contrast.",
+    "message": "Trắng / độ tương phản cao"
+  },
+  "pausedSitesLabel": {
+    "description": "Label for the paused sites text box.",
+    "message": "Trang đã tạm dừng (mỗi trang một dòng)"
+  },
+  "pausedSitesPlaceholder": {
+    "description": "Example sites in the paused sites box. Example domains stay the same in every language.",
+    "message": "example.com\nbank.example.org"
+  },
+  "positionLabel": {
+    "description": "Label for the vertical bar position picker.",
+    "message": "Vị trí thanh dọc"
+  },
+  "positionLeft": {
+    "description": "Position option: left edge.",
+    "message": "Cạnh trái"
+  },
+  "positionRight": {
+    "description": "Position option: right edge.",
+    "message": "Cạnh phải"
+  },
+  "previewLabel": {
+    "description": "Heading for the live test area.",
+    "message": "Thử ở đây — không cần rời khỏi trang này"
+  },
+  "previewNote": {
+    "description": "Note under the test area heading.",
+    "message": "Hộp thử này dùng cài đặt của bạn ở kích thước thật, ở phía bạn đã chọn. Kéo các nút trượt, chạm vào các mũi tên, kiểm tra độ nắm và tốc độ của bạn — thay đổi bất kỳ cài đặt nào ở trên và hộp thử thay đổi theo, ngay tại đây."
+  },
+  "reportErrorButton": {
+    "description": "Button: open a bug report form.",
+    "message": "Báo cáo lỗi (miễn phí)"
+  },
+  "resetButton": {
+    "description": "Button: reset all settings.",
+    "message": "Đặt lại về mặc định"
+  },
+  "saveFailed": {
+    "description": "Status shown when saving fails; the browser's error wording follows.",
+    "message": "Không thể lưu: $error$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "QUOTA_BYTES quota exceeded"
+      }
+    }
+  },
+  "savedOk": {
+    "description": "Status shown after settings save.",
+    "message": "Đã lưu — các trang đang mở cập nhật ngay."
+  },
+  "scrollDirectionAuto": {
+    "description": "Scroll direction option: automatic.",
+    "message": "Tự động — theo hướng trang (nhận biết RTL)"
+  },
+  "scrollDirectionLabel": {
+    "description": "Label for the scroll direction picker.",
+    "message": "Hướng cuộn"
+  },
+  "scrollDirectionNormal": {
+    "description": "Scroll direction option: normal.",
+    "message": "Bình thường"
+  },
+  "scrollDirectionOpposite": {
+    "description": "Scroll direction option: opposite.",
+    "message": "Ngược lại (cuộn tự nhiên)"
+  },
+  "speedFaster": {
+    "description": "Drag speed wording.",
+    "message": "nhanh hơn ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.75"
+      }
+    }
+  },
+  "speedFull": {
+    "description": "Drag speed wording for full speed.",
+    "message": "tốc độ đầy đủ"
+  },
+  "speedHalf": {
+    "description": "Drag speed wording for the default half speed.",
+    "message": "nửa tốc độ"
+  },
+  "speedLabel": {
+    "description": "Label for the drag speed slider; the speed wording follows.",
+    "message": "Tốc độ kéo:"
+  },
+  "speedSlow": {
+    "description": "Drag speed wording.",
+    "message": "chậm ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.4"
+      }
+    }
+  },
+  "speedVerySlow": {
+    "description": "Drag speed wording for the slowest settings.",
+    "message": "rất chậm ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.25"
+      }
+    }
+  },
+  "suggestButton": {
+    "description": "Button: open a suggestion form.",
+    "message": "Đề xuất tính năng (miễn phí)"
+  },
+  "suggestTitle": {
+    "description": "Pre-filled GitHub issue title for a suggestion.",
+    "message": "Đề xuất"
+  },
+  "suggestWhatHelps": {
+    "description": "Suggestion form prompt.",
+    "message": "Điều gì sẽ giúp:"
+  },
+  "suggestWhoHelps": {
+    "description": "Suggestion form prompt.",
+    "message": "Nó giúp ai / khi nào:"
+  },
+  "suiteHeading": {
+    "description": "Section heading. 'Sensory Suite' is the name of the settings suite, keep it.",
+    "message": "Sensory Suite"
+  },
+  "suiteNote": {
+    "description": "Intro paragraph on the options page.",
+    "message": "Được tạo cho ngón tay, màn hình cảm ứng, nhạy cảm với ánh sáng, mù màu, và những bộ não không chịu được kích thích thêm khi đọc. Thay đổi tự động lưu và áp dụng ngay cho các trang đang mở."
+  },
+  "supportHeading": {
+    "description": "Section heading: support the developer.",
+    "message": "Ủng hộ nhà phát triển — miễn phí, theo lựa chọn"
+  },
+  "supportNote1": {
+    "description": "First paragraph of the support section.",
+    "message": "Tiện ích này miễn phí và không thu thập gì. Nếu bạn muốn giúp, bạn có thể — hoàn toàn theo lựa chọn, không có gì được gửi trừ khi bạn nhấn nút và tự hoàn thành biểu mẫu:"
+  },
+  "supportNote2": {
+    "description": "Second paragraph of the support section. Keep the <strong> tags around the translated 'Copy errors' button name.",
+    "message": "Báo cáo lỗi chỉ đính kèm những gì bạn dán — dùng <strong>Sao chép lỗi</strong> ở dưới trước nếu bạn muốn danh sách đã ghi được đưa vào. Quyên góp có thể đến sau; hiện tại, một báo cáo lỗi hay đề xuất tốt là sự ủng hộ tốt nhất. ❤️"
+  },
+  "testAreaLabel": {
+    "description": "Accessible label for the test box.",
+    "message": "Khu vực thử thanh cuộn. Kéo các nút trượt màu hồng hoặc dùng phím mũi tên."
+  },
+  "testLine": {
+    "description": "One line of filler text inside the test box.",
+    "message": "Dòng $num$ — kéo nút trượt màu hồng, chạm vào một mũi tên, cảm nhận tốc độ. Dòng này cố ý chạy rộng để thanh ngang có chỗ để đi → → →",
+    "placeholders": {
+      "num": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "testReadout": {
+    "description": "Status line under the test box reporting the test scroll position.",
+    "message": "Vị trí thử: xuống $down$%, ngang $across$% · thanh $width$px · tốc độ kéo $speed$.",
+    "placeholders": {
+      "across": {
+        "content": "$2",
+        "example": "10"
+      },
+      "down": {
+        "content": "$1",
+        "example": "25"
+      },
+      "speed": {
+        "content": "$4",
+        "example": "half speed"
+      },
+      "width": {
+        "content": "$3",
+        "example": "50"
+      }
+    }
+  },
+  "testScrollDown": {
+    "description": "Accessible label for the test down arrow.",
+    "message": "Thử cuộn xuống"
+  },
+  "testScrollLeft": {
+    "description": "Accessible label for the test left arrow.",
+    "message": "Thử cuộn sang trái"
+  },
+  "testScrollRight": {
+    "description": "Accessible label for the test right arrow.",
+    "message": "Thử cuộn sang phải"
+  },
+  "testScrollUp": {
+    "description": "Accessible label for the test up arrow.",
+    "message": "Thử cuộn lên"
+  },
+  "tipArrowStep": {
+    "description": "Tooltip for the arrow step picker.",
+    "message": "Chọn bước nhảy lớn hơn sẽ làm mỗi lần chạm mũi tên di chuyển trang xa hơn."
+  },
+  "tipArrows": {
+    "description": "Tooltip for the arrow buttons toggle.",
+    "message": "Bật cái này sẽ đặt các nút tam giác lớn có thể chạm ở hai đầu mỗi thanh."
+  },
+  "tipAutoHide": {
+    "description": "Tooltip for the auto-hide toggle.",
+    "message": "Bật cái này sẽ làm mờ các thanh sau 3 giây yên tĩnh. Cuộn hoặc chạm vào cạnh sẽ đưa chúng trở lại. Chúng không bao giờ ẩn khi bạn đang kéo."
+  },
+  "tipClearErrors": {
+    "description": "Tooltip for the clear errors button.",
+    "message": "Xóa các lỗi đã ghi khỏi thiết bị này."
+  },
+  "tipCopyErrors": {
+    "description": "Tooltip for the copy errors button.",
+    "message": "Sao chép danh sách lỗi để bạn có thể dán vào báo cáo lỗi."
+  },
+  "tipCustomColor": {
+    "description": "Tooltip for the custom color picker.",
+    "message": "Chọn một màu ở đây sẽ sơn nút trượt đúng màu đó. Bạn cũng có thể nhập mã hex bên cạnh nó."
+  },
+  "tipCustomColorHex": {
+    "description": "Tooltip for the hex code field.",
+    "message": "Nhập mã hex như #FF1E89 và nhấn Tab sẽ sơn nút trượt đúng màu đó."
+  },
+  "tipEnabled": {
+    "description": "Tooltip for the master switch.",
+    "message": "Bật cái này sẽ cho bạn các thanh lớn cỡ ngón tay trên mọi trang. Tắt nó sẽ đưa các thanh mỏng của trình duyệt trở lại."
+  },
+  "tipExport": {
+    "description": "Tooltip for the export button.",
+    "message": "Tải cài đặt của bạn xuống dưới dạng tệp bạn có thể giữ hoặc chia sẻ."
+  },
+  "tipHPosition": {
+    "description": "Tooltip for the horizontal bar position picker.",
+    "message": "Chọn Trên sẽ di chuyển thanh trái-và-phải lên cạnh trên, tránh xa các hộp trò chuyện. Chọn Dưới sẽ đặt nó trở lại."
+  },
+  "tipHorizontal": {
+    "description": "Tooltip for the horizontal bar toggle.",
+    "message": "Bật cái này sẽ hiển thị thanh dưới để di chuyển sang trái và phải, nhưng chỉ khi trang quá rộng."
+  },
+  "tipImport": {
+    "description": "Tooltip for the import button.",
+    "message": "Tải cài đặt từ một tệp bạn đã xuất trước đó."
+  },
+  "tipMinThumb": {
+    "description": "Tooltip for the minimum thumb slider.",
+    "message": "Trượt sang phải và nút trượt sẽ không bao giờ thu nhỏ dưới kích thước đó, ngay cả trên các trang siêu dài."
+  },
+  "tipPalette": {
+    "description": "Tooltip for the palette picker.",
+    "message": "Chọn một bộ màu sẽ đổi màu các thanh ngay lập tức. Các bộ mù màu được tạo để nút trượt luôn nổi bật khỏi rãnh."
+  },
+  "tipPausedSites": {
+    "description": "Tooltip for the paused sites text box.",
+    "message": "Nhập một trang web ở đây sẽ tắt thanh hồng trên trang đó và đưa thanh bình thường của nó trở lại. Mỗi trang một dòng."
+  },
+  "tipPosition": {
+    "description": "Tooltip for the vertical bar position picker.",
+    "message": "Chọn Trái sẽ di chuyển thanh bên cạnh sang cạnh trái. Chọn Phải sẽ đặt nó trở lại nơi hầu hết mọi người mong đợi."
+  },
+  "tipReportError": {
+    "description": "Tooltip for the report button.",
+    "message": "Mở báo cáo lỗi đã điền sẵn. Không có gì được gửi cho đến khi bạn gửi nó ở đó."
+  },
+  "tipReset": {
+    "description": "Tooltip for the reset button.",
+    "message": "Trở lại 50px Deviant Pink, nửa tốc độ, mọi thứ bật."
+  },
+  "tipScrollDirection": {
+    "description": "Tooltip for the scroll direction picker.",
+    "message": "Tự động sẽ phản chiếu thanh trên các trang phải-sang-trái như tiếng Ả Rập. Ngược lại sẽ lật việc kéo để cảm giác như đẩy trang."
+  },
+  "tipSpeed": {
+    "description": "Tooltip for the drag speed slider.",
+    "message": "Trượt sang trái và trang di chuyển chậm hơn ngón tay của bạn, điều này dễ đọc hơn. Trượt sang phải để tốc độ đầy đủ."
+  },
+  "tipSuggest": {
+    "description": "Tooltip for the suggest button.",
+    "message": "Mở biểu mẫu đề xuất đã điền sẵn. Không có gì được gửi cho đến khi bạn gửi nó ở đó."
+  },
+  "tipTooltips": {
+    "description": "Tooltip for the tooltips toggle.",
+    "message": "Bật cái này sẽ hiển thị các giải thích nhỏ bật lên như cái này. Phần giải thích bằng chữ dưới mỗi cài đặt luôn ở lại."
+  },
+  "tipVertical": {
+    "description": "Tooltip for the vertical bar toggle.",
+    "message": "Bật cái này sẽ hiển thị thanh bên cạnh để di chuyển lên và xuống."
+  },
+  "tipWidth": {
+    "description": "Tooltip for the width slider.",
+    "message": "Trượt sang phải và thanh trở nên dày hơn và dễ nắm hơn. Trượt sang trái và nó chiếm ít chỗ hơn."
+  },
+  "widthLabel": {
+    "description": "Label for the width slider; the pixel value follows.",
+    "message": "Chiều rộng thanh cuộn:"
+  }
+}

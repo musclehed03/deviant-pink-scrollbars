@@ -1,0 +1,646 @@
+{
+  "appDesc": {
+    "description": "Extension description shown in the browser's extension manager and store listings.",
+    "message": "Bilah gulir merah muda seukuran jari dengan tombol panah besar di setiap halaman web, cocok dengan jendela sistem."
+  },
+  "appName": {
+    "description": "Extension name. Brand name, do not translate.",
+    "message": "Deviant Pink Scrollbars"
+  },
+  "arrowStepLabel": {
+    "description": "Label for the arrow step picker.",
+    "message": "Langkah tombol panah"
+  },
+  "arrowStepLarge": {
+    "description": "Arrow step option: large.",
+    "message": "Lompatan besar"
+  },
+  "arrowStepMedium": {
+    "description": "Arrow step option: medium; translate '(default)'.",
+    "message": "Lompatan sedang (bawaan)"
+  },
+  "arrowStepSmall": {
+    "description": "Arrow step option: small.",
+    "message": "Lompatan kecil"
+  },
+  "autoHideLabel": {
+    "description": "Label for the auto-hide toggle.",
+    "message": "Sembunyikan otomatis saat diam"
+  },
+  "bugRecordedErrors": {
+    "description": "Bug report form prompt. 'Copy errors' is the button name; use its translation.",
+    "message": "Kesalahan yang tercatat (tempel dari Salin kesalahan jika ingin disertakan):"
+  },
+  "bugSettings": {
+    "description": "Bug report line describing the current settings. The palette value is an internal palette name and stays as-is.",
+    "message": "Pengaturan: bilah $width$px, palet $palette$, kecepatan seret $speed$",
+    "placeholders": {
+      "palette": {
+        "content": "$2",
+        "example": "pink"
+      },
+      "speed": {
+        "content": "$3",
+        "example": "0.5"
+      },
+      "width": {
+        "content": "$1",
+        "example": "50"
+      }
+    }
+  },
+  "bugTitle": {
+    "description": "Pre-filled GitHub issue title for a bug report.",
+    "message": "Laporan bug"
+  },
+  "bugWhatExpected": {
+    "description": "Bug report form prompt.",
+    "message": "Yang saya harapkan:"
+  },
+  "bugWhatHappened": {
+    "description": "Bug report form prompt.",
+    "message": "Yang terjadi:"
+  },
+  "clearErrorsButton": {
+    "description": "Button: delete the recorded errors.",
+    "message": "Hapus kesalahan"
+  },
+  "copiedOk": {
+    "description": "Status after copying the error list.",
+    "message": "Disalin — tempelkan ke laporan bug."
+  },
+  "copyErrorsButton": {
+    "description": "Button: copy the error list.",
+    "message": "Salin kesalahan"
+  },
+  "copyFailed": {
+    "description": "Status when copying the error list fails.",
+    "message": "Penyalinan gagal — pilih daftarnya dan salin sendiri."
+  },
+  "customColorHexLabel": {
+    "description": "Accessible label for the hex code text field.",
+    "message": "Kode hex warna khusus"
+  },
+  "customColorLabel": {
+    "description": "Label for the custom color picker.",
+    "message": "Warna ibu jari khusus"
+  },
+  "errorAt": {
+    "description": "Word before the file name in an error list entry.",
+    "message": "di"
+  },
+  "errorListLabel": {
+    "description": "Accessible label for the error list.",
+    "message": "Kesalahan yang tercatat"
+  },
+  "errorPage": {
+    "description": "Word before the page address in an error list entry.",
+    "message": "halaman"
+  },
+  "errorSeenTimes": {
+    "description": "Note in the error list when the same error happened more than once.",
+    "message": "(terlihat $count$ kali)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "errorsCopyHeader": {
+    "description": "First line of the copied error list. Brand name stays.",
+    "message": "Kesalahan Deviant Pink Scrollbars:"
+  },
+  "errorsCountMany": {
+    "description": "Error count line when more than one error is recorded.",
+    "message": "$count$ kesalahan tercatat di perangkat ini.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "errorsCountOne": {
+    "description": "Error count line when exactly one error is recorded.",
+    "message": "$count$ kesalahan tercatat di perangkat ini.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "errorsHeading": {
+    "description": "Section heading: recorded errors.",
+    "message": "Kesalahan yang terkumpul"
+  },
+  "errorsNone": {
+    "description": "Shown when the error list is empty.",
+    "message": "Tidak ada kesalahan tercatat."
+  },
+  "errorsNote": {
+    "description": "Note in the errors section.",
+    "message": "Jika bilah gulir itu sendiri mengalami kesalahan, itu dicatat di sini hanya di perangkat ini — tidak pernah dikirim ke mana pun. Salin daftarnya ke laporan bug jika ada yang terlihat salah."
+  },
+  "explainArrowStep": {
+    "description": "Plain-language explanation under the arrow step picker.",
+    "message": "Seberapa jauh halaman melompat dengan satu ketukan pada tombol panah. Lompatan kecil, lompatan sedang, atau lompatan besar."
+  },
+  "explainArrows": {
+    "description": "Plain-language explanation under the arrows toggle.",
+    "message": "Tombol segitiga besar di ujung setiap bilah. Ketuk satu dan halaman melompat sedikit. Matikan untuk hanya ibu jari saja."
+  },
+  "explainAutoHide": {
+    "description": "Plain-language explanation under the auto-hide toggle.",
+    "message": "Bilah memudar setelah 3 detik tenang agar tidak ada yang mengganggu Anda saat membaca. Gulir atau sentuh tepinya dan bilah langsung kembali."
+  },
+  "explainCustomColor": {
+    "description": "Plain-language explanation under the custom color picker.",
+    "message": "Pilih warna apa pun yang Anda suka, atau ketik kode hex-nya — nama rahasia setiap warna, seperti #FF1E89 untuk merah muda terang."
+  },
+  "explainEnabled": {
+    "description": "Plain-language explanation under the master switch.",
+    "message": "Sakelar besar. Aktif berarti Anda mendapat bilah besar yang mudah digenggam. Nonaktif berarti bilah tipis bawaan browser kembali."
+  },
+  "explainHPosition": {
+    "description": "Plain-language explanation under the horizontal position picker.",
+    "message": "Di mana bilah kiri-dan-kanan berada. Bawah adalah yang normal. Atas menjauhkannya dari kotak obrolan dan kontrol video di bagian bawah."
+  },
+  "explainHorizontal": {
+    "description": "Plain-language explanation under the horizontal toggle.",
+    "message": "Bilah di bagian bawah yang menggerakkan halaman ke kiri dan kanan. Bilah ini hanya muncul saat halaman terlalu lebar untuk muat."
+  },
+  "explainMinThumb": {
+    "description": "Plain-language explanation under the minimum thumb slider.",
+    "message": "Di halaman yang sangat panjang, ibu jari menyusut. Ini adalah ukuran terkecil yang boleh dicapai, jadi selalu tetap mudah digenggam."
+  },
+  "explainPalette": {
+    "description": "Plain-language explanation under the palette picker.",
+    "message": "Keluarga warna untuk bilah. Ada set khusus untuk setiap jenis buta warna, plus skala abu-abu, plus warna Anda sendiri."
+  },
+  "explainPausedSites": {
+    "description": "Plain-language explanation under the paused sites box.",
+    "message": "Situs di mana Anda ingin bilah merah muda tidak mengganggu Anda, satu per baris. Di situs itu, bilah bawaan browser kembali. Subdomain juga dihitung."
+  },
+  "explainPosition": {
+    "description": "Plain-language explanation under the position picker.",
+    "message": "Di sisi mana bilah atas-dan-bawah berada. Kanan adalah yang normal. Kiri bagus untuk tangan kiri, atau saat halaman menaruh tombolnya di kanan."
+  },
+  "explainScrollDirection": {
+    "description": "Plain-language explanation under the scroll direction picker.",
+    "message": "Otomatis berarti bilah mengikuti halaman: halaman Arab, Ibrani, dan Urdu dibaca dari kanan ke kiri, jadi bilah mencerminkan dirinya. Berlawanan membalik seretan, seperti mendorong halaman itu sendiri."
+  },
+  "explainSpeed": {
+    "description": "Plain-language explanation under the speed slider.",
+    "message": "Seberapa cepat halaman bergerak saat Anda menyeret ibu jari. Setengah kecepatan berarti halaman bergerak lebih lambat dari jari Anda, jadi membaca lebih mudah."
+  },
+  "explainTooltips": {
+    "description": "Plain-language explanation under the tooltips toggle.",
+    "message": "Catatan kecil yang muncul untuk menjelaskan setiap pengaturan saat Anda mengarahkan kursor atau menab ke sana. Matikan ini jika jendela muncul itu mengganggu Anda — penjelasan tertulis tetap ada."
+  },
+  "explainVertical": {
+    "description": "Plain-language explanation under the vertical toggle.",
+    "message": "Bilah di samping yang menggerakkan halaman ke atas dan bawah. Matikan jika Anda hanya ingin bilah bawah."
+  },
+  "explainWidth": {
+    "description": "Plain-language explanation under the width slider.",
+    "message": "Seberapa tebal bilah itu. Lebih besar lebih mudah digenggam dengan jari. Lebih kecil memakai lebih sedikit ruang halaman."
+  },
+  "exportButton": {
+    "description": "Button: export settings to a file.",
+    "message": "Ekspor pengaturan"
+  },
+  "footerBuiltBy": {
+    "description": "Footer credit line. Keep names, links and URLs exactly; translate 'Built by' and 'Open source'.",
+    "message": "Dibuat oleh Sonja Kelley · Dollhouse Deviants · Sumber terbuka (MIT): <a href=\"https://github.com/musclehed03/deviant-pink-scrollbars\">github.com/musclehed03/deviant-pink-scrollbars</a> · <a href=\"https://dollhousedeviants.com\">dollhousedeviants.com</a>"
+  },
+  "footerNote": {
+    "description": "Footer privacy note.",
+    "message": "Tidak ada data yang dikumpulkan. Pengaturan tetap di browser Anda (dan tersinkron dengan akun browser Anda jika Anda memakai sinkronisasi). Kesalahan tetap di perangkat ini."
+  },
+  "hPositionBottom": {
+    "description": "Position option: bottom edge.",
+    "message": "Tepi bawah"
+  },
+  "hPositionLabel": {
+    "description": "Label for the horizontal bar position picker.",
+    "message": "Posisi bilah horizontal"
+  },
+  "hPositionTop": {
+    "description": "Position option: top edge.",
+    "message": "Tepi atas"
+  },
+  "headerSub": {
+    "description": "Sub-heading under the extension name on the options page; the version number follows. 'Dollhouse Deviants' and 'Sensory Suite' are names, keep them.",
+    "message": "Kontrol Dollhouse Deviants™ Sensory Suite · versi"
+  },
+  "hexError": {
+    "description": "Status shown when a typed hex code is not valid.",
+    "message": "Hex perlu 6 digit, seperti #FF1E89."
+  },
+  "importButton": {
+    "description": "Button: import settings from a file.",
+    "message": "Impor pengaturan"
+  },
+  "importFailed": {
+    "description": "Status shown when an imported settings file cannot be read.",
+    "message": "Impor gagal — file itu bukan JSON pengaturan yang valid."
+  },
+  "incognitoHeading": {
+    "description": "Section heading: incognito / private windows.",
+    "message": "Penyamaran"
+  },
+  "incognitoNote1": {
+    "description": "First paragraph of the incognito section.",
+    "message": "Ekstensi ini dapat berjalan di jendela penyamaran/pribadi, tetapi hanya jika Anda memilihnya — browser tidak pernah membiarkan ekstensi mengaktifkannya sendiri, dan tidak ada tombol untuk itu di halaman ini. Sakelarnya ada di browser Anda:"
+  },
+  "incognitoNote2": {
+    "description": "Per-browser steps for allowing private windows. Keep browser names, the brave://, chrome://, edge:// and about: addresses, and the <strong> and <br> tags exactly; translate the menu words inside the <strong> tags to match the browser's own wording in that language where known.",
+    "message": "<strong>Brave:</strong> brave://extensions → Deviant Pink Scrollbars → <strong>Detail</strong> → <strong>Izinkan di mode Pribadi</strong>.<br><strong>Chrome:</strong> chrome://extensions → Detail → <strong>Izinkan dalam mode Penyamaran</strong>.<br><strong>Edge:</strong> edge://extensions → Detail → <strong>Izinkan di InPrivate</strong>.<br><strong>Firefox:</strong> about:addons → Deviant Pink Scrollbars → <strong>Jalankan di Jendela Pribadi: Izinkan</strong>."
+  },
+  "incognitoNote3": {
+    "description": "Last paragraph of the incognito section.",
+    "message": "Pengaturan juga berlaku di sana. Kesalahan tidak pernah dicatat dari halaman pribadi."
+  },
+  "labelArrows": {
+    "description": "Label for the arrow buttons toggle.",
+    "message": "Tombol panah"
+  },
+  "labelEnabled": {
+    "description": "Label for the master on/off switch.",
+    "message": "Bilah gulir aktif"
+  },
+  "labelHorizontal": {
+    "description": "Label for the horizontal bar toggle.",
+    "message": "Bilah horizontal (tepi bawah)"
+  },
+  "labelTooltips": {
+    "description": "Label for the tooltips toggle.",
+    "message": "Tooltip di halaman ini"
+  },
+  "labelVertical": {
+    "description": "Label for the vertical bar toggle.",
+    "message": "Bilah vertikal (tepi kanan)"
+  },
+  "minThumbLabel": {
+    "description": "Label for the minimum thumb slider; the pixel value follows.",
+    "message": "Panjang ibu jari minimum:"
+  },
+  "pageTitle": {
+    "description": "Options page browser-tab title.",
+    "message": "Deviant Pink Scrollbars — Pengaturan"
+  },
+  "paletteAchromatopsia": {
+    "description": "Palette option. Keep the medical terms; translate the part in parentheses.",
+    "message": "Achromatopsia / monochromacy (tanpa warna)"
+  },
+  "paletteCustom": {
+    "description": "Palette option: custom color.",
+    "message": "Khusus — bawa hex Anda sendiri"
+  },
+  "paletteCyan": {
+    "description": "Palette option: cyan.",
+    "message": "Sian"
+  },
+  "paletteDeuteranomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Deuteranomaly (lemah hijau)"
+  },
+  "paletteDeuteranopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Deuteranopia (buta hijau)"
+  },
+  "paletteGrayscale": {
+    "description": "Palette option: grayscale.",
+    "message": "Skala abu-abu"
+  },
+  "paletteGroupColorblind": {
+    "description": "Group label for the color-blind palettes.",
+    "message": "Dukungan buta warna"
+  },
+  "paletteLabel": {
+    "description": "Label for the palette picker.",
+    "message": "Palet warna"
+  },
+  "palettePink": {
+    "description": "Palette option. 'Deviant Pink' is the palette name, keep it; translate '(default)'.",
+    "message": "Deviant Pink (bawaan)"
+  },
+  "paletteProtanomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Protanomaly (lemah merah)"
+  },
+  "paletteProtanopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Protanopia (buta merah)"
+  },
+  "paletteTritanomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Tritanomaly (lemah biru)"
+  },
+  "paletteTritanopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Tritanopia (buta biru)"
+  },
+  "paletteWhite": {
+    "description": "Palette option: white, high contrast.",
+    "message": "Putih / kontras tinggi"
+  },
+  "pausedSitesLabel": {
+    "description": "Label for the paused sites text box.",
+    "message": "Situs yang dijeda (satu per baris)"
+  },
+  "pausedSitesPlaceholder": {
+    "description": "Example sites in the paused sites box. Example domains stay the same in every language.",
+    "message": "example.com\nbank.example.org"
+  },
+  "positionLabel": {
+    "description": "Label for the vertical bar position picker.",
+    "message": "Posisi bilah vertikal"
+  },
+  "positionLeft": {
+    "description": "Position option: left edge.",
+    "message": "Tepi kiri"
+  },
+  "positionRight": {
+    "description": "Position option: right edge.",
+    "message": "Tepi kanan"
+  },
+  "previewLabel": {
+    "description": "Heading for the live test area.",
+    "message": "Coba di sini — tidak perlu meninggalkan halaman ini"
+  },
+  "previewNote": {
+    "description": "Note under the test area heading.",
+    "message": "Kotak uji ini memakai pengaturan Anda pada ukuran sebenarnya, di sisi yang Anda pilih. Seret ibu jarinya, ketuk panahnya, periksa genggaman dan kecepatan Anda — ubah pengaturan apa pun di atas dan kotak uji berubah bersamanya, di sini juga."
+  },
+  "reportErrorButton": {
+    "description": "Button: open a bug report form.",
+    "message": "Laporkan kesalahan (gratis)"
+  },
+  "resetButton": {
+    "description": "Button: reset all settings.",
+    "message": "Atur ulang ke bawaan"
+  },
+  "saveFailed": {
+    "description": "Status shown when saving fails; the browser's error wording follows.",
+    "message": "Tidak dapat menyimpan: $error$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "QUOTA_BYTES quota exceeded"
+      }
+    }
+  },
+  "savedOk": {
+    "description": "Status shown after settings save.",
+    "message": "Tersimpan — halaman yang terbuka langsung diperbarui."
+  },
+  "scrollDirectionAuto": {
+    "description": "Scroll direction option: automatic.",
+    "message": "Otomatis — ikuti arah halaman (sadar RTL)"
+  },
+  "scrollDirectionLabel": {
+    "description": "Label for the scroll direction picker.",
+    "message": "Arah gulir"
+  },
+  "scrollDirectionNormal": {
+    "description": "Scroll direction option: normal.",
+    "message": "Normal"
+  },
+  "scrollDirectionOpposite": {
+    "description": "Scroll direction option: opposite.",
+    "message": "Berlawanan (pengguliran alami)"
+  },
+  "speedFaster": {
+    "description": "Drag speed wording.",
+    "message": "lebih cepat ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.75"
+      }
+    }
+  },
+  "speedFull": {
+    "description": "Drag speed wording for full speed.",
+    "message": "kecepatan penuh"
+  },
+  "speedHalf": {
+    "description": "Drag speed wording for the default half speed.",
+    "message": "setengah kecepatan"
+  },
+  "speedLabel": {
+    "description": "Label for the drag speed slider; the speed wording follows.",
+    "message": "Kecepatan seret:"
+  },
+  "speedSlow": {
+    "description": "Drag speed wording.",
+    "message": "lambat ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.4"
+      }
+    }
+  },
+  "speedVerySlow": {
+    "description": "Drag speed wording for the slowest settings.",
+    "message": "sangat lambat ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.25"
+      }
+    }
+  },
+  "suggestButton": {
+    "description": "Button: open a suggestion form.",
+    "message": "Sarankan fitur (gratis)"
+  },
+  "suggestTitle": {
+    "description": "Pre-filled GitHub issue title for a suggestion.",
+    "message": "Saran"
+  },
+  "suggestWhatHelps": {
+    "description": "Suggestion form prompt.",
+    "message": "Apa yang akan membantu:"
+  },
+  "suggestWhoHelps": {
+    "description": "Suggestion form prompt.",
+    "message": "Siapa yang terbantu / kapan:"
+  },
+  "suiteHeading": {
+    "description": "Section heading. 'Sensory Suite' is the name of the settings suite, keep it.",
+    "message": "Sensory Suite"
+  },
+  "suiteNote": {
+    "description": "Intro paragraph on the options page.",
+    "message": "Dibuat untuk jari, layar sentuh, kepekaan cahaya, buta warna, dan otak yang tidak tahan rangsangan ekstra saat membaca. Perubahan tersimpan otomatis dan langsung berlaku di halaman yang terbuka."
+  },
+  "supportHeading": {
+    "description": "Section heading: support the developer.",
+    "message": "Dukung pengembangnya — gratis, atas pilihan sendiri"
+  },
+  "supportNote1": {
+    "description": "First paragraph of the support section.",
+    "message": "Ekstensi ini gratis dan tidak mengumpulkan apa pun. Jika Anda ingin membantu, Anda bisa — sepenuhnya atas pilihan sendiri, tidak ada yang dikirim kecuali Anda menekan tombol dan menyelesaikan formulirnya sendiri:"
+  },
+  "supportNote2": {
+    "description": "Second paragraph of the support section. Keep the <strong> tags around the translated 'Copy errors' button name.",
+    "message": "Melaporkan kesalahan hanya melampirkan apa yang Anda tempel — gunakan <strong>Salin kesalahan</strong> di bawah terlebih dahulu jika Anda ingin daftar yang tercatat disertakan. Donasi mungkin datang nanti; untuk sekarang, laporan bug atau saran yang baik adalah dukungan terbaik yang ada. ❤️"
+  },
+  "testAreaLabel": {
+    "description": "Accessible label for the test box.",
+    "message": "Area uji bilah gulir. Seret ibu jari merah muda atau gunakan tombol panah."
+  },
+  "testLine": {
+    "description": "One line of filler text inside the test box.",
+    "message": "Baris $num$ — seret ibu jari merah muda, ketuk panah, rasakan kecepatannya. Baris ini sengaja dibuat lebar agar bilah samping punya tempat untuk pergi → → →",
+    "placeholders": {
+      "num": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "testReadout": {
+    "description": "Status line under the test box reporting the test scroll position.",
+    "message": "Posisi uji: ke bawah $down$%, ke samping $across$% · bilah $width$px · kecepatan seret $speed$.",
+    "placeholders": {
+      "across": {
+        "content": "$2",
+        "example": "10"
+      },
+      "down": {
+        "content": "$1",
+        "example": "25"
+      },
+      "speed": {
+        "content": "$4",
+        "example": "half speed"
+      },
+      "width": {
+        "content": "$3",
+        "example": "50"
+      }
+    }
+  },
+  "testScrollDown": {
+    "description": "Accessible label for the test down arrow.",
+    "message": "Uji gulir ke bawah"
+  },
+  "testScrollLeft": {
+    "description": "Accessible label for the test left arrow.",
+    "message": "Uji gulir ke kiri"
+  },
+  "testScrollRight": {
+    "description": "Accessible label for the test right arrow.",
+    "message": "Uji gulir ke kanan"
+  },
+  "testScrollUp": {
+    "description": "Accessible label for the test up arrow.",
+    "message": "Uji gulir ke atas"
+  },
+  "tipArrowStep": {
+    "description": "Tooltip for the arrow step picker.",
+    "message": "Memilih lompatan yang lebih besar akan membuat setiap ketukan panah menggerakkan halaman lebih jauh."
+  },
+  "tipArrows": {
+    "description": "Tooltip for the arrow buttons toggle.",
+    "message": "Mengaktifkan ini akan menaruh tombol segitiga besar yang dapat diketuk di ujung setiap bilah."
+  },
+  "tipAutoHide": {
+    "description": "Tooltip for the auto-hide toggle.",
+    "message": "Mengaktifkan ini akan memudarkan bilah setelah 3 detik tenang. Menggulir atau menyentuh tepi membawanya kembali. Bilah tidak pernah sembunyi saat Anda menyeret."
+  },
+  "tipClearErrors": {
+    "description": "Tooltip for the clear errors button.",
+    "message": "Hapus kesalahan yang tercatat dari perangkat ini."
+  },
+  "tipCopyErrors": {
+    "description": "Tooltip for the copy errors button.",
+    "message": "Salin daftar kesalahan agar Anda dapat menempelkannya ke laporan bug."
+  },
+  "tipCustomColor": {
+    "description": "Tooltip for the custom color picker.",
+    "message": "Memilih warna di sini akan mengecat ibu jari dengan warna itu persis. Anda juga dapat mengetik kode hex di sebelahnya."
+  },
+  "tipCustomColorHex": {
+    "description": "Tooltip for the hex code field.",
+    "message": "Mengetik kode hex seperti #FF1E89 dan menekan Tab akan mengecat ibu jari dengan warna itu persis."
+  },
+  "tipEnabled": {
+    "description": "Tooltip for the master switch.",
+    "message": "Mengaktifkan ini akan memberi Anda bilah besar seukuran jari di setiap halaman. Mematikannya membawa kembali bilah tipis browser."
+  },
+  "tipExport": {
+    "description": "Tooltip for the export button.",
+    "message": "Unduh pengaturan Anda sebagai file yang dapat Anda simpan atau bagikan."
+  },
+  "tipHPosition": {
+    "description": "Tooltip for the horizontal bar position picker.",
+    "message": "Memilih Atas akan memindahkan bilah kiri-dan-kanan ke tepi atas, jauh dari kotak obrolan. Memilih Bawah menaruhnya kembali."
+  },
+  "tipHorizontal": {
+    "description": "Tooltip for the horizontal bar toggle.",
+    "message": "Mengaktifkan ini akan menampilkan bilah bawah untuk bergerak ke kiri dan kanan, tetapi hanya saat halaman terlalu lebar."
+  },
+  "tipImport": {
+    "description": "Tooltip for the import button.",
+    "message": "Muat pengaturan dari file yang Anda ekspor sebelumnya."
+  },
+  "tipMinThumb": {
+    "description": "Tooltip for the minimum thumb slider.",
+    "message": "Geser ke kanan dan ibu jari tidak akan pernah menyusut di bawah ukuran itu, bahkan di halaman yang sangat panjang."
+  },
+  "tipPalette": {
+    "description": "Tooltip for the palette picker.",
+    "message": "Memilih set warna akan mewarnai ulang bilah langsung. Set buta warna dibuat agar ibu jari selalu menonjol dari jalurnya."
+  },
+  "tipPausedSites": {
+    "description": "Tooltip for the paused sites text box.",
+    "message": "Mengetik situs di sini akan mematikan bilah merah muda di situs itu dan membawa kembali bilah normalnya. Satu situs per baris."
+  },
+  "tipPosition": {
+    "description": "Tooltip for the vertical bar position picker.",
+    "message": "Memilih Kiri akan memindahkan bilah samping ke tepi kiri. Memilih Kanan menaruhnya kembali di tempat yang diharapkan kebanyakan orang."
+  },
+  "tipReportError": {
+    "description": "Tooltip for the report button.",
+    "message": "Buka laporan bug yang sudah terisi. Tidak ada yang terkirim sampai Anda mengirimnya di sana."
+  },
+  "tipReset": {
+    "description": "Tooltip for the reset button.",
+    "message": "Kembali ke 50px Deviant Pink, setengah kecepatan, semuanya aktif."
+  },
+  "tipScrollDirection": {
+    "description": "Tooltip for the scroll direction picker.",
+    "message": "Otomatis akan mencerminkan bilah di halaman kanan-ke-kiri seperti Arab. Berlawanan akan membalik seretan agar terasa seperti mendorong halaman."
+  },
+  "tipSpeed": {
+    "description": "Tooltip for the drag speed slider.",
+    "message": "Geser ke kiri dan halaman bergerak lebih lambat dari jari Anda, yang lebih mudah dibaca. Geser ke kanan untuk kecepatan penuh."
+  },
+  "tipSuggest": {
+    "description": "Tooltip for the suggest button.",
+    "message": "Buka formulir saran yang sudah terisi. Tidak ada yang terkirim sampai Anda mengirimnya di sana."
+  },
+  "tipTooltips": {
+    "description": "Tooltip for the tooltips toggle.",
+    "message": "Mengaktifkan ini akan menampilkan penjelasan kecil yang muncul seperti ini. Penjelasan tertulis di bawah setiap pengaturan selalu tetap ada."
+  },
+  "tipVertical": {
+    "description": "Tooltip for the vertical bar toggle.",
+    "message": "Mengaktifkan ini akan menampilkan bilah samping untuk bergerak ke atas dan bawah."
+  },
+  "tipWidth": {
+    "description": "Tooltip for the width slider.",
+    "message": "Geser ke kanan dan bilah menjadi lebih tebal dan lebih mudah digenggam. Geser ke kiri dan bilah memakai lebih sedikit ruang."
+  },
+  "widthLabel": {
+    "description": "Label for the width slider; the pixel value follows.",
+    "message": "Lebar bilah gulir:"
+  }
+}

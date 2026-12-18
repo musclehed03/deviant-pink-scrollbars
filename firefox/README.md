@@ -14,6 +14,10 @@ RTL-aware direction, local error log). Firefox differences, handled here:
 - Incognito = Private Browsing: user selects "Run in Private Windows"
   in about:addons, same by-selection rule as Chrome. Errors are never
   recorded from private pages.
+- i18n is shared too: `firefox/manifest.json` uses the same
+  `default_locale` + `__MSG_` keys, `build.sh` copies `_locales/` into
+  the package, and the options page reads `browser.i18n` in Firefox
+  (falling back to `chrome.i18n`). Language follows the browser UI.
 
 ## Build
 

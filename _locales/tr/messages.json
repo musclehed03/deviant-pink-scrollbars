@@ -1,0 +1,646 @@
+{
+  "appDesc": {
+    "description": "Extension description shown in the browser's extension manager and store listings.",
+    "message": "Her web sayfasında, sistem pencereleriyle uyumlu, parmak boyutunda pembe kaydırma çubukları ve büyük ok düğmeleri."
+  },
+  "appName": {
+    "description": "Extension name. Brand name, do not translate.",
+    "message": "Deviant Pink Scrollbars"
+  },
+  "arrowStepLabel": {
+    "description": "Label for the arrow step picker.",
+    "message": "Ok düğmesi adımı"
+  },
+  "arrowStepLarge": {
+    "description": "Arrow step option: large.",
+    "message": "Büyük atlama"
+  },
+  "arrowStepMedium": {
+    "description": "Arrow step option: medium; translate '(default)'.",
+    "message": "Orta atlama (varsayılan)"
+  },
+  "arrowStepSmall": {
+    "description": "Arrow step option: small.",
+    "message": "Küçük atlama"
+  },
+  "autoHideLabel": {
+    "description": "Label for the auto-hide toggle.",
+    "message": "Boşta iken otomatik gizle"
+  },
+  "bugRecordedErrors": {
+    "description": "Bug report form prompt. 'Copy errors' is the button name; use its translation.",
+    "message": "Kaydedilen hatalar (eklenmesini isterseniz Hataları kopyala kısmından yapıştırın):"
+  },
+  "bugSettings": {
+    "description": "Bug report line describing the current settings. The palette value is an internal palette name and stays as-is.",
+    "message": "Ayarlar: çubuk $width$px, palet $palette$, sürükleme hızı $speed$",
+    "placeholders": {
+      "palette": {
+        "content": "$2",
+        "example": "pink"
+      },
+      "speed": {
+        "content": "$3",
+        "example": "0.5"
+      },
+      "width": {
+        "content": "$1",
+        "example": "50"
+      }
+    }
+  },
+  "bugTitle": {
+    "description": "Pre-filled GitHub issue title for a bug report.",
+    "message": "Hata bildirimi"
+  },
+  "bugWhatExpected": {
+    "description": "Bug report form prompt.",
+    "message": "Beklediğim:"
+  },
+  "bugWhatHappened": {
+    "description": "Bug report form prompt.",
+    "message": "Ne oldu:"
+  },
+  "clearErrorsButton": {
+    "description": "Button: delete the recorded errors.",
+    "message": "Hataları temizle"
+  },
+  "copiedOk": {
+    "description": "Status after copying the error list.",
+    "message": "Kopyalandı — bir hata bildirimine yapıştırın."
+  },
+  "copyErrorsButton": {
+    "description": "Button: copy the error list.",
+    "message": "Hataları kopyala"
+  },
+  "copyFailed": {
+    "description": "Status when copying the error list fails.",
+    "message": "Kopyalama başarısız — listeyi seçip elle kopyalayın."
+  },
+  "customColorHexLabel": {
+    "description": "Accessible label for the hex code text field.",
+    "message": "Özel renk hex kodu"
+  },
+  "customColorLabel": {
+    "description": "Label for the custom color picker.",
+    "message": "Özel kaydırıcı rengi"
+  },
+  "errorAt": {
+    "description": "Word before the file name in an error list entry.",
+    "message": "şurada"
+  },
+  "errorListLabel": {
+    "description": "Accessible label for the error list.",
+    "message": "Kaydedilen hatalar"
+  },
+  "errorPage": {
+    "description": "Word before the page address in an error list entry.",
+    "message": "sayfa"
+  },
+  "errorSeenTimes": {
+    "description": "Note in the error list when the same error happened more than once.",
+    "message": "($count$ kez görüldü)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "errorsCopyHeader": {
+    "description": "First line of the copied error list. Brand name stays.",
+    "message": "Deviant Pink Scrollbars hataları:"
+  },
+  "errorsCountMany": {
+    "description": "Error count line when more than one error is recorded.",
+    "message": "Bu cihazda $count$ hata kaydedildi.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "errorsCountOne": {
+    "description": "Error count line when exactly one error is recorded.",
+    "message": "Bu cihazda $count$ hata kaydedildi.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "errorsHeading": {
+    "description": "Section heading: recorded errors.",
+    "message": "Toplanan hatalar"
+  },
+  "errorsNone": {
+    "description": "Shown when the error list is empty.",
+    "message": "Kaydedilen hata yok."
+  },
+  "errorsNote": {
+    "description": "Note in the errors section.",
+    "message": "Kaydırma çubuğunun kendisi bir hatayla karşılaşırsa, bu yalnızca bu cihazda burada not edilir — hiçbir yere gönderilmez. Bir şey yanlış görünürse listeyi bir hata bildirimine kopyalayın."
+  },
+  "explainArrowStep": {
+    "description": "Plain-language explanation under the arrow step picker.",
+    "message": "Bir ok düğmesine bir dokunuşun sayfayı ne kadar atlattığı. Küçük atlama, orta atlama veya büyük atlama."
+  },
+  "explainArrows": {
+    "description": "Plain-language explanation under the arrows toggle.",
+    "message": "Her çubuğun uçlarındaki büyük üçgen düğmeler. Birine dokunun ve sayfa biraz atlasın. Yalnızca kaydırıcıyı istiyorsanız bunları kapatın."
+  },
+  "explainAutoHide": {
+    "description": "Plain-language explanation under the auto-hide toggle.",
+    "message": "Çubuklar 3 sessiz saniyeden sonra kaybolur, böylece okurken hiçbir şey dikkatinizi dağıtmaz. Kaydırın veya kenara dokunun, hemen geri gelirler."
+  },
+  "explainCustomColor": {
+    "description": "Plain-language explanation under the custom color picker.",
+    "message": "İstediğiniz rengi seçin veya hex kodunu yazın — her rengin gizli adı, sıcak pembe için #FF1E89 gibi."
+  },
+  "explainEnabled": {
+    "description": "Plain-language explanation under the master switch.",
+    "message": "Büyük anahtar. Açık, büyük ve kolay tutulan çubuklar demektir. Kapalı, tarayıcının kendi ince çubuklarının geri gelmesi demektir."
+  },
+  "explainHPosition": {
+    "description": "Plain-language explanation under the horizontal position picker.",
+    "message": "Soldan sağa çubuğun yaşadığı yer. Alt normaldir. Üst, onu alttaki sohbet kutularından ve video kontrollerinden uzak tutar."
+  },
+  "explainHorizontal": {
+    "description": "Plain-language explanation under the horizontal toggle.",
+    "message": "Sayfayı sola ve sağa hareket ettiren alttaki çubuk. Yalnızca sayfa sığmayacak kadar geniş olduğunda görünür."
+  },
+  "explainMinThumb": {
+    "description": "Plain-language explanation under the minimum thumb slider.",
+    "message": "Çok uzun bir sayfada kaydırıcı küçülür. Bu, almasına izin verilen en küçük boyuttur, böylece her zaman tutulabilir kalır."
+  },
+  "explainPalette": {
+    "description": "Plain-language explanation under the palette picker.",
+    "message": "Çubuklar için renk ailesi. Her türlü renk körlüğü için özel setler, ayrıca gri tonlama, ayrıca kendi renginiz var."
+  },
+  "explainPausedSites": {
+    "description": "Plain-language explanation under the paused sites box.",
+    "message": "Pembe çubukların sizi rahat bırakmasını istediğiniz siteler, her satırda bir tane. O sitelerde tarayıcının kendi çubukları geri gelir. Alt alan adları da sayılır."
+  },
+  "explainPosition": {
+    "description": "Plain-language explanation under the position picker.",
+    "message": "Yukarı-aşağı çubuğun hangi tarafta yaşadığı. Sağ normaldir. Sol, sol eller için veya bir sayfa düğmelerini sağa park ettiğinde güzeldir."
+  },
+  "explainScrollDirection": {
+    "description": "Plain-language explanation under the scroll direction picker.",
+    "message": "Otomatik, çubuğun sayfayı izlemesi demektir: Arapça, İbranice ve Urduca sayfalar sağdan sola okunur, bu yüzden çubuk kendini aynalar. Ters, sürüklemeyi çevirir, sayfanın kendisini itmek gibi."
+  },
+  "explainSpeed": {
+    "description": "Plain-language explanation under the speed slider.",
+    "message": "Kaydırıcıyı sürüklediğinizde sayfanın ne kadar hızlı hareket ettiği. Yarım hız, sayfanın parmağınızdan daha yavaş hareket etmesi demektir, böylece okumak daha kolaydır."
+  },
+  "explainTooltips": {
+    "description": "Plain-language explanation under the tooltips toggle.",
+    "message": "Üzerine geldiğinizde veya sekmeyle gittiğinizde her ayarı açıklayan küçük açılır notlar. Açılır pencereler sizi rahatsız ediyorsa bunu kapatın — yazılı açıklamalar kalır."
+  },
+  "explainVertical": {
+    "description": "Plain-language explanation under the vertical toggle.",
+    "message": "Sayfayı yukarı ve aşağı hareket ettiren yandaki çubuk. Yalnızca alt çubuğu istiyorsanız kapatın."
+  },
+  "explainWidth": {
+    "description": "Plain-language explanation under the width slider.",
+    "message": "Çubuğun ne kadar kalın olduğu. Daha büyük, parmakla tutmak daha kolaydır. Daha küçük, sayfada daha az yer kaplar."
+  },
+  "exportButton": {
+    "description": "Button: export settings to a file.",
+    "message": "Ayarları dışa aktar"
+  },
+  "footerBuiltBy": {
+    "description": "Footer credit line. Keep names, links and URLs exactly; translate 'Built by' and 'Open source'.",
+    "message": "Yapan Sonja Kelley · Dollhouse Deviants · Açık kaynak (MIT): <a href=\"https://github.com/musclehed03/deviant-pink-scrollbars\">github.com/musclehed03/deviant-pink-scrollbars</a> · <a href=\"https://dollhousedeviants.com\">dollhousedeviants.com</a>"
+  },
+  "footerNote": {
+    "description": "Footer privacy note.",
+    "message": "Veri toplanmaz. Ayarlar tarayıcınızda kalır (senkronizasyonu kullanırsanız tarayıcı hesabınızla senkronize olur). Hatalar bu cihazda kalır."
+  },
+  "hPositionBottom": {
+    "description": "Position option: bottom edge.",
+    "message": "Alt kenar"
+  },
+  "hPositionLabel": {
+    "description": "Label for the horizontal bar position picker.",
+    "message": "Yatay çubuk konumu"
+  },
+  "hPositionTop": {
+    "description": "Position option: top edge.",
+    "message": "Üst kenar"
+  },
+  "headerSub": {
+    "description": "Sub-heading under the extension name on the options page; the version number follows. 'Dollhouse Deviants' and 'Sensory Suite' are names, keep them.",
+    "message": "Dollhouse Deviants™ Sensory Suite kontrolleri · sürüm"
+  },
+  "hexError": {
+    "description": "Status shown when a typed hex code is not valid.",
+    "message": "Hex 6 basamaklı olmalı, #FF1E89 gibi."
+  },
+  "importButton": {
+    "description": "Button: import settings from a file.",
+    "message": "Ayarları içe aktar"
+  },
+  "importFailed": {
+    "description": "Status shown when an imported settings file cannot be read.",
+    "message": "İçe aktarma başarısız — o dosya geçerli ayarlar JSON dosyası değil."
+  },
+  "incognitoHeading": {
+    "description": "Section heading: incognito / private windows.",
+    "message": "Gizli mod"
+  },
+  "incognitoNote1": {
+    "description": "First paragraph of the incognito section.",
+    "message": "Bu uzantı gizli/özel pencerelerde çalışabilir, ancak yalnızca siz seçerseniz — tarayıcılar bir uzantının bunu kendi başına açmasına asla izin vermez ve bu sayfada bunun için bir düğme yoktur. Anahtar tarayıcınızda yaşar:"
+  },
+  "incognitoNote2": {
+    "description": "Per-browser steps for allowing private windows. Keep browser names, the brave://, chrome://, edge:// and about: addresses, and the <strong> and <br> tags exactly; translate the menu words inside the <strong> tags to match the browser's own wording in that language where known.",
+    "message": "<strong>Brave:</strong> brave://extensions → Deviant Pink Scrollbars → <strong>Ayrıntılar</strong> → <strong>Özel modda izin ver</strong>.<br><strong>Chrome:</strong> chrome://extensions → Ayrıntılar → <strong>Gizli modda izin ver</strong>.<br><strong>Edge:</strong> edge://extensions → Ayrıntılar → <strong>InPrivate'da izin ver</strong>.<br><strong>Firefox:</strong> about:addons → Deviant Pink Scrollbars → <strong>Özel Pencerelerde Çalıştır: İzin Ver</strong>."
+  },
+  "incognitoNote3": {
+    "description": "Last paragraph of the incognito section.",
+    "message": "Ayarlar orada da geçerlidir. Hatalar özel sayfalardan asla kaydedilmez."
+  },
+  "labelArrows": {
+    "description": "Label for the arrow buttons toggle.",
+    "message": "Ok düğmeleri"
+  },
+  "labelEnabled": {
+    "description": "Label for the master on/off switch.",
+    "message": "Kaydırma çubukları açık"
+  },
+  "labelHorizontal": {
+    "description": "Label for the horizontal bar toggle.",
+    "message": "Yatay çubuk (alt kenar)"
+  },
+  "labelTooltips": {
+    "description": "Label for the tooltips toggle.",
+    "message": "Bu sayfada ipuçları"
+  },
+  "labelVertical": {
+    "description": "Label for the vertical bar toggle.",
+    "message": "Dikey çubuk (sağ kenar)"
+  },
+  "minThumbLabel": {
+    "description": "Label for the minimum thumb slider; the pixel value follows.",
+    "message": "Minimum kaydırıcı uzunluğu:"
+  },
+  "pageTitle": {
+    "description": "Options page browser-tab title.",
+    "message": "Deviant Pink Scrollbars — Ayarlar"
+  },
+  "paletteAchromatopsia": {
+    "description": "Palette option. Keep the medical terms; translate the part in parentheses.",
+    "message": "Achromatopsia / monochromacy (renk yok)"
+  },
+  "paletteCustom": {
+    "description": "Palette option: custom color.",
+    "message": "Özel — kendi hex kodunuzu getirin"
+  },
+  "paletteCyan": {
+    "description": "Palette option: cyan.",
+    "message": "Camgöbeği"
+  },
+  "paletteDeuteranomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Deuteranomaly (yeşil zayıf)"
+  },
+  "paletteDeuteranopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Deuteranopia (yeşil körü)"
+  },
+  "paletteGrayscale": {
+    "description": "Palette option: grayscale.",
+    "message": "Gri tonlama"
+  },
+  "paletteGroupColorblind": {
+    "description": "Group label for the color-blind palettes.",
+    "message": "Renk körlüğü desteği"
+  },
+  "paletteLabel": {
+    "description": "Label for the palette picker.",
+    "message": "Renk paleti"
+  },
+  "palettePink": {
+    "description": "Palette option. 'Deviant Pink' is the palette name, keep it; translate '(default)'.",
+    "message": "Deviant Pink (varsayılan)"
+  },
+  "paletteProtanomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Protanomaly (kırmızı zayıf)"
+  },
+  "paletteProtanopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Protanopia (kırmızı körü)"
+  },
+  "paletteTritanomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Tritanomaly (mavi zayıf)"
+  },
+  "paletteTritanopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Tritanopia (mavi körü)"
+  },
+  "paletteWhite": {
+    "description": "Palette option: white, high contrast.",
+    "message": "Beyaz / yüksek kontrast"
+  },
+  "pausedSitesLabel": {
+    "description": "Label for the paused sites text box.",
+    "message": "Duraklatılan siteler (her satırda bir tane)"
+  },
+  "pausedSitesPlaceholder": {
+    "description": "Example sites in the paused sites box. Example domains stay the same in every language.",
+    "message": "example.com\nbank.example.org"
+  },
+  "positionLabel": {
+    "description": "Label for the vertical bar position picker.",
+    "message": "Dikey çubuk konumu"
+  },
+  "positionLeft": {
+    "description": "Position option: left edge.",
+    "message": "Sol kenar"
+  },
+  "positionRight": {
+    "description": "Position option: right edge.",
+    "message": "Sağ kenar"
+  },
+  "previewLabel": {
+    "description": "Heading for the live test area.",
+    "message": "Burada deneyin — bu sayfadan ayrılmanıza gerek yok"
+  },
+  "previewNote": {
+    "description": "Note under the test area heading.",
+    "message": "Bu test kutusu ayarlarınızı gerçek boyutta, seçtiğiniz tarafta kullanır. Kaydırıcıları sürükleyin, oklara dokunun, tutuşunuzu ve hızınızı kontrol edin — yukarıdaki herhangi bir ayarı değiştirin ve test kutusu burada sizinle birlikte değişir."
+  },
+  "reportErrorButton": {
+    "description": "Button: open a bug report form.",
+    "message": "Bir hata bildir (ücretsiz)"
+  },
+  "resetButton": {
+    "description": "Button: reset all settings.",
+    "message": "Varsayılanlara sıfırla"
+  },
+  "saveFailed": {
+    "description": "Status shown when saving fails; the browser's error wording follows.",
+    "message": "Kaydedilemedi: $error$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "QUOTA_BYTES quota exceeded"
+      }
+    }
+  },
+  "savedOk": {
+    "description": "Status shown after settings save.",
+    "message": "Kaydedildi — açık sayfalar hemen güncellenir."
+  },
+  "scrollDirectionAuto": {
+    "description": "Scroll direction option: automatic.",
+    "message": "Otomatik — sayfa yönünü izle (RTL duyarlı)"
+  },
+  "scrollDirectionLabel": {
+    "description": "Label for the scroll direction picker.",
+    "message": "Kaydırma yönü"
+  },
+  "scrollDirectionNormal": {
+    "description": "Scroll direction option: normal.",
+    "message": "Normal"
+  },
+  "scrollDirectionOpposite": {
+    "description": "Scroll direction option: opposite.",
+    "message": "Ters (doğal kaydırma)"
+  },
+  "speedFaster": {
+    "description": "Drag speed wording.",
+    "message": "daha hızlı ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.75"
+      }
+    }
+  },
+  "speedFull": {
+    "description": "Drag speed wording for full speed.",
+    "message": "tam hız"
+  },
+  "speedHalf": {
+    "description": "Drag speed wording for the default half speed.",
+    "message": "yarım hız"
+  },
+  "speedLabel": {
+    "description": "Label for the drag speed slider; the speed wording follows.",
+    "message": "Sürükleme hızı:"
+  },
+  "speedSlow": {
+    "description": "Drag speed wording.",
+    "message": "yavaş ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.4"
+      }
+    }
+  },
+  "speedVerySlow": {
+    "description": "Drag speed wording for the slowest settings.",
+    "message": "çok yavaş ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.25"
+      }
+    }
+  },
+  "suggestButton": {
+    "description": "Button: open a suggestion form.",
+    "message": "Bir özellik öner (ücretsiz)"
+  },
+  "suggestTitle": {
+    "description": "Pre-filled GitHub issue title for a suggestion.",
+    "message": "Öneri"
+  },
+  "suggestWhatHelps": {
+    "description": "Suggestion form prompt.",
+    "message": "Ne yardımcı olurdu:"
+  },
+  "suggestWhoHelps": {
+    "description": "Suggestion form prompt.",
+    "message": "Kime yardımcı olur / ne zaman:"
+  },
+  "suiteHeading": {
+    "description": "Section heading. 'Sensory Suite' is the name of the settings suite, keep it.",
+    "message": "Sensory Suite"
+  },
+  "suiteNote": {
+    "description": "Intro paragraph on the options page.",
+    "message": "Parmaklar, dokunmatik ekranlar, ışık hassasiyeti, renk körlüğü ve okurken ekstra uyarımı kaldıramayan beyinler için yapıldı. Değişiklikler otomatik olarak kaydedilir ve açık sayfalara hemen uygulanır."
+  },
+  "supportHeading": {
+    "description": "Section heading: support the developer.",
+    "message": "Geliştiriciyi destekleyin — ücretsiz, isteğe bağlı"
+  },
+  "supportNote1": {
+    "description": "First paragraph of the support section.",
+    "message": "Bu uzantı ücretsizdir ve hiçbir şey toplamaz. Yardım etmek isterseniz yapabilirsiniz — tamamen isteğe bağlı, siz bir düğmeye basıp formu kendiniz bitirmedikçe hiçbir şey gönderilmez:"
+  },
+  "supportNote2": {
+    "description": "Second paragraph of the support section. Keep the <strong> tags around the translated 'Copy errors' button name.",
+    "message": "Bir hata bildirmek yalnızca yapıştırdığınızı ekler — kaydedilen listenin eklenmesini isterseniz önce aşağıdaki <strong>Hataları kopyala</strong> seçeneğini kullanın. Bağışlar daha sonra gelebilir; şimdilik iyi bir hata bildirimi veya öneri olabilecek en iyi destektir. ❤️"
+  },
+  "testAreaLabel": {
+    "description": "Accessible label for the test box.",
+    "message": "Kaydırma çubuğu test alanı. Pembe kaydırıcıları sürükleyin veya ok tuşlarını kullanın."
+  },
+  "testLine": {
+    "description": "One line of filler text inside the test box.",
+    "message": "Satır $num$ — pembe kaydırıcıyı sürükleyin, bir oka dokunun, hızı hissedin. Bu satır bilerek geniş uzanır, böylece yan çubuğun gidecek bir yeri olur → → →",
+    "placeholders": {
+      "num": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "testReadout": {
+    "description": "Status line under the test box reporting the test scroll position.",
+    "message": "Test konumu: aşağı $down$%, yana $across$% · çubuk $width$px · sürükleme hızı $speed$.",
+    "placeholders": {
+      "across": {
+        "content": "$2",
+        "example": "10"
+      },
+      "down": {
+        "content": "$1",
+        "example": "25"
+      },
+      "speed": {
+        "content": "$4",
+        "example": "half speed"
+      },
+      "width": {
+        "content": "$3",
+        "example": "50"
+      }
+    }
+  },
+  "testScrollDown": {
+    "description": "Accessible label for the test down arrow.",
+    "message": "Test aşağı kaydır"
+  },
+  "testScrollLeft": {
+    "description": "Accessible label for the test left arrow.",
+    "message": "Test sola kaydır"
+  },
+  "testScrollRight": {
+    "description": "Accessible label for the test right arrow.",
+    "message": "Test sağa kaydır"
+  },
+  "testScrollUp": {
+    "description": "Accessible label for the test up arrow.",
+    "message": "Test yukarı kaydır"
+  },
+  "tipArrowStep": {
+    "description": "Tooltip for the arrow step picker.",
+    "message": "Daha büyük bir atlama seçmek, her ok dokunuşunun sayfayı daha uzağa taşımasını sağlar."
+  },
+  "tipArrows": {
+    "description": "Tooltip for the arrow buttons toggle.",
+    "message": "Bunu açmak, her çubuğun uçlarına büyük dokunulabilir üçgen düğmeler koyar."
+  },
+  "tipAutoHide": {
+    "description": "Tooltip for the auto-hide toggle.",
+    "message": "Bunu açmak, çubukları 3 sessiz saniyeden sonra soldurur. Kaydırmak veya kenara dokunmak onları geri getirir. Sürüklerken asla gizlenmezler."
+  },
+  "tipClearErrors": {
+    "description": "Tooltip for the clear errors button.",
+    "message": "Kaydedilen hataları bu cihazdan silin."
+  },
+  "tipCopyErrors": {
+    "description": "Tooltip for the copy errors button.",
+    "message": "Hata listesini kopyalayın, böylece bir hata bildirimine yapıştırabilirsiniz."
+  },
+  "tipCustomColor": {
+    "description": "Tooltip for the custom color picker.",
+    "message": "Burada bir renk seçmek, kaydırıcıyı tam o renge boyar. Yanına bir hex kodu da yazabilirsiniz."
+  },
+  "tipCustomColorHex": {
+    "description": "Tooltip for the hex code field.",
+    "message": "#FF1E89 gibi bir hex kodu yazıp Tab tuşuna basmak, kaydırıcıyı tam o renge boyar."
+  },
+  "tipEnabled": {
+    "description": "Tooltip for the master switch.",
+    "message": "Bunu açmak, her sayfada büyük parmak boyutunda çubuklar verir. Kapatmak, tarayıcının ince çubuklarını geri getirir."
+  },
+  "tipExport": {
+    "description": "Tooltip for the export button.",
+    "message": "Ayarlarınızı saklayabileceğiniz veya paylaşabileceğiniz bir dosya olarak indirin."
+  },
+  "tipHPosition": {
+    "description": "Tooltip for the horizontal bar position picker.",
+    "message": "Üst seçmek, soldan sağa çubuğu üst kenara, sohbet kutularından uzağa taşır. Alt seçmek geri koyar."
+  },
+  "tipHorizontal": {
+    "description": "Tooltip for the horizontal bar toggle.",
+    "message": "Bunu açmak, sola ve sağa hareket için alt çubuğu gösterir, ancak yalnızca sayfa çok geniş olduğunda."
+  },
+  "tipImport": {
+    "description": "Tooltip for the import button.",
+    "message": "Daha önce dışa aktardığınız bir dosyadan ayarları yükleyin."
+  },
+  "tipMinThumb": {
+    "description": "Tooltip for the minimum thumb slider.",
+    "message": "Sağa kaydırın ve kaydırıcı, çok uzun sayfalarda bile o boyutun altına asla küçülmez."
+  },
+  "tipPalette": {
+    "description": "Tooltip for the palette picker.",
+    "message": "Bir renk seti seçmek, çubukları hemen yeniden renklendirir. Renk körlüğü setleri, kaydırıcının her zaman raydan öne çıkması için yapılmıştır."
+  },
+  "tipPausedSites": {
+    "description": "Tooltip for the paused sites text box.",
+    "message": "Buraya bir site yazmak, o sitede pembe çubukları kapatır ve normal çubuklarını geri getirir. Her satırda bir site."
+  },
+  "tipPosition": {
+    "description": "Tooltip for the vertical bar position picker.",
+    "message": "Sol seçmek, yan çubuğu sol kenara taşır. Sağ seçmek, çoğu insanın beklediği yere geri koyar."
+  },
+  "tipReportError": {
+    "description": "Tooltip for the report button.",
+    "message": "Önceden doldurulmuş bir hata bildirimi açın. Siz orada göndermedikçe hiçbir şey gönderilmez."
+  },
+  "tipReset": {
+    "description": "Tooltip for the reset button.",
+    "message": "50px Deviant Pink, yarım hız, her şey açık haline geri dönün."
+  },
+  "tipScrollDirection": {
+    "description": "Tooltip for the scroll direction picker.",
+    "message": "Otomatik, Arapça gibi sağdan sola sayfalarda çubuğu aynalar. Ters, sürüklemeyi çevirir, böylece sayfayı itmek gibi hissettirir."
+  },
+  "tipSpeed": {
+    "description": "Tooltip for the drag speed slider.",
+    "message": "Sola kaydırın ve sayfa parmağınızdan daha yavaş hareket eder, bu da okumayı kolaylaştırır. Tam hız için sağa kaydırın."
+  },
+  "tipSuggest": {
+    "description": "Tooltip for the suggest button.",
+    "message": "Önceden doldurulmuş bir öneri formu açın. Siz orada göndermedikçe hiçbir şey gönderilmez."
+  },
+  "tipTooltips": {
+    "description": "Tooltip for the tooltips toggle.",
+    "message": "Bunu açmak, bunun gibi küçük açılır açıklamalar gösterir. Her ayarın altındaki yazılı açıklamalar her zaman kalır."
+  },
+  "tipVertical": {
+    "description": "Tooltip for the vertical bar toggle.",
+    "message": "Bunu açmak, yukarı ve aşağı hareket için yan çubuğu gösterir."
+  },
+  "tipWidth": {
+    "description": "Tooltip for the width slider.",
+    "message": "Sağa kaydırın ve çubuk daha kalın ve tutması daha kolay olur. Sola kaydırın ve daha az yer kaplar."
+  },
+  "widthLabel": {
+    "description": "Label for the width slider; the pixel value follows.",
+    "message": "Kaydırma çubuğu genişliği:"
+  }
+}

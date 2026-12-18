@@ -1,0 +1,646 @@
+{
+  "appDesc": {
+    "description": "Extension description shown in the browser's extension manager and store listings.",
+    "message": "每個網頁上都有手指大小的粉色捲軸，帶有大箭頭按鈕，和系統視窗相配。"
+  },
+  "appName": {
+    "description": "Extension name. Brand name, do not translate.",
+    "message": "Deviant Pink Scrollbars"
+  },
+  "arrowStepLabel": {
+    "description": "Label for the arrow step picker.",
+    "message": "箭頭按鈕步長"
+  },
+  "arrowStepLarge": {
+    "description": "Arrow step option: large.",
+    "message": "大跳"
+  },
+  "arrowStepMedium": {
+    "description": "Arrow step option: medium; translate '(default)'.",
+    "message": "中跳（預設）"
+  },
+  "arrowStepSmall": {
+    "description": "Arrow step option: small.",
+    "message": "小跳"
+  },
+  "autoHideLabel": {
+    "description": "Label for the auto-hide toggle.",
+    "message": "閒置時自動隱藏"
+  },
+  "bugRecordedErrors": {
+    "description": "Bug report form prompt. 'Copy errors' is the button name; use its translation.",
+    "message": "已記錄的錯誤（如果想包含，請從複製錯誤貼上）："
+  },
+  "bugSettings": {
+    "description": "Bug report line describing the current settings. The palette value is an internal palette name and stays as-is.",
+    "message": "設定：捲軸 $width$px，調色盤 $palette$，拖曳速度 $speed$",
+    "placeholders": {
+      "palette": {
+        "content": "$2",
+        "example": "pink"
+      },
+      "speed": {
+        "content": "$3",
+        "example": "0.5"
+      },
+      "width": {
+        "content": "$1",
+        "example": "50"
+      }
+    }
+  },
+  "bugTitle": {
+    "description": "Pre-filled GitHub issue title for a bug report.",
+    "message": "錯誤報告"
+  },
+  "bugWhatExpected": {
+    "description": "Bug report form prompt.",
+    "message": "我期望的："
+  },
+  "bugWhatHappened": {
+    "description": "Bug report form prompt.",
+    "message": "發生了什麼："
+  },
+  "clearErrorsButton": {
+    "description": "Button: delete the recorded errors.",
+    "message": "清除錯誤"
+  },
+  "copiedOk": {
+    "description": "Status after copying the error list.",
+    "message": "已複製 — 把它貼到錯誤報告裡。"
+  },
+  "copyErrorsButton": {
+    "description": "Button: copy the error list.",
+    "message": "複製錯誤"
+  },
+  "copyFailed": {
+    "description": "Status when copying the error list fails.",
+    "message": "複製失敗 — 請選取清單並手動複製。"
+  },
+  "customColorHexLabel": {
+    "description": "Accessible label for the hex code text field.",
+    "message": "自訂顏色十六進位代碼"
+  },
+  "customColorLabel": {
+    "description": "Label for the custom color picker.",
+    "message": "自訂滑塊顏色"
+  },
+  "errorAt": {
+    "description": "Word before the file name in an error list entry.",
+    "message": "於"
+  },
+  "errorListLabel": {
+    "description": "Accessible label for the error list.",
+    "message": "已記錄的錯誤"
+  },
+  "errorPage": {
+    "description": "Word before the page address in an error list entry.",
+    "message": "頁面"
+  },
+  "errorSeenTimes": {
+    "description": "Note in the error list when the same error happened more than once.",
+    "message": "（看過 $count$ 次）",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "errorsCopyHeader": {
+    "description": "First line of the copied error list. Brand name stays.",
+    "message": "Deviant Pink Scrollbars 錯誤："
+  },
+  "errorsCountMany": {
+    "description": "Error count line when more than one error is recorded.",
+    "message": "此裝置上記錄了 $count$ 個錯誤。",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "errorsCountOne": {
+    "description": "Error count line when exactly one error is recorded.",
+    "message": "此裝置上記錄了 $count$ 個錯誤。",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "errorsHeading": {
+    "description": "Section heading: recorded errors.",
+    "message": "收集到的錯誤"
+  },
+  "errorsNone": {
+    "description": "Shown when the error list is empty.",
+    "message": "沒有記錄到錯誤。"
+  },
+  "errorsNote": {
+    "description": "Note in the errors section.",
+    "message": "如果捲軸本身出錯，只會記錄在這裡、只在此裝置上 — 不會傳送到任何地方。如果覺得有問題，把清單複製到錯誤報告裡。"
+  },
+  "explainArrowStep": {
+    "description": "Plain-language explanation under the arrow step picker.",
+    "message": "點一下箭頭按鈕，頁面跳多遠。小跳、中跳或大跳。"
+  },
+  "explainArrows": {
+    "description": "Plain-language explanation under the arrows toggle.",
+    "message": "每個捲軸兩端的大三角形按鈕。點一下，頁面就跳一點。如果只想要滑塊，就關掉它們。"
+  },
+  "explainAutoHide": {
+    "description": "Plain-language explanation under the auto-hide toggle.",
+    "message": "安靜 3 秒後，捲軸會淡出，這樣閱讀時不會分心。捲動或觸摸邊緣，它們馬上回來。"
+  },
+  "explainCustomColor": {
+    "description": "Plain-language explanation under the custom color picker.",
+    "message": "選任何你喜歡的顏色，或輸入它的十六進位代碼 — 每個顏色都有的秘密名字，比如亮粉色是 #FF1E89。"
+  },
+  "explainEnabled": {
+    "description": "Plain-language explanation under the master switch.",
+    "message": "大開關。開啟表示你會得到大而容易抓的捲軸。關閉表示瀏覽器自己的細捲軸回來。"
+  },
+  "explainHPosition": {
+    "description": "Plain-language explanation under the horizontal position picker.",
+    "message": "左右捲軸在哪裡。底部是正常的。頂部讓它遠離底部的聊天框和影片控制項。"
+  },
+  "explainHorizontal": {
+    "description": "Plain-language explanation under the horizontal toggle.",
+    "message": "底部的捲軸，讓頁面左右移動。只有頁面太寬裝不下時才會出現。"
+  },
+  "explainMinThumb": {
+    "description": "Plain-language explanation under the minimum thumb slider.",
+    "message": "在超長的頁面上，滑塊會變小。這是它允許變到的最小尺寸，所以它始終容易抓。"
+  },
+  "explainPalette": {
+    "description": "Plain-language explanation under the palette picker.",
+    "message": "捲軸的顏色系列。有適合各種色盲的特殊系列，還有灰階，還有你自己的顏色。"
+  },
+  "explainPausedSites": {
+    "description": "Plain-language explanation under the paused sites box.",
+    "message": "你希望粉色捲軸不要打擾你的網站，每行一個。在這些網站上，瀏覽器自己的捲軸會回來。子網域也算。"
+  },
+  "explainPosition": {
+    "description": "Plain-language explanation under the position picker.",
+    "message": "上下捲軸在哪一邊。右邊是正常的。左邊適合左手，或頁面把按鈕放在右邊時。"
+  },
+  "explainScrollDirection": {
+    "description": "Plain-language explanation under the scroll direction picker.",
+    "message": "自動表示捲軸跟隨頁面：阿拉伯語、希伯來語和烏爾都語頁面從右到左閱讀，所以捲軸會鏡像自己。相反會翻轉拖曳，就像推頁面本身一樣。"
+  },
+  "explainSpeed": {
+    "description": "Plain-language explanation under the speed slider.",
+    "message": "拖曳滑塊時頁面移動多快。半速表示頁面比你的手指移動得慢，所以更容易閱讀。"
+  },
+  "explainTooltips": {
+    "description": "Plain-language explanation under the tooltips toggle.",
+    "message": "當你把滑鼠停留或用 Tab 鍵移到每個設定上時，解釋它的小彈出說明。如果彈出視窗讓你煩，就關掉它 — 文字說明還在。"
+  },
+  "explainVertical": {
+    "description": "Plain-language explanation under the vertical toggle.",
+    "message": "側邊的捲軸，讓頁面上下移動。如果你只想要底部捲軸，就關掉它。"
+  },
+  "explainWidth": {
+    "description": "Plain-language explanation under the width slider.",
+    "message": "捲軸有多粗。越大越容易用手指抓。越小佔的頁面越少。"
+  },
+  "exportButton": {
+    "description": "Button: export settings to a file.",
+    "message": "匯出設定"
+  },
+  "footerBuiltBy": {
+    "description": "Footer credit line. Keep names, links and URLs exactly; translate 'Built by' and 'Open source'.",
+    "message": "由 Sonja Kelley 製作 · Dollhouse Deviants · 開源 (MIT)：<a href=\"https://github.com/musclehed03/deviant-pink-scrollbars\">github.com/musclehed03/deviant-pink-scrollbars</a> · <a href=\"https://dollhousedeviants.com\">dollhousedeviants.com</a>"
+  },
+  "footerNote": {
+    "description": "Footer privacy note.",
+    "message": "不收集任何資料。設定留在你的瀏覽器裡（如果你使用同步，會與你的瀏覽器帳戶同步）。錯誤留在此裝置上。"
+  },
+  "hPositionBottom": {
+    "description": "Position option: bottom edge.",
+    "message": "下邊緣"
+  },
+  "hPositionLabel": {
+    "description": "Label for the horizontal bar position picker.",
+    "message": "橫向捲軸位置"
+  },
+  "hPositionTop": {
+    "description": "Position option: top edge.",
+    "message": "上邊緣"
+  },
+  "headerSub": {
+    "description": "Sub-heading under the extension name on the options page; the version number follows. 'Dollhouse Deviants' and 'Sensory Suite' are names, keep them.",
+    "message": "Dollhouse Deviants™ Sensory Suite 控制 · 版本"
+  },
+  "hexError": {
+    "description": "Status shown when a typed hex code is not valid.",
+    "message": "十六進位需要 6 位數字，比如 #FF1E89。"
+  },
+  "importButton": {
+    "description": "Button: import settings from a file.",
+    "message": "匯入設定"
+  },
+  "importFailed": {
+    "description": "Status shown when an imported settings file cannot be read.",
+    "message": "匯入失敗 — 該檔案不是有效的設定 JSON。"
+  },
+  "incognitoHeading": {
+    "description": "Section heading: incognito / private windows.",
+    "message": "無痕模式"
+  },
+  "incognitoNote1": {
+    "description": "First paragraph of the incognito section.",
+    "message": "此擴充功能可以在無痕/私密視窗中執行，但只有你選取才行 — 瀏覽器從不讓擴充功能自己開啟它，此頁面上也沒有這個按鈕。開關在你的瀏覽器裡："
+  },
+  "incognitoNote2": {
+    "description": "Per-browser steps for allowing private windows. Keep browser names, the brave://, chrome://, edge:// and about: addresses, and the <strong> and <br> tags exactly; translate the menu words inside the <strong> tags to match the browser's own wording in that language where known.",
+    "message": "<strong>Brave:</strong> brave://extensions → Deviant Pink Scrollbars → <strong>詳細資料</strong> → <strong>在私密模式下允許</strong>。<br><strong>Chrome:</strong> chrome://extensions → 詳細資料 → <strong>在無痕模式下允許</strong>。<br><strong>Edge:</strong> edge://extensions → 詳細資料 → <strong>在 InPrivate 中允許</strong>。<br><strong>Firefox:</strong> about:addons → Deviant Pink Scrollbars → <strong>在私密視窗中執行：允許</strong>。"
+  },
+  "incognitoNote3": {
+    "description": "Last paragraph of the incognito section.",
+    "message": "設定在那裡也適用。私密頁面的錯誤從不記錄。"
+  },
+  "labelArrows": {
+    "description": "Label for the arrow buttons toggle.",
+    "message": "箭頭按鈕"
+  },
+  "labelEnabled": {
+    "description": "Label for the master on/off switch.",
+    "message": "捲軸開啟"
+  },
+  "labelHorizontal": {
+    "description": "Label for the horizontal bar toggle.",
+    "message": "橫向捲軸（下邊緣）"
+  },
+  "labelTooltips": {
+    "description": "Label for the tooltips toggle.",
+    "message": "此頁面的工具提示"
+  },
+  "labelVertical": {
+    "description": "Label for the vertical bar toggle.",
+    "message": "縱向捲軸（右邊緣）"
+  },
+  "minThumbLabel": {
+    "description": "Label for the minimum thumb slider; the pixel value follows.",
+    "message": "滑塊最小長度："
+  },
+  "pageTitle": {
+    "description": "Options page browser-tab title.",
+    "message": "Deviant Pink Scrollbars — 設定"
+  },
+  "paletteAchromatopsia": {
+    "description": "Palette option. Keep the medical terms; translate the part in parentheses.",
+    "message": "Achromatopsia / monochromacy（無顏色）"
+  },
+  "paletteCustom": {
+    "description": "Palette option: custom color.",
+    "message": "自訂 — 帶上你自己的十六進位"
+  },
+  "paletteCyan": {
+    "description": "Palette option: cyan.",
+    "message": "青色"
+  },
+  "paletteDeuteranomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Deuteranomaly（綠色弱）"
+  },
+  "paletteDeuteranopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Deuteranopia（綠色盲）"
+  },
+  "paletteGrayscale": {
+    "description": "Palette option: grayscale.",
+    "message": "灰階"
+  },
+  "paletteGroupColorblind": {
+    "description": "Group label for the color-blind palettes.",
+    "message": "色盲支援"
+  },
+  "paletteLabel": {
+    "description": "Label for the palette picker.",
+    "message": "調色盤"
+  },
+  "palettePink": {
+    "description": "Palette option. 'Deviant Pink' is the palette name, keep it; translate '(default)'.",
+    "message": "Deviant Pink（預設）"
+  },
+  "paletteProtanomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Protanomaly（紅色弱）"
+  },
+  "paletteProtanopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Protanopia（紅色盲）"
+  },
+  "paletteTritanomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Tritanomaly（藍色弱）"
+  },
+  "paletteTritanopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Tritanopia（藍色盲）"
+  },
+  "paletteWhite": {
+    "description": "Palette option: white, high contrast.",
+    "message": "白色 / 高對比度"
+  },
+  "pausedSitesLabel": {
+    "description": "Label for the paused sites text box.",
+    "message": "已暫停的網站（每行一個）"
+  },
+  "pausedSitesPlaceholder": {
+    "description": "Example sites in the paused sites box. Example domains stay the same in every language.",
+    "message": "example.com\nbank.example.org"
+  },
+  "positionLabel": {
+    "description": "Label for the vertical bar position picker.",
+    "message": "縱向捲軸位置"
+  },
+  "positionLeft": {
+    "description": "Position option: left edge.",
+    "message": "左邊緣"
+  },
+  "positionRight": {
+    "description": "Position option: right edge.",
+    "message": "右邊緣"
+  },
+  "previewLabel": {
+    "description": "Heading for the live test area.",
+    "message": "在這裡試用 — 無需離開此頁面"
+  },
+  "previewNote": {
+    "description": "Note under the test area heading.",
+    "message": "此測試框以實際大小、在你選取的一側使用你的設定。拖曳滑塊，點箭頭，檢查握感和速度 — 在上面更改任何設定，測試框就會在這裡隨之更改。"
+  },
+  "reportErrorButton": {
+    "description": "Button: open a bug report form.",
+    "message": "報告錯誤（免費）"
+  },
+  "resetButton": {
+    "description": "Button: reset all settings.",
+    "message": "重設為預設值"
+  },
+  "saveFailed": {
+    "description": "Status shown when saving fails; the browser's error wording follows.",
+    "message": "無法儲存：$error$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "QUOTA_BYTES quota exceeded"
+      }
+    }
+  },
+  "savedOk": {
+    "description": "Status shown after settings save.",
+    "message": "已儲存 — 開啟的頁面馬上更新。"
+  },
+  "scrollDirectionAuto": {
+    "description": "Scroll direction option: automatic.",
+    "message": "自動 — 跟隨頁面方向（支援 RTL）"
+  },
+  "scrollDirectionLabel": {
+    "description": "Label for the scroll direction picker.",
+    "message": "捲動方向"
+  },
+  "scrollDirectionNormal": {
+    "description": "Scroll direction option: normal.",
+    "message": "正常"
+  },
+  "scrollDirectionOpposite": {
+    "description": "Scroll direction option: opposite.",
+    "message": "相反（自然捲動）"
+  },
+  "speedFaster": {
+    "description": "Drag speed wording.",
+    "message": "更快 ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.75"
+      }
+    }
+  },
+  "speedFull": {
+    "description": "Drag speed wording for full speed.",
+    "message": "全速"
+  },
+  "speedHalf": {
+    "description": "Drag speed wording for the default half speed.",
+    "message": "半速"
+  },
+  "speedLabel": {
+    "description": "Label for the drag speed slider; the speed wording follows.",
+    "message": "拖曳速度："
+  },
+  "speedSlow": {
+    "description": "Drag speed wording.",
+    "message": "慢 ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.4"
+      }
+    }
+  },
+  "speedVerySlow": {
+    "description": "Drag speed wording for the slowest settings.",
+    "message": "很慢 ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.25"
+      }
+    }
+  },
+  "suggestButton": {
+    "description": "Button: open a suggestion form.",
+    "message": "建議功能（免費）"
+  },
+  "suggestTitle": {
+    "description": "Pre-filled GitHub issue title for a suggestion.",
+    "message": "建議"
+  },
+  "suggestWhatHelps": {
+    "description": "Suggestion form prompt.",
+    "message": "什麼會有幫助："
+  },
+  "suggestWhoHelps": {
+    "description": "Suggestion form prompt.",
+    "message": "它幫助誰 / 什麼時候："
+  },
+  "suiteHeading": {
+    "description": "Section heading. 'Sensory Suite' is the name of the settings suite, keep it.",
+    "message": "Sensory Suite"
+  },
+  "suiteNote": {
+    "description": "Intro paragraph on the options page.",
+    "message": "為手指、觸控螢幕、光敏感、色盲，以及閱讀時無法承受額外刺激的大腦而建。更改會自動儲存，並立即套用到開啟的頁面。"
+  },
+  "supportHeading": {
+    "description": "Section heading: support the developer.",
+    "message": "支援開發者 — 免費，由你選擇"
+  },
+  "supportNote1": {
+    "description": "First paragraph of the support section.",
+    "message": "此擴充功能免費且不收集任何東西。如果你想幫忙，你可以 — 完全由你選擇，在你按下按鈕並自己完成表單之前，不會傳送任何東西："
+  },
+  "supportNote2": {
+    "description": "Second paragraph of the support section. Keep the <strong> tags around the translated 'Copy errors' button name.",
+    "message": "報告錯誤只會附上你貼上的內容 — 如果你想包含已記錄的清單，先使用下面的<strong>複製錯誤</strong>。捐贈可能會在以後推出；現在，一份好的錯誤報告或建議就是最好的支援。❤️"
+  },
+  "testAreaLabel": {
+    "description": "Accessible label for the test box.",
+    "message": "捲軸測試區域。拖曳粉色滑塊或使用箭頭鍵。"
+  },
+  "testLine": {
+    "description": "One line of filler text inside the test box.",
+    "message": "第 $num$ 行 — 拖曳粉色滑塊，點一個箭頭，感受速度。這一行故意很寬，這樣橫向捲軸有地方可去 → → →",
+    "placeholders": {
+      "num": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "testReadout": {
+    "description": "Status line under the test box reporting the test scroll position.",
+    "message": "測試位置：向下 $down$%，橫向 $across$% · 捲軸 $width$px · 拖曳速度 $speed$。",
+    "placeholders": {
+      "across": {
+        "content": "$2",
+        "example": "10"
+      },
+      "down": {
+        "content": "$1",
+        "example": "25"
+      },
+      "speed": {
+        "content": "$4",
+        "example": "half speed"
+      },
+      "width": {
+        "content": "$3",
+        "example": "50"
+      }
+    }
+  },
+  "testScrollDown": {
+    "description": "Accessible label for the test down arrow.",
+    "message": "測試向下捲動"
+  },
+  "testScrollLeft": {
+    "description": "Accessible label for the test left arrow.",
+    "message": "測試向左捲動"
+  },
+  "testScrollRight": {
+    "description": "Accessible label for the test right arrow.",
+    "message": "測試向右捲動"
+  },
+  "testScrollUp": {
+    "description": "Accessible label for the test up arrow.",
+    "message": "測試向上捲動"
+  },
+  "tipArrowStep": {
+    "description": "Tooltip for the arrow step picker.",
+    "message": "選擇更大的跳躍會讓每次點箭頭時頁面移動得更遠。"
+  },
+  "tipArrows": {
+    "description": "Tooltip for the arrow buttons toggle.",
+    "message": "開啟此項會在每個捲軸的兩端放上大而可點按的三角形按鈕。"
+  },
+  "tipAutoHide": {
+    "description": "Tooltip for the auto-hide toggle.",
+    "message": "開啟此項會在安靜 3 秒後讓捲軸淡出。捲動或觸摸邊緣會讓它們回來。拖曳時它們從不隱藏。"
+  },
+  "tipClearErrors": {
+    "description": "Tooltip for the clear errors button.",
+    "message": "從此裝置刪除已記錄的錯誤。"
+  },
+  "tipCopyErrors": {
+    "description": "Tooltip for the copy errors button.",
+    "message": "複製錯誤清單，這樣你可以把它貼到錯誤報告裡。"
+  },
+  "tipCustomColor": {
+    "description": "Tooltip for the custom color picker.",
+    "message": "在這裡選顏色會把滑塊塗成那個確切的顏色。你也可以在它旁邊輸入十六進位代碼。"
+  },
+  "tipCustomColorHex": {
+    "description": "Tooltip for the hex code field.",
+    "message": "輸入像 #FF1E89 這樣的十六進位代碼並按 Tab，會把滑塊塗成那個確切的顏色。"
+  },
+  "tipEnabled": {
+    "description": "Tooltip for the master switch.",
+    "message": "開啟此項會在每個頁面上給你大而手指大小的捲軸。關閉它會讓瀏覽器的細捲軸回來。"
+  },
+  "tipExport": {
+    "description": "Tooltip for the export button.",
+    "message": "把你的設定下載為一個檔案，你可以保留或分享。"
+  },
+  "tipHPosition": {
+    "description": "Tooltip for the horizontal bar position picker.",
+    "message": "選擇頂部會把左右捲軸移到上邊緣，遠離聊天框。選擇底部會把它放回去。"
+  },
+  "tipHorizontal": {
+    "description": "Tooltip for the horizontal bar toggle.",
+    "message": "開啟此項會顯示用於左右移動的底部捲軸，但只有頁面太寬時才會顯示。"
+  },
+  "tipImport": {
+    "description": "Tooltip for the import button.",
+    "message": "從你以前匯出的檔案載入設定。"
+  },
+  "tipMinThumb": {
+    "description": "Tooltip for the minimum thumb slider.",
+    "message": "向右滑動，滑塊就永遠不會小於那個尺寸，即使在超長頁面上也是如此。"
+  },
+  "tipPalette": {
+    "description": "Tooltip for the palette picker.",
+    "message": "選擇一個顏色系列會馬上重新著色捲軸。色盲系列的設計讓滑塊始終從軌道中突出。"
+  },
+  "tipPausedSites": {
+    "description": "Tooltip for the paused sites text box.",
+    "message": "在這裡輸入一個網站會關閉該網站上的粉色捲軸，並讓它的正常捲軸回來。每行一個網站。"
+  },
+  "tipPosition": {
+    "description": "Tooltip for the vertical bar position picker.",
+    "message": "選擇左邊會把側邊捲軸移到左邊緣。選擇右邊會把它放回大多數人期望的地方。"
+  },
+  "tipReportError": {
+    "description": "Tooltip for the report button.",
+    "message": "開啟一份預先填寫的錯誤報告。在你在那裡提交之前，不會傳送任何東西。"
+  },
+  "tipReset": {
+    "description": "Tooltip for the reset button.",
+    "message": "回到 50px Deviant Pink，半速，全部開啟。"
+  },
+  "tipScrollDirection": {
+    "description": "Tooltip for the scroll direction picker.",
+    "message": "自動會在像阿拉伯語這樣的從右到左頁面上鏡像捲軸。相反會翻轉拖曳，讓它感覺像在推頁面。"
+  },
+  "tipSpeed": {
+    "description": "Tooltip for the drag speed slider.",
+    "message": "向左滑動，頁面比你的手指移動得慢，更容易閱讀。向右滑動為全速。"
+  },
+  "tipSuggest": {
+    "description": "Tooltip for the suggest button.",
+    "message": "開啟一份預先填寫的建議表單。在你在那裡提交之前，不會傳送任何東西。"
+  },
+  "tipTooltips": {
+    "description": "Tooltip for the tooltips toggle.",
+    "message": "開啟此項會顯示像這樣的小彈出說明。每個設定下面的文字說明始終保留。"
+  },
+  "tipVertical": {
+    "description": "Tooltip for the vertical bar toggle.",
+    "message": "開啟此項會顯示用於上下移動的側邊捲軸。"
+  },
+  "tipWidth": {
+    "description": "Tooltip for the width slider.",
+    "message": "向右滑動，捲軸會變得更粗、更容易抓。向左滑動，它佔的空間更少。"
+  },
+  "widthLabel": {
+    "description": "Label for the width slider; the pixel value follows.",
+    "message": "捲軸寬度："
+  }
+}

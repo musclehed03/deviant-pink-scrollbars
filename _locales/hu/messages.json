@@ -1,0 +1,646 @@
+{
+  "appDesc": {
+    "description": "Extension description shown in the browser's extension manager and store listings.",
+    "message": "Ujjnyi méretű rózsaszín görgetősávok nagy nyílgombokkal minden weboldalon, a rendszerablakokhoz illően."
+  },
+  "appName": {
+    "description": "Extension name. Brand name, do not translate.",
+    "message": "Deviant Pink Scrollbars"
+  },
+  "arrowStepLabel": {
+    "description": "Label for the arrow step picker.",
+    "message": "Nyílgomb lépése"
+  },
+  "arrowStepLarge": {
+    "description": "Arrow step option: large.",
+    "message": "Nagy ugrás"
+  },
+  "arrowStepMedium": {
+    "description": "Arrow step option: medium; translate '(default)'.",
+    "message": "Közepes ugrás (alapértelmezett)"
+  },
+  "arrowStepSmall": {
+    "description": "Arrow step option: small.",
+    "message": "Kis ugrás"
+  },
+  "autoHideLabel": {
+    "description": "Label for the auto-hide toggle.",
+    "message": "Automatikus elrejtés tétlenségkor"
+  },
+  "bugRecordedErrors": {
+    "description": "Bug report form prompt. 'Copy errors' is the button name; use its translation.",
+    "message": "Rögzített hibák (illessze be a Hibák másolása gombbal, ha szeretné csatolni):"
+  },
+  "bugSettings": {
+    "description": "Bug report line describing the current settings. The palette value is an internal palette name and stays as-is.",
+    "message": "Beállítások: sáv $width$px, paletta $palette$, húzási sebesség $speed$",
+    "placeholders": {
+      "palette": {
+        "content": "$2",
+        "example": "pink"
+      },
+      "speed": {
+        "content": "$3",
+        "example": "0.5"
+      },
+      "width": {
+        "content": "$1",
+        "example": "50"
+      }
+    }
+  },
+  "bugTitle": {
+    "description": "Pre-filled GitHub issue title for a bug report.",
+    "message": "Hibajelentés"
+  },
+  "bugWhatExpected": {
+    "description": "Bug report form prompt.",
+    "message": "Ezt vártam:"
+  },
+  "bugWhatHappened": {
+    "description": "Bug report form prompt.",
+    "message": "Ez történt:"
+  },
+  "clearErrorsButton": {
+    "description": "Button: delete the recorded errors.",
+    "message": "Hibák törlése"
+  },
+  "copiedOk": {
+    "description": "Status after copying the error list.",
+    "message": "Másolva — illessze be egy hibajelentésbe."
+  },
+  "copyErrorsButton": {
+    "description": "Button: copy the error list.",
+    "message": "Hibák másolása"
+  },
+  "copyFailed": {
+    "description": "Status when copying the error list fails.",
+    "message": "A másolás nem sikerült — jelölje ki a listát, és másolja kézzel."
+  },
+  "customColorHexLabel": {
+    "description": "Accessible label for the hex code text field.",
+    "message": "Egyéni szín hex kódja"
+  },
+  "customColorLabel": {
+    "description": "Label for the custom color picker.",
+    "message": "Egyéni csúszka színe"
+  },
+  "errorAt": {
+    "description": "Word before the file name in an error list entry.",
+    "message": "hely:"
+  },
+  "errorListLabel": {
+    "description": "Accessible label for the error list.",
+    "message": "Rögzített hibák"
+  },
+  "errorPage": {
+    "description": "Word before the page address in an error list entry.",
+    "message": "oldal"
+  },
+  "errorSeenTimes": {
+    "description": "Note in the error list when the same error happened more than once.",
+    "message": "($count$-szor láttuk)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "errorsCopyHeader": {
+    "description": "First line of the copied error list. Brand name stays.",
+    "message": "Deviant Pink Scrollbars hibák:"
+  },
+  "errorsCountMany": {
+    "description": "Error count line when more than one error is recorded.",
+    "message": "$count$ hiba rögzítve ezen az eszközön.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "errorsCountOne": {
+    "description": "Error count line when exactly one error is recorded.",
+    "message": "$count$ hiba rögzítve ezen az eszközön.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "errorsHeading": {
+    "description": "Section heading: recorded errors.",
+    "message": "Összegyűjtött hibák"
+  },
+  "errorsNone": {
+    "description": "Shown when the error list is empty.",
+    "message": "Nincs rögzített hiba."
+  },
+  "errorsNote": {
+    "description": "Note in the errors section.",
+    "message": "Ha maga a görgetősáv hibába ütközik, az itt, csak ezen az eszközön kerül feljegyzésre — soha nem küldjük el sehová. Másolja a listát egy hibajelentésbe, ha valami rossznak tűnik."
+  },
+  "explainArrowStep": {
+    "description": "Plain-language explanation under the arrow step picker.",
+    "message": "Milyen messzire ugrik az oldal egy nyílgomb érintésére. Kis ugrás, közepes ugrás vagy nagy ugrás."
+  },
+  "explainArrows": {
+    "description": "Plain-language explanation under the arrows toggle.",
+    "message": "A nagy háromszög gombok minden sáv végén. Érintse meg az egyiket, és az oldal egy kicsit ugrik. Kapcsolja ki őket, ha csak a csúszkát szeretné."
+  },
+  "explainAutoHide": {
+    "description": "Plain-language explanation under the auto-hide toggle.",
+    "message": "A sávok 3 csendes másodperc után elhalványulnak, hogy semmi ne vonja el a figyelmét olvasás közben. Görgessen vagy érintse meg a szélét, és azonnal visszajönnek."
+  },
+  "explainCustomColor": {
+    "description": "Plain-language explanation under the custom color picker.",
+    "message": "Válasszon bármilyen színt, vagy írja be a hex kódját — minden szín titkos nevét, például #FF1E89 a forró rózsaszínhez."
+  },
+  "explainEnabled": {
+    "description": "Plain-language explanation under the master switch.",
+    "message": "A nagy kapcsoló. Be azt jelenti, hogy megkapja a nagy, könnyen megfogható sávokat. Ki azt jelenti, hogy visszajönnek a böngésző saját vékony sávjai."
+  },
+  "explainHPosition": {
+    "description": "Plain-language explanation under the horizontal position picker.",
+    "message": "Hol van a balra-jobbra sáv. Alul a szokásos. Felül távol tartja az alul lévő csevegődobozoktól és videóvezérlőktől."
+  },
+  "explainHorizontal": {
+    "description": "Plain-language explanation under the horizontal toggle.",
+    "message": "Az alsó sáv, amely balra és jobbra mozgatja az oldalt. Csak akkor jelenik meg, ha az oldal túl széles ahhoz, hogy elférjen."
+  },
+  "explainMinThumb": {
+    "description": "Plain-language explanation under the minimum thumb slider.",
+    "message": "Egy nagyon hosszú oldalon a csúszka összezsugorodik. Ez a legkisebb méret, amelyet elérhet, így mindig megfogható marad."
+  },
+  "explainPalette": {
+    "description": "Plain-language explanation under the palette picker.",
+    "message": "A sávok színcsaládja. Vannak különleges készletek mindenféle színvaksághoz, plusz szürkeárnyalatos, plusz a saját színe."
+  },
+  "explainPausedSites": {
+    "description": "Plain-language explanation under the paused sites box.",
+    "message": "Oldalak, ahol azt szeretné, hogy a rózsaszín sávok békén hagyják, soronként egy. Azokon az oldalakon visszajönnek a böngésző saját sávjai. Az aldomainok is számítanak."
+  },
+  "explainPosition": {
+    "description": "Plain-language explanation under the position picker.",
+    "message": "Melyik oldalon van a fel-le sáv. Jobbra a szokásos. Balra jó bal kézhez, vagy ha egy oldal a gombjait jobbra teszi."
+  },
+  "explainScrollDirection": {
+    "description": "Plain-language explanation under the scroll direction picker.",
+    "message": "Az Automatikus azt jelenti, hogy a sáv követi az oldalt: az arab, héber és urdu oldalak jobbról balra olvashatók, így a sáv tükröződik. Az Ellentétes megfordítja a húzást, mintha magát az oldalt tolná."
+  },
+  "explainSpeed": {
+    "description": "Plain-language explanation under the speed slider.",
+    "message": "Milyen gyorsan mozog az oldal, amikor húzza a csúszkát. A fél sebesség azt jelenti, hogy az oldal lassabban mozog, mint az ujja, így könnyebb olvasni."
+  },
+  "explainTooltips": {
+    "description": "Plain-language explanation under the tooltips toggle.",
+    "message": "A kis felugró jegyzetek, amelyek elmagyarázzák az egyes beállításokat, amikor fölé viszi az egeret vagy tabulátorral odaér. Kapcsolja ki, ha zavarják a felugrók — az írott magyarázatok maradnak."
+  },
+  "explainVertical": {
+    "description": "Plain-language explanation under the vertical toggle.",
+    "message": "Az oldalsó sáv, amely fel és le mozgatja az oldalt. Kapcsolja ki, ha csak az alsó sávot szeretné."
+  },
+  "explainWidth": {
+    "description": "Plain-language explanation under the width slider.",
+    "message": "Milyen vastag a sáv. Nagyobb könnyebben megfogható ujjal. Kisebb kevesebb helyet foglal az oldalon."
+  },
+  "exportButton": {
+    "description": "Button: export settings to a file.",
+    "message": "Beállítások exportálása"
+  },
+  "footerBuiltBy": {
+    "description": "Footer credit line. Keep names, links and URLs exactly; translate 'Built by' and 'Open source'.",
+    "message": "Készítette Sonja Kelley · Dollhouse Deviants · Nyílt forráskód (MIT): <a href=\"https://github.com/musclehed03/deviant-pink-scrollbars\">github.com/musclehed03/deviant-pink-scrollbars</a> · <a href=\"https://dollhousedeviants.com\">dollhousedeviants.com</a>"
+  },
+  "footerNote": {
+    "description": "Footer privacy note.",
+    "message": "Nem gyűjtünk adatot. A beállítások a böngészőjében maradnak (és szinkronizálódnak a böngészőfiókjával, ha használ szinkront). A hibák ezen az eszközön maradnak."
+  },
+  "hPositionBottom": {
+    "description": "Position option: bottom edge.",
+    "message": "Alsó szél"
+  },
+  "hPositionLabel": {
+    "description": "Label for the horizontal bar position picker.",
+    "message": "Vízszintes sáv helye"
+  },
+  "hPositionTop": {
+    "description": "Position option: top edge.",
+    "message": "Felső szél"
+  },
+  "headerSub": {
+    "description": "Sub-heading under the extension name on the options page; the version number follows. 'Dollhouse Deviants' and 'Sensory Suite' are names, keep them.",
+    "message": "Dollhouse Deviants™ Sensory Suite vezérlők · verzió"
+  },
+  "hexError": {
+    "description": "Status shown when a typed hex code is not valid.",
+    "message": "A hexhez 6 számjegy kell, például #FF1E89."
+  },
+  "importButton": {
+    "description": "Button: import settings from a file.",
+    "message": "Beállítások importálása"
+  },
+  "importFailed": {
+    "description": "Status shown when an imported settings file cannot be read.",
+    "message": "Az importálás nem sikerült — ez a fájl nem érvényes beállítás JSON."
+  },
+  "incognitoHeading": {
+    "description": "Section heading: incognito / private windows.",
+    "message": "Inkognitó"
+  },
+  "incognitoNote1": {
+    "description": "First paragraph of the incognito section.",
+    "message": "Ez a bővítmény futhat inkognitó/privát ablakokban, de csak ha Ön választja ki — a böngészők soha nem engedik, hogy egy bővítmény ezt magától bekapcsolja, és ezen az oldalon nincs gomb hozzá. A kapcsoló a böngészőjében van:"
+  },
+  "incognitoNote2": {
+    "description": "Per-browser steps for allowing private windows. Keep browser names, the brave://, chrome://, edge:// and about: addresses, and the <strong> and <br> tags exactly; translate the menu words inside the <strong> tags to match the browser's own wording in that language where known.",
+    "message": "<strong>Brave:</strong> brave://extensions → Deviant Pink Scrollbars → <strong>Részletek</strong> → <strong>Engedélyezés privát módban</strong>.<br><strong>Chrome:</strong> chrome://extensions → Részletek → <strong>Engedélyezés inkognitómódban</strong>.<br><strong>Edge:</strong> edge://extensions → Részletek → <strong>Engedélyezés InPrivate módban</strong>.<br><strong>Firefox:</strong> about:addons → Deviant Pink Scrollbars → <strong>Futtatás privát ablakokban: Engedélyezés</strong>."
+  },
+  "incognitoNote3": {
+    "description": "Last paragraph of the incognito section.",
+    "message": "A beállítások ott is érvényesek. Privát oldalakról soha nem rögzítünk hibákat."
+  },
+  "labelArrows": {
+    "description": "Label for the arrow buttons toggle.",
+    "message": "Nyílgombok"
+  },
+  "labelEnabled": {
+    "description": "Label for the master on/off switch.",
+    "message": "Görgetősávok be"
+  },
+  "labelHorizontal": {
+    "description": "Label for the horizontal bar toggle.",
+    "message": "Vízszintes sáv (alsó szél)"
+  },
+  "labelTooltips": {
+    "description": "Label for the tooltips toggle.",
+    "message": "Eszköztippek ezen az oldalon"
+  },
+  "labelVertical": {
+    "description": "Label for the vertical bar toggle.",
+    "message": "Függőleges sáv (jobb szél)"
+  },
+  "minThumbLabel": {
+    "description": "Label for the minimum thumb slider; the pixel value follows.",
+    "message": "Csúszka legkisebb hossza:"
+  },
+  "pageTitle": {
+    "description": "Options page browser-tab title.",
+    "message": "Deviant Pink Scrollbars — Beállítások"
+  },
+  "paletteAchromatopsia": {
+    "description": "Palette option. Keep the medical terms; translate the part in parentheses.",
+    "message": "Achromatopsia / monochromacy (nincs szín)"
+  },
+  "paletteCustom": {
+    "description": "Palette option: custom color.",
+    "message": "Egyéni — hozza a saját hexét"
+  },
+  "paletteCyan": {
+    "description": "Palette option: cyan.",
+    "message": "Cián"
+  },
+  "paletteDeuteranomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Deuteranomaly (zöld-gyenge)"
+  },
+  "paletteDeuteranopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Deuteranopia (zöld-vak)"
+  },
+  "paletteGrayscale": {
+    "description": "Palette option: grayscale.",
+    "message": "Szürkeárnyalatos"
+  },
+  "paletteGroupColorblind": {
+    "description": "Group label for the color-blind palettes.",
+    "message": "Színvakság támogatása"
+  },
+  "paletteLabel": {
+    "description": "Label for the palette picker.",
+    "message": "Színpaletta"
+  },
+  "palettePink": {
+    "description": "Palette option. 'Deviant Pink' is the palette name, keep it; translate '(default)'.",
+    "message": "Deviant Pink (alapértelmezett)"
+  },
+  "paletteProtanomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Protanomaly (vörös-gyenge)"
+  },
+  "paletteProtanopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Protanopia (vörös-vak)"
+  },
+  "paletteTritanomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Tritanomaly (kék-gyenge)"
+  },
+  "paletteTritanopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Tritanopia (kék-vak)"
+  },
+  "paletteWhite": {
+    "description": "Palette option: white, high contrast.",
+    "message": "Fehér / nagy kontraszt"
+  },
+  "pausedSitesLabel": {
+    "description": "Label for the paused sites text box.",
+    "message": "Szüneteltetett oldalak (soronként egy)"
+  },
+  "pausedSitesPlaceholder": {
+    "description": "Example sites in the paused sites box. Example domains stay the same in every language.",
+    "message": "example.com\nbank.example.org"
+  },
+  "positionLabel": {
+    "description": "Label for the vertical bar position picker.",
+    "message": "Függőleges sáv helye"
+  },
+  "positionLeft": {
+    "description": "Position option: left edge.",
+    "message": "Bal szél"
+  },
+  "positionRight": {
+    "description": "Position option: right edge.",
+    "message": "Jobb szél"
+  },
+  "previewLabel": {
+    "description": "Heading for the live test area.",
+    "message": "Próbálja ki itt — nem kell elhagynia ezt az oldalt"
+  },
+  "previewNote": {
+    "description": "Note under the test area heading.",
+    "message": "Ez a tesztmező a beállításait használja valós méretben, az Ön által választott oldalon. Húzza a csúszkákat, érintse meg a nyilakat, ellenőrizze a fogást és a sebességet — változtasson bármely fenti beállításon, és a tesztmező vele változik, itt helyben."
+  },
+  "reportErrorButton": {
+    "description": "Button: open a bug report form.",
+    "message": "Hiba jelentése (ingyenes)"
+  },
+  "resetButton": {
+    "description": "Button: reset all settings.",
+    "message": "Visszaállítás alapértelmezettre"
+  },
+  "saveFailed": {
+    "description": "Status shown when saving fails; the browser's error wording follows.",
+    "message": "Nem sikerült menteni: $error$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "QUOTA_BYTES quota exceeded"
+      }
+    }
+  },
+  "savedOk": {
+    "description": "Status shown after settings save.",
+    "message": "Mentve — a nyitott oldalak azonnal frissülnek."
+  },
+  "scrollDirectionAuto": {
+    "description": "Scroll direction option: automatic.",
+    "message": "Automatikus — követi az oldal irányát (RTL-tudatos)"
+  },
+  "scrollDirectionLabel": {
+    "description": "Label for the scroll direction picker.",
+    "message": "Görgetési irány"
+  },
+  "scrollDirectionNormal": {
+    "description": "Scroll direction option: normal.",
+    "message": "Normál"
+  },
+  "scrollDirectionOpposite": {
+    "description": "Scroll direction option: opposite.",
+    "message": "Ellentétes (természetes görgetés)"
+  },
+  "speedFaster": {
+    "description": "Drag speed wording.",
+    "message": "gyorsabb ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.75"
+      }
+    }
+  },
+  "speedFull": {
+    "description": "Drag speed wording for full speed.",
+    "message": "teljes sebesség"
+  },
+  "speedHalf": {
+    "description": "Drag speed wording for the default half speed.",
+    "message": "fél sebesség"
+  },
+  "speedLabel": {
+    "description": "Label for the drag speed slider; the speed wording follows.",
+    "message": "Húzási sebesség:"
+  },
+  "speedSlow": {
+    "description": "Drag speed wording.",
+    "message": "lassú ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.4"
+      }
+    }
+  },
+  "speedVerySlow": {
+    "description": "Drag speed wording for the slowest settings.",
+    "message": "nagyon lassú ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.25"
+      }
+    }
+  },
+  "suggestButton": {
+    "description": "Button: open a suggestion form.",
+    "message": "Funkció javaslása (ingyenes)"
+  },
+  "suggestTitle": {
+    "description": "Pre-filled GitHub issue title for a suggestion.",
+    "message": "Javaslat"
+  },
+  "suggestWhatHelps": {
+    "description": "Suggestion form prompt.",
+    "message": "Mi segítene:"
+  },
+  "suggestWhoHelps": {
+    "description": "Suggestion form prompt.",
+    "message": "Kinek segít / mikor:"
+  },
+  "suiteHeading": {
+    "description": "Section heading. 'Sensory Suite' is the name of the settings suite, keep it.",
+    "message": "Sensory Suite"
+  },
+  "suiteNote": {
+    "description": "Intro paragraph on the options page.",
+    "message": "Ujjakhoz, érintőképernyőkhöz, fényérzékenységhez, színvaksághoz és olyan agyakhoz készült, amelyek olvasás közben nem bírják a plusz ingereket. A változások automatikusan mentődnek, és azonnal érvényesek a nyitott oldalakon."
+  },
+  "supportHeading": {
+    "description": "Section heading: support the developer.",
+    "message": "Támogassa a fejlesztőt — ingyen, saját döntésből"
+  },
+  "supportNote1": {
+    "description": "First paragraph of the support section.",
+    "message": "Ez a bővítmény ingyenes, és nem gyűjt semmit. Ha szeretne segíteni, megteheti — teljesen saját döntésből, semmi nem küldődik el, hacsak meg nem nyom egy gombot és maga be nem fejezi az űrlapot:"
+  },
+  "supportNote2": {
+    "description": "Second paragraph of the support section. Keep the <strong> tags around the translated 'Copy errors' button name.",
+    "message": "A hibajelentés csak azt csatolja, amit beilleszt — használja először az alábbi <strong>Hibák másolása</strong> gombot, ha szeretné, hogy a rögzített lista is benne legyen. Adományok később jöhetnek; egyelőre egy jó hibajelentés vagy javaslat a legjobb támogatás. ❤️"
+  },
+  "testAreaLabel": {
+    "description": "Accessible label for the test box.",
+    "message": "Görgetősáv tesztterület. Húzza a rózsaszín csúszkákat, vagy használja a nyílbillentyűket."
+  },
+  "testLine": {
+    "description": "One line of filler text inside the test box.",
+    "message": "$num$. sor — húzza a rózsaszín csúszkát, érintsen meg egy nyilat, érezze a sebességet. Ez a sor szándékosan szélesre fut, hogy az oldalsó sávnak legyen hová mennie → → →",
+    "placeholders": {
+      "num": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "testReadout": {
+    "description": "Status line under the test box reporting the test scroll position.",
+    "message": "Teszt helyzete: le $down$%, át $across$% · sáv $width$px · húzási sebesség $speed$.",
+    "placeholders": {
+      "across": {
+        "content": "$2",
+        "example": "10"
+      },
+      "down": {
+        "content": "$1",
+        "example": "25"
+      },
+      "speed": {
+        "content": "$4",
+        "example": "half speed"
+      },
+      "width": {
+        "content": "$3",
+        "example": "50"
+      }
+    }
+  },
+  "testScrollDown": {
+    "description": "Accessible label for the test down arrow.",
+    "message": "Teszt görgetés le"
+  },
+  "testScrollLeft": {
+    "description": "Accessible label for the test left arrow.",
+    "message": "Teszt görgetés balra"
+  },
+  "testScrollRight": {
+    "description": "Accessible label for the test right arrow.",
+    "message": "Teszt görgetés jobbra"
+  },
+  "testScrollUp": {
+    "description": "Accessible label for the test up arrow.",
+    "message": "Teszt görgetés fel"
+  },
+  "tipArrowStep": {
+    "description": "Tooltip for the arrow step picker.",
+    "message": "Nagyobb ugrás választása esetén minden nyílérintés messzebbre mozgatja az oldalt."
+  },
+  "tipArrows": {
+    "description": "Tooltip for the arrow buttons toggle.",
+    "message": "Ennek bekapcsolása nagy, megérinthető háromszög gombokat tesz minden sáv végére."
+  },
+  "tipAutoHide": {
+    "description": "Tooltip for the auto-hide toggle.",
+    "message": "Ennek bekapcsolása 3 csendes másodperc után elhalványítja a sávokat. A görgetés vagy a szél érintése visszahozza őket. Húzás közben soha nem rejtőznek el."
+  },
+  "tipClearErrors": {
+    "description": "Tooltip for the clear errors button.",
+    "message": "Törölje a rögzített hibákat erről az eszközről."
+  },
+  "tipCopyErrors": {
+    "description": "Tooltip for the copy errors button.",
+    "message": "Másolja a hibalistát, hogy beilleszthesse egy hibajelentésbe."
+  },
+  "tipCustomColor": {
+    "description": "Tooltip for the custom color picker.",
+    "message": "Ha itt színt választ, a csúszka pontosan arra a színre festődik. Mellette hex kódot is beírhat."
+  },
+  "tipCustomColorHex": {
+    "description": "Tooltip for the hex code field.",
+    "message": "Ha beír egy hex kódot, például #FF1E89, és megnyomja a Tabot, a csúszka pontosan arra a színre festődik."
+  },
+  "tipEnabled": {
+    "description": "Tooltip for the master switch.",
+    "message": "Ennek bekapcsolása nagy, ujjnyi sávokat ad minden oldalon. Kikapcsolása visszahozza a böngésző vékony sávjait."
+  },
+  "tipExport": {
+    "description": "Tooltip for the export button.",
+    "message": "Töltse le beállításait fájlként, amelyet megőrizhet vagy megoszthat."
+  },
+  "tipHPosition": {
+    "description": "Tooltip for the horizontal bar position picker.",
+    "message": "A Felül választása a balra-jobbra sávot a felső szélre teszi, távol a csevegődobozoktól. Az Alul választása visszateszi."
+  },
+  "tipHorizontal": {
+    "description": "Tooltip for the horizontal bar toggle.",
+    "message": "Ennek bekapcsolása megmutatja az alsó sávot balra és jobbra mozgáshoz, de csak ha az oldal túl széles."
+  },
+  "tipImport": {
+    "description": "Tooltip for the import button.",
+    "message": "Töltsön be beállításokat egy korábban exportált fájlból."
+  },
+  "tipMinThumb": {
+    "description": "Tooltip for the minimum thumb slider.",
+    "message": "Csúsztassa jobbra, és a csúszka soha nem zsugorodik e méret alá, még nagyon hosszú oldalakon sem."
+  },
+  "tipPalette": {
+    "description": "Tooltip for the palette picker.",
+    "message": "Színkészlet választása azonnal átszínezi a sávokat. A színvak készletek úgy készültek, hogy a csúszka mindig kitűnjön a sávból."
+  },
+  "tipPausedSites": {
+    "description": "Tooltip for the paused sites text box.",
+    "message": "Ha ide beír egy oldalt, a rózsaszín sávok kikapcsolnak azon az oldalon, és visszajönnek a normál sávjai. Soronként egy oldal."
+  },
+  "tipPosition": {
+    "description": "Tooltip for the vertical bar position picker.",
+    "message": "A Bal választása az oldalsó sávot a bal szélre teszi. A Jobb választása visszateszi oda, ahol a legtöbben várják."
+  },
+  "tipReportError": {
+    "description": "Tooltip for the report button.",
+    "message": "Nyisson meg egy előre kitöltött hibajelentést. Semmi nem küldődik el, amíg ott be nem küldi."
+  },
+  "tipReset": {
+    "description": "Tooltip for the reset button.",
+    "message": "Vissza 50px Deviant Pinkre, fél sebességre, minden bekapcsolva."
+  },
+  "tipScrollDirection": {
+    "description": "Tooltip for the scroll direction picker.",
+    "message": "Az Automatikus tükrözi a sávot jobbról balra oldalakon, például arabul. Az Ellentétes megfordítja a húzást, hogy olyan érzés legyen, mintha az oldalt tolná."
+  },
+  "tipSpeed": {
+    "description": "Tooltip for the drag speed slider.",
+    "message": "Csúsztassa balra, és az oldal lassabban mozog, mint az ujja, amit könnyebb olvasni. Csúsztassa jobbra a teljes sebességhez."
+  },
+  "tipSuggest": {
+    "description": "Tooltip for the suggest button.",
+    "message": "Nyisson meg egy előre kitöltött javaslatűrlapot. Semmi nem küldődik el, amíg ott be nem küldi."
+  },
+  "tipTooltips": {
+    "description": "Tooltip for the tooltips toggle.",
+    "message": "Ennek bekapcsolása kis felugró magyarázatokat mutat, mint ez. Az egyes beállítások alatti írott magyarázatok mindig maradnak."
+  },
+  "tipVertical": {
+    "description": "Tooltip for the vertical bar toggle.",
+    "message": "Ennek bekapcsolása megmutatja az oldalsó sávot fel és le mozgáshoz."
+  },
+  "tipWidth": {
+    "description": "Tooltip for the width slider.",
+    "message": "Csúsztassa jobbra, és a sáv vastagabb és könnyebben megfogható lesz. Csúsztassa balra, és kevesebb helyet foglal."
+  },
+  "widthLabel": {
+    "description": "Label for the width slider; the pixel value follows.",
+    "message": "Görgetősáv szélessége:"
+  }
+}

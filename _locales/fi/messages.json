@@ -1,0 +1,646 @@
+{
+  "appDesc": {
+    "description": "Extension description shown in the browser's extension manager and store listings.",
+    "message": "Sormen kokoiset vaaleanpunaiset vierityspalkit ja suuret nuolinapit jokaisella verkkosivulla, järjestelmän ikkunoiden tapaan."
+  },
+  "appName": {
+    "description": "Extension name. Brand name, do not translate.",
+    "message": "Deviant Pink Scrollbars"
+  },
+  "arrowStepLabel": {
+    "description": "Label for the arrow step picker.",
+    "message": "Nuolinapin askel"
+  },
+  "arrowStepLarge": {
+    "description": "Arrow step option: large.",
+    "message": "Suuri hyppy"
+  },
+  "arrowStepMedium": {
+    "description": "Arrow step option: medium; translate '(default)'.",
+    "message": "Keskikokoinen hyppy (oletus)"
+  },
+  "arrowStepSmall": {
+    "description": "Arrow step option: small.",
+    "message": "Pieni hyppy"
+  },
+  "autoHideLabel": {
+    "description": "Label for the auto-hide toggle.",
+    "message": "Piilota automaattisesti, kun ei käytetä"
+  },
+  "bugRecordedErrors": {
+    "description": "Bug report form prompt. 'Copy errors' is the button name; use its translation.",
+    "message": "Tallennetut virheet (liitä ne kohdasta Kopioi virheet, jos haluat ne mukaan):"
+  },
+  "bugSettings": {
+    "description": "Bug report line describing the current settings. The palette value is an internal palette name and stays as-is.",
+    "message": "Asetukset: palkki $width$px, paletti $palette$, vetonopeus $speed$",
+    "placeholders": {
+      "palette": {
+        "content": "$2",
+        "example": "pink"
+      },
+      "speed": {
+        "content": "$3",
+        "example": "0.5"
+      },
+      "width": {
+        "content": "$1",
+        "example": "50"
+      }
+    }
+  },
+  "bugTitle": {
+    "description": "Pre-filled GitHub issue title for a bug report.",
+    "message": "Virheilmoitus"
+  },
+  "bugWhatExpected": {
+    "description": "Bug report form prompt.",
+    "message": "Mitä odotin:"
+  },
+  "bugWhatHappened": {
+    "description": "Bug report form prompt.",
+    "message": "Mitä tapahtui:"
+  },
+  "clearErrorsButton": {
+    "description": "Button: delete the recorded errors.",
+    "message": "Tyhjennä virheet"
+  },
+  "copiedOk": {
+    "description": "Status after copying the error list.",
+    "message": "Kopioitu — liitä se virheilmoitukseen."
+  },
+  "copyErrorsButton": {
+    "description": "Button: copy the error list.",
+    "message": "Kopioi virheet"
+  },
+  "copyFailed": {
+    "description": "Status when copying the error list fails.",
+    "message": "Kopiointi epäonnistui — valitse luettelo ja kopioi se käsin."
+  },
+  "customColorHexLabel": {
+    "description": "Accessible label for the hex code text field.",
+    "message": "Oman värin heksakoodi"
+  },
+  "customColorLabel": {
+    "description": "Label for the custom color picker.",
+    "message": "Liukusäätimen oma väri"
+  },
+  "errorAt": {
+    "description": "Word before the file name in an error list entry.",
+    "message": "kohdassa"
+  },
+  "errorListLabel": {
+    "description": "Accessible label for the error list.",
+    "message": "Tallennetut virheet"
+  },
+  "errorPage": {
+    "description": "Word before the page address in an error list entry.",
+    "message": "sivu"
+  },
+  "errorSeenTimes": {
+    "description": "Note in the error list when the same error happened more than once.",
+    "message": "(nähty $count$ kertaa)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "errorsCopyHeader": {
+    "description": "First line of the copied error list. Brand name stays.",
+    "message": "Deviant Pink Scrollbars -virheet:"
+  },
+  "errorsCountMany": {
+    "description": "Error count line when more than one error is recorded.",
+    "message": "$count$ virhettä tallennettu tälle laitteelle.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "errorsCountOne": {
+    "description": "Error count line when exactly one error is recorded.",
+    "message": "$count$ virhe tallennettu tälle laitteelle.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "errorsHeading": {
+    "description": "Section heading: recorded errors.",
+    "message": "Keratyt virheet"
+  },
+  "errorsNone": {
+    "description": "Shown when the error list is empty.",
+    "message": "Ei tallennettuja virheitä."
+  },
+  "errorsNote": {
+    "description": "Note in the errors section.",
+    "message": "Jos vierityspalkki itse kohtaa virheen, se merkitään tänne vain tälle laitteelle — sitä ei lähetetä minnekään. Kopioi luettelo virheilmoitukseen, jos jokin näyttää väärältä."
+  },
+  "explainArrowStep": {
+    "description": "Plain-language explanation under the arrow step picker.",
+    "message": "Kuinka pitkälle sivu hyppää yhdellä nuolinapin napautuksella. Pieni hyppy, keskikokoinen hyppy tai suuri hyppy."
+  },
+  "explainArrows": {
+    "description": "Plain-language explanation under the arrows toggle.",
+    "message": "Suuret kolmionapit jokaisen palkin päissä. Napauta yhtä, niin sivu hyppää vähän. Poista ne käytöstä, jos haluat vain liukusäätimen."
+  },
+  "explainAutoHide": {
+    "description": "Plain-language explanation under the auto-hide toggle.",
+    "message": "Palkit häipyvät 3 rauhallisen sekunnin jälkeen, jotta mikään ei häiritse sinua lukiessasi. Vieritä tai kosketa reunaa, niin ne tulevat heti takaisin."
+  },
+  "explainCustomColor": {
+    "description": "Plain-language explanation under the custom color picker.",
+    "message": "Valitse mikä tahansa väri tai kirjoita sen heksakoodi — salainen nimi, joka jokaisella värillä on, kuten #FF1E89 kuumalle vaaleanpunaiselle."
+  },
+  "explainEnabled": {
+    "description": "Plain-language explanation under the master switch.",
+    "message": "Suuri kytkin. Päällä tarkoittaa, että saat suuret, helposti tartuttavat palkit. Pois päältä tarkoittaa, että selaimen omat ohuet palkit tulevat takaisin."
+  },
+  "explainHPosition": {
+    "description": "Plain-language explanation under the horizontal position picker.",
+    "message": "Missä vasen-oikea-palkki sijaitsee. Alhaalla on tavallista. Ylhäällä se pysyy kaukana alhaalla olevista chat-laatikoista ja videon säätimistä."
+  },
+  "explainHorizontal": {
+    "description": "Plain-language explanation under the horizontal toggle.",
+    "message": "Alhaalla oleva palkki, joka liikuttaa sivua vasemmalle ja oikealle. Se näkyy vain, kun sivu on liian leveä mahtuakseen."
+  },
+  "explainMinThumb": {
+    "description": "Plain-language explanation under the minimum thumb slider.",
+    "message": "Hyvin pitkällä sivulla liukusäädin pienenee. Tämä on pienin koko, joka sille sallitaan, jotta siihen voi aina tarttua."
+  },
+  "explainPalette": {
+    "description": "Plain-language explanation under the palette picker.",
+    "message": "Palkkien väriryhmä. Jokaiselle värisokeuden tyypille on omat erityiset sarjansa, lisäksi harmaasävy ja oma värisi."
+  },
+  "explainPausedSites": {
+    "description": "Plain-language explanation under the paused sites box.",
+    "message": "Sivustot, joilla haluat vaaleanpunaisten palkkien jättävän sinut rauhaan, yksi riville. Niillä sivustoilla selaimen omat palkit tulevat takaisin. Myös aliverkkotunnukset lasketaan."
+  },
+  "explainPosition": {
+    "description": "Plain-language explanation under the position picker.",
+    "message": "Kummalla puolella ylös-alas-palkki sijaitsee. Oikea on tavallinen. Vasen on hyvä vasemmalle kädelle tai kun sivu laittaa nappinsa oikealle."
+  },
+  "explainScrollDirection": {
+    "description": "Plain-language explanation under the scroll direction picker.",
+    "message": "Automaattinen tarkoittaa, että palkki seuraa sivua: arabian-, heprean- ja urdunkieliset sivut luetaan oikealta vasemmalle, joten palkki peilaa itsensä. Vastakkainen kääntää vetämisen päinvastaiseksi, kuin työntäisit itse sivua."
+  },
+  "explainSpeed": {
+    "description": "Plain-language explanation under the speed slider.",
+    "message": "Kuinka nopeasti sivu liikkuu, kun vedät liukusäädintä. Puoli nopeutta tarkoittaa, että sivu liikkuu hitaammin kuin sormesi, joten lukeminen on helpompaa."
+  },
+  "explainTooltips": {
+    "description": "Plain-language explanation under the tooltips toggle.",
+    "message": "Pienet ponnahdusmuistiinpanot, jotka selittävät jokaisen asetuksen, kun viet hiiren sen päälle tai siirryt siihen sarkaimella. Poista tämä käytöstä, jos ponnahdukset häiritsevät — kirjoitetut selitykset jäävät."
+  },
+  "explainVertical": {
+    "description": "Plain-language explanation under the vertical toggle.",
+    "message": "Sivulla oleva palkki, joka liikuttaa sivua ylös ja alas. Poista se käytöstä, jos haluat vain alapalkin."
+  },
+  "explainWidth": {
+    "description": "Plain-language explanation under the width slider.",
+    "message": "Kuinka paksu palkki on. Suurempi on helpompi tarttua sormella. Pienempi vie vähemmän tilaa sivulta."
+  },
+  "exportButton": {
+    "description": "Button: export settings to a file.",
+    "message": "Vie asetukset"
+  },
+  "footerBuiltBy": {
+    "description": "Footer credit line. Keep names, links and URLs exactly; translate 'Built by' and 'Open source'.",
+    "message": "Tekijä Sonja Kelley · Dollhouse Deviants · Avoin lähdekoodi (MIT): <a href=\"https://github.com/musclehed03/deviant-pink-scrollbars\">github.com/musclehed03/deviant-pink-scrollbars</a> · <a href=\"https://dollhousedeviants.com\">dollhousedeviants.com</a>"
+  },
+  "footerNote": {
+    "description": "Footer privacy note.",
+    "message": "Tietoja ei kerätä. Asetukset pysyvät selaimessasi (ja synkronoituvat selaintilisi kanssa, jos käytät synkronointia). Virheet pysyvät tällä laitteella."
+  },
+  "hPositionBottom": {
+    "description": "Position option: bottom edge.",
+    "message": "Alareuna"
+  },
+  "hPositionLabel": {
+    "description": "Label for the horizontal bar position picker.",
+    "message": "Vaakapalkin sijainti"
+  },
+  "hPositionTop": {
+    "description": "Position option: top edge.",
+    "message": "Yläreuna"
+  },
+  "headerSub": {
+    "description": "Sub-heading under the extension name on the options page; the version number follows. 'Dollhouse Deviants' and 'Sensory Suite' are names, keep them.",
+    "message": "Dollhouse Deviants™ Sensory Suite -säätimet · versio"
+  },
+  "hexError": {
+    "description": "Status shown when a typed hex code is not valid.",
+    "message": "Heksakoodissa pitää olla 6 numeroa, kuten #FF1E89."
+  },
+  "importButton": {
+    "description": "Button: import settings from a file.",
+    "message": "Tuo asetukset"
+  },
+  "importFailed": {
+    "description": "Status shown when an imported settings file cannot be read.",
+    "message": "Tuonti epäonnistui — tuo tiedosto ei ole kelvollinen asetusten JSON."
+  },
+  "incognitoHeading": {
+    "description": "Section heading: incognito / private windows.",
+    "message": "Incognito"
+  },
+  "incognitoNote1": {
+    "description": "First paragraph of the incognito section.",
+    "message": "Tämä laajennus voi toimia incognito-/yksityisissä ikkunoissa, mutta vain jos valitset sen itse — selaimet eivät koskaan anna laajennuksen kytkeä sitä itse päälle, eikä tällä sivulla ole sille nappia. Kytkin on selaimessasi:"
+  },
+  "incognitoNote2": {
+    "description": "Per-browser steps for allowing private windows. Keep browser names, the brave://, chrome://, edge:// and about: addresses, and the <strong> and <br> tags exactly; translate the menu words inside the <strong> tags to match the browser's own wording in that language where known.",
+    "message": "<strong>Brave:</strong> brave://extensions → Deviant Pink Scrollbars → <strong>Tiedot</strong> → <strong>Salli yksityisessä ikkunassa</strong>.<br><strong>Chrome:</strong> chrome://extensions → Tiedot → <strong>Salli incognito-tilassa</strong>.<br><strong>Edge:</strong> edge://extensions → Tiedot → <strong>Salli InPrivate-tilassa</strong>.<br><strong>Firefox:</strong> about:addons → Deviant Pink Scrollbars → <strong>Suorita yksityisissä ikkunoissa: Salli</strong>."
+  },
+  "incognitoNote3": {
+    "description": "Last paragraph of the incognito section.",
+    "message": "Asetukset toimivat myös siellä. Virheitä ei koskaan tallenneta yksityisiltä sivuilta."
+  },
+  "labelArrows": {
+    "description": "Label for the arrow buttons toggle.",
+    "message": "Nuolinapit"
+  },
+  "labelEnabled": {
+    "description": "Label for the master on/off switch.",
+    "message": "Vierityspalkit päällä"
+  },
+  "labelHorizontal": {
+    "description": "Label for the horizontal bar toggle.",
+    "message": "Vaakapalkki (alareuna)"
+  },
+  "labelTooltips": {
+    "description": "Label for the tooltips toggle.",
+    "message": "Vihjeet tällä sivulla"
+  },
+  "labelVertical": {
+    "description": "Label for the vertical bar toggle.",
+    "message": "Pystypalkki (oikea reuna)"
+  },
+  "minThumbLabel": {
+    "description": "Label for the minimum thumb slider; the pixel value follows.",
+    "message": "Liukusäätimen vähimmäispituus:"
+  },
+  "pageTitle": {
+    "description": "Options page browser-tab title.",
+    "message": "Deviant Pink Scrollbars — Asetukset"
+  },
+  "paletteAchromatopsia": {
+    "description": "Palette option. Keep the medical terms; translate the part in parentheses.",
+    "message": "Achromatopsia / monochromacy (ei väriä)"
+  },
+  "paletteCustom": {
+    "description": "Palette option: custom color.",
+    "message": "Oma — tuo oma heksakoodisi"
+  },
+  "paletteCyan": {
+    "description": "Palette option: cyan.",
+    "message": "Cyan"
+  },
+  "paletteDeuteranomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Deuteranomaly (heikko vihreä)"
+  },
+  "paletteDeuteranopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Deuteranopia (vihreäsokea)"
+  },
+  "paletteGrayscale": {
+    "description": "Palette option: grayscale.",
+    "message": "Harmaasävy"
+  },
+  "paletteGroupColorblind": {
+    "description": "Group label for the color-blind palettes.",
+    "message": "Tuki värisokeudelle"
+  },
+  "paletteLabel": {
+    "description": "Label for the palette picker.",
+    "message": "Väripaletti"
+  },
+  "palettePink": {
+    "description": "Palette option. 'Deviant Pink' is the palette name, keep it; translate '(default)'.",
+    "message": "Deviant Pink (oletus)"
+  },
+  "paletteProtanomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Protanomaly (heikko punainen)"
+  },
+  "paletteProtanopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Protanopia (punaisokea)"
+  },
+  "paletteTritanomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Tritanomaly (heikko sininen)"
+  },
+  "paletteTritanopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Tritanopia (sinisokea)"
+  },
+  "paletteWhite": {
+    "description": "Palette option: white, high contrast.",
+    "message": "Valkoinen / korkea kontrasti"
+  },
+  "pausedSitesLabel": {
+    "description": "Label for the paused sites text box.",
+    "message": "Tauotetut sivustot (yksi riville)"
+  },
+  "pausedSitesPlaceholder": {
+    "description": "Example sites in the paused sites box. Example domains stay the same in every language.",
+    "message": "example.com\nbank.example.org"
+  },
+  "positionLabel": {
+    "description": "Label for the vertical bar position picker.",
+    "message": "Pystypalkin sijainti"
+  },
+  "positionLeft": {
+    "description": "Position option: left edge.",
+    "message": "Vasen reuna"
+  },
+  "positionRight": {
+    "description": "Position option: right edge.",
+    "message": "Oikea reuna"
+  },
+  "previewLabel": {
+    "description": "Heading for the live test area.",
+    "message": "Kokeile täällä — sinun ei tarvitse poistua tältä sivulta"
+  },
+  "previewNote": {
+    "description": "Note under the test area heading.",
+    "message": "Tämä testilaatikko käyttää asetuksiasi oikeassa koossa, valitsemallasi puolella. Vedä liukusäätimiä, napauta nuolia, tarkista ote ja nopeus — muuta mitä tahansa asetusta yllä, niin testilaatikko muuttuu sen mukana, juuri täällä."
+  },
+  "reportErrorButton": {
+    "description": "Button: open a bug report form.",
+    "message": "Ilmoita virheestä (ilmainen)"
+  },
+  "resetButton": {
+    "description": "Button: reset all settings.",
+    "message": "Palauta oletukset"
+  },
+  "saveFailed": {
+    "description": "Status shown when saving fails; the browser's error wording follows.",
+    "message": "Tallennus ei onnistunut: $error$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "QUOTA_BYTES quota exceeded"
+      }
+    }
+  },
+  "savedOk": {
+    "description": "Status shown after settings save.",
+    "message": "Tallennettu — avoimet sivut päivittyvät heti."
+  },
+  "scrollDirectionAuto": {
+    "description": "Scroll direction option: automatic.",
+    "message": "Automaattinen — seuraa sivun suuntaa (huomioi RTL)"
+  },
+  "scrollDirectionLabel": {
+    "description": "Label for the scroll direction picker.",
+    "message": "Vierityssuunta"
+  },
+  "scrollDirectionNormal": {
+    "description": "Scroll direction option: normal.",
+    "message": "Tavallinen"
+  },
+  "scrollDirectionOpposite": {
+    "description": "Scroll direction option: opposite.",
+    "message": "Vastakkainen (luonnollinen vieritys)"
+  },
+  "speedFaster": {
+    "description": "Drag speed wording.",
+    "message": "nopeampi ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.75"
+      }
+    }
+  },
+  "speedFull": {
+    "description": "Drag speed wording for full speed.",
+    "message": "täysi nopeus"
+  },
+  "speedHalf": {
+    "description": "Drag speed wording for the default half speed.",
+    "message": "puoli nopeutta"
+  },
+  "speedLabel": {
+    "description": "Label for the drag speed slider; the speed wording follows.",
+    "message": "Vetonopeus:"
+  },
+  "speedSlow": {
+    "description": "Drag speed wording.",
+    "message": "hidas ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.4"
+      }
+    }
+  },
+  "speedVerySlow": {
+    "description": "Drag speed wording for the slowest settings.",
+    "message": "hyvin hidas ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.25"
+      }
+    }
+  },
+  "suggestButton": {
+    "description": "Button: open a suggestion form.",
+    "message": "Ehdota ominaisuutta (ilmainen)"
+  },
+  "suggestTitle": {
+    "description": "Pre-filled GitHub issue title for a suggestion.",
+    "message": "Ehdotus"
+  },
+  "suggestWhatHelps": {
+    "description": "Suggestion form prompt.",
+    "message": "Mikä auttaisi:"
+  },
+  "suggestWhoHelps": {
+    "description": "Suggestion form prompt.",
+    "message": "Ketä se auttaa / milloin:"
+  },
+  "suiteHeading": {
+    "description": "Section heading. 'Sensory Suite' is the name of the settings suite, keep it.",
+    "message": "Sensory Suite"
+  },
+  "suiteNote": {
+    "description": "Intro paragraph on the options page.",
+    "message": "Tehty sormille, kosketusnäytöille, valoherkkyydelle, värisokeudelle ja aivoille, jotka eivät kestä ylimääräistä ärsykettä lukiessaan. Muutokset tallentuvat automaattisesti ja tulevat heti voimaan avoimilla sivuilla."
+  },
+  "supportHeading": {
+    "description": "Section heading: support the developer.",
+    "message": "Tue kehittäjää — ilmaiseksi, omasta valinnastasi"
+  },
+  "supportNote1": {
+    "description": "First paragraph of the support section.",
+    "message": "Tämä laajennus on ilmainen eikä kerää mitään. Jos haluat auttaa, voit — täysin omasta valinnastasi, mitään ei lähetetä, ellet paina nappia ja täytä lomaketta itse:"
+  },
+  "supportNote2": {
+    "description": "Second paragraph of the support section. Keep the <strong> tags around the translated 'Copy errors' button name.",
+    "message": "Virheen ilmoittaminen liittää mukaan vain sen, mitä liität itse — käytä ensin alla olevaa <strong>Kopioi virheet</strong> -nappia, jos haluat tallennetun luettelon mukaan. Lahjoitukset voivat tulla myöhemmin; nyt hyvä virheilmoitus tai ehdotus on paras tuki. ❤️"
+  },
+  "testAreaLabel": {
+    "description": "Accessible label for the test box.",
+    "message": "Vierityspalkin testialue. Vedä vaaleanpunaisia liukusäätimiä tai käytä nuolinäppäimiä."
+  },
+  "testLine": {
+    "description": "One line of filler text inside the test box.",
+    "message": "Rivi $num$ — vedä vaaleanpunaista liukusäädintä, napauta nuolta, tunne nopeus. Tämä rivi on tarkoituksella leveä, jotta sivupalkilla on minne mennä → → →",
+    "placeholders": {
+      "num": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "testReadout": {
+    "description": "Status line under the test box reporting the test scroll position.",
+    "message": "Testin sijainti: alas $down$%, poikki $across$% · palkki $width$px · vetonopeus $speed$.",
+    "placeholders": {
+      "across": {
+        "content": "$2",
+        "example": "10"
+      },
+      "down": {
+        "content": "$1",
+        "example": "25"
+      },
+      "speed": {
+        "content": "$4",
+        "example": "half speed"
+      },
+      "width": {
+        "content": "$3",
+        "example": "50"
+      }
+    }
+  },
+  "testScrollDown": {
+    "description": "Accessible label for the test down arrow.",
+    "message": "Testi: vieritä alas"
+  },
+  "testScrollLeft": {
+    "description": "Accessible label for the test left arrow.",
+    "message": "Testi: vieritä vasemmalle"
+  },
+  "testScrollRight": {
+    "description": "Accessible label for the test right arrow.",
+    "message": "Testi: vieritä oikealle"
+  },
+  "testScrollUp": {
+    "description": "Accessible label for the test up arrow.",
+    "message": "Testi: vieritä ylös"
+  },
+  "tipArrowStep": {
+    "description": "Tooltip for the arrow step picker.",
+    "message": "Suuremman hypyn valitseminen liikuttaa sivua pidemmälle jokaisella nuolen napautuksella."
+  },
+  "tipArrows": {
+    "description": "Tooltip for the arrow buttons toggle.",
+    "message": "Tämän kytkeminen päälle laittaa suuret napautettavat kolmionapit jokaisen palkin päihin."
+  },
+  "tipAutoHide": {
+    "description": "Tooltip for the auto-hide toggle.",
+    "message": "Tämän kytkeminen päälle häivyttää palkit 3 rauhallisen sekunnin jälkeen. Vierittäminen tai reunan koskettaminen tuo ne takaisin. Ne eivät koskaan piiloudu vetäessäsi."
+  },
+  "tipClearErrors": {
+    "description": "Tooltip for the clear errors button.",
+    "message": "Poista tallennetut virheet tältä laitteelta."
+  },
+  "tipCopyErrors": {
+    "description": "Tooltip for the copy errors button.",
+    "message": "Kopioi virheluettelo, jotta voit liittää sen virheilmoitukseen."
+  },
+  "tipCustomColor": {
+    "description": "Tooltip for the custom color picker.",
+    "message": "Värin valitseminen täällä maalaa liukusäätimen juuri sillä värillä. Voit myös kirjoittaa heksakoodin sen viereen."
+  },
+  "tipCustomColorHex": {
+    "description": "Tooltip for the hex code field.",
+    "message": "Heksakoodin, kuten #FF1E89, kirjoittaminen ja sarkaimen painaminen maalaa liukusäätimen juuri sillä värillä."
+  },
+  "tipEnabled": {
+    "description": "Tooltip for the master switch.",
+    "message": "Tämän kytkeminen päälle antaa sinulle suuret sormen kokoiset palkit jokaiselle sivulle. Pois kytkeminen tuo selaimen ohuet palkit takaisin."
+  },
+  "tipExport": {
+    "description": "Tooltip for the export button.",
+    "message": "Lataa asetuksesi tiedostona, jonka voit säilyttää tai jakaa."
+  },
+  "tipHPosition": {
+    "description": "Tooltip for the horizontal bar position picker.",
+    "message": "Yläreunan valitseminen siirtää vasen-oikea-palkin yläreunaan, pois chat-laatikoiden tieltä. Alareunan valitseminen palauttaa sen."
+  },
+  "tipHorizontal": {
+    "description": "Tooltip for the horizontal bar toggle.",
+    "message": "Tämän kytkeminen päälle näyttää alapalkin vasemmalle ja oikealle liikkumiseen, mutta vain kun sivu on liian leveä."
+  },
+  "tipImport": {
+    "description": "Tooltip for the import button.",
+    "message": "Lataa asetukset tiedostosta, jonka veit aiemmin."
+  },
+  "tipMinThumb": {
+    "description": "Tooltip for the minimum thumb slider.",
+    "message": "Liu'uta oikealle, niin liukusäädin ei koskaan pienene sen koon alle, edes hyvin pitkillä sivuilla."
+  },
+  "tipPalette": {
+    "description": "Tooltip for the palette picker.",
+    "message": "Värisarjan valitseminen värjää palkit heti uudelleen. Värisokeuden sarjat on tehty niin, että liukusäädin erottuu aina urasta."
+  },
+  "tipPausedSites": {
+    "description": "Tooltip for the paused sites text box.",
+    "message": "Sivuston kirjoittaminen tänne sammuttaa vaaleanpunaiset palkit sillä sivustolla ja tuo sen tavalliset palkit takaisin. Yksi sivusto riville."
+  },
+  "tipPosition": {
+    "description": "Tooltip for the vertical bar position picker.",
+    "message": "Vasemman valitseminen siirtää sivupalkin vasempaan reunaan. Oikean valitseminen palauttaa sen sinne, missä useimmat odottavat sitä."
+  },
+  "tipReportError": {
+    "description": "Tooltip for the report button.",
+    "message": "Avaa esitäytetyn virheilmoituksen. Mitään ei lähetetä, ennen kuin lähetät sen siellä."
+  },
+  "tipReset": {
+    "description": "Tooltip for the reset button.",
+    "message": "Takaisin arvoihin 50px Deviant Pink, puoli nopeutta, kaikki päällä."
+  },
+  "tipScrollDirection": {
+    "description": "Tooltip for the scroll direction picker.",
+    "message": "Automaattinen peilaa palkin oikealta vasemmalle luettavilla sivuilla, kuten arabiaksi. Vastakkainen kääntää vetämisen niin, että se tuntuu sivun työntämiseltä."
+  },
+  "tipSpeed": {
+    "description": "Tooltip for the drag speed slider.",
+    "message": "Liu'uta vasemmalle, niin sivu liikkuu hitaammin kuin sormesi, mikä on helpompaa lukea. Liu'uta oikealle täyteen nopeuteen."
+  },
+  "tipSuggest": {
+    "description": "Tooltip for the suggest button.",
+    "message": "Avaa esitäytetyn ehdotuslomakkeen. Mitään ei lähetetä, ennen kuin lähetät sen siellä."
+  },
+  "tipTooltips": {
+    "description": "Tooltip for the tooltips toggle.",
+    "message": "Tämän kytkeminen päälle näyttää pieniä ponnahdusselityksiä, kuten tämän. Jokaisen asetuksen alla olevat kirjoitetut selitykset pysyvät aina."
+  },
+  "tipVertical": {
+    "description": "Tooltip for the vertical bar toggle.",
+    "message": "Tämän kytkeminen päälle näyttää sivupalkin ylös ja alas liikkumiseen."
+  },
+  "tipWidth": {
+    "description": "Tooltip for the width slider.",
+    "message": "Liu'uta oikealle, niin palkki paksunee ja siihen on helpompi tarttua. Liu'uta vasemmalle, niin se vie vähemmän tilaa."
+  },
+  "widthLabel": {
+    "description": "Label for the width slider; the pixel value follows.",
+    "message": "Vierityspalkin leveys:"
+  }
+}

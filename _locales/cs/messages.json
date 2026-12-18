@@ -1,0 +1,646 @@
+{
+  "appDesc": {
+    "description": "Extension description shown in the browser's extension manager and store listings.",
+    "message": "Růžové posuvníky velké na prst s velkými tlačítky se šipkami na každé webové stránce, které ladí se systémovými okny."
+  },
+  "appName": {
+    "description": "Extension name. Brand name, do not translate.",
+    "message": "Deviant Pink Scrollbars"
+  },
+  "arrowStepLabel": {
+    "description": "Label for the arrow step picker.",
+    "message": "Krok tlačítek se šipkami"
+  },
+  "arrowStepLarge": {
+    "description": "Arrow step option: large.",
+    "message": "Velký skok"
+  },
+  "arrowStepMedium": {
+    "description": "Arrow step option: medium; translate '(default)'.",
+    "message": "Střední skok (výchozí)"
+  },
+  "arrowStepSmall": {
+    "description": "Arrow step option: small.",
+    "message": "Malý skok"
+  },
+  "autoHideLabel": {
+    "description": "Label for the auto-hide toggle.",
+    "message": "Automaticky skrýt při nečinnosti"
+  },
+  "bugRecordedErrors": {
+    "description": "Bug report form prompt. 'Copy errors' is the button name; use its translation.",
+    "message": "Zaznamenané chyby (vložte z Kopírovat chyby, pokud je chcete přiložit):"
+  },
+  "bugSettings": {
+    "description": "Bug report line describing the current settings. The palette value is an internal palette name and stays as-is.",
+    "message": "Nastavení: posuvník $width$px, paleta $palette$, rychlost tažení $speed$",
+    "placeholders": {
+      "palette": {
+        "content": "$2",
+        "example": "pink"
+      },
+      "speed": {
+        "content": "$3",
+        "example": "0.5"
+      },
+      "width": {
+        "content": "$1",
+        "example": "50"
+      }
+    }
+  },
+  "bugTitle": {
+    "description": "Pre-filled GitHub issue title for a bug report.",
+    "message": "Hlášení chyby"
+  },
+  "bugWhatExpected": {
+    "description": "Bug report form prompt.",
+    "message": "Co jsem čekal(a):"
+  },
+  "bugWhatHappened": {
+    "description": "Bug report form prompt.",
+    "message": "Co se stalo:"
+  },
+  "clearErrorsButton": {
+    "description": "Button: delete the recorded errors.",
+    "message": "Vymazat chyby"
+  },
+  "copiedOk": {
+    "description": "Status after copying the error list.",
+    "message": "Zkopírováno — vložte to do hlášení chyby."
+  },
+  "copyErrorsButton": {
+    "description": "Button: copy the error list.",
+    "message": "Kopírovat chyby"
+  },
+  "copyFailed": {
+    "description": "Status when copying the error list fails.",
+    "message": "Kopírování se nezdařilo — označte seznam a zkopírujte ho ručně."
+  },
+  "customColorHexLabel": {
+    "description": "Accessible label for the hex code text field.",
+    "message": "Hex kód vlastní barvy"
+  },
+  "customColorLabel": {
+    "description": "Label for the custom color picker.",
+    "message": "Vlastní barva jezdce"
+  },
+  "errorAt": {
+    "description": "Word before the file name in an error list entry.",
+    "message": "v"
+  },
+  "errorListLabel": {
+    "description": "Accessible label for the error list.",
+    "message": "Zaznamenané chyby"
+  },
+  "errorPage": {
+    "description": "Word before the page address in an error list entry.",
+    "message": "stránka"
+  },
+  "errorSeenTimes": {
+    "description": "Note in the error list when the same error happened more than once.",
+    "message": "(viděno $count$krát)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "errorsCopyHeader": {
+    "description": "First line of the copied error list. Brand name stays.",
+    "message": "Deviant Pink Scrollbars chyby:"
+  },
+  "errorsCountMany": {
+    "description": "Error count line when more than one error is recorded.",
+    "message": "$count$ chyby byly zaznamenány na tomto zařízení.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "errorsCountOne": {
+    "description": "Error count line when exactly one error is recorded.",
+    "message": "$count$ chyba byla zaznamenána na tomto zařízení.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "errorsHeading": {
+    "description": "Section heading: recorded errors.",
+    "message": "Shromážděné chyby"
+  },
+  "errorsNone": {
+    "description": "Shown when the error list is empty.",
+    "message": "Žádné chyby nebyly zaznamenány."
+  },
+  "errorsNote": {
+    "description": "Note in the errors section.",
+    "message": "Pokud samotný posuvník narazí na chybu, zapíše se sem, jen na tomto zařízení — nikdy se nikam neposílá. Zkopírujte seznam do hlášení chyby, pokud něco vypadá špatně."
+  },
+  "explainArrowStep": {
+    "description": "Plain-language explanation under the arrow step picker.",
+    "message": "Jak daleko jedno klepnutí na tlačítko se šipkou skočí po stránce. Malý skok, střední skok nebo velký skok."
+  },
+  "explainArrows": {
+    "description": "Plain-language explanation under the arrows toggle.",
+    "message": "Velká trojúhelníková tlačítka na koncích každého posuvníku. Klepněte na jedno a stránka trochu skočí. Vypněte je, pokud chcete jen jezdce."
+  },
+  "explainAutoHide": {
+    "description": "Plain-language explanation under the auto-hide toggle.",
+    "message": "Posuvníky po 3 tichých sekundách zmizí, aby vás nic nerušilo při čtení. Posuňte stránku nebo se dotkněte okraje a hned se vrátí."
+  },
+  "explainCustomColor": {
+    "description": "Plain-language explanation under the custom color picker.",
+    "message": "Vyberte si jakoukoli barvu, nebo napište její hex kód — tajné jméno, které každá barva má, jako #FF1E89 pro sytě růžovou."
+  },
+  "explainEnabled": {
+    "description": "Plain-language explanation under the master switch.",
+    "message": "Velký přepínač. Zapnuto znamená, že dostanete velké posuvníky, které se snadno chytají. Vypnuto znamená, že se vrátí vlastní tenké posuvníky prohlížeče."
+  },
+  "explainHPosition": {
+    "description": "Plain-language explanation under the horizontal position picker.",
+    "message": "Kde žije posuvník pro pohyb vlevo a vpravo. Dole je běžné. Nahoře ho drží dál od chatovacích polí a ovládání videa dole."
+  },
+  "explainHorizontal": {
+    "description": "Plain-language explanation under the horizontal toggle.",
+    "message": "Posuvník dole, který hýbe stránkou vlevo a vpravo. Ukáže se jen tehdy, když je stránka příliš široká, aby se vešla."
+  },
+  "explainMinThumb": {
+    "description": "Plain-language explanation under the minimum thumb slider.",
+    "message": "Na super dlouhé stránce se jezdec zmenší. Tohle je nejmenší velikost, jakou smí mít, aby šel vždycky chytit."
+  },
+  "explainPalette": {
+    "description": "Plain-language explanation under the palette picker.",
+    "message": "Rodina barev pro posuvníky. Jsou tu zvláštní sady pro každý druh barvosleposti, plus šedá škála, plus vaše vlastní barva."
+  },
+  "explainPausedSites": {
+    "description": "Plain-language explanation under the paused sites box.",
+    "message": "Stránky, kde chcete, aby vás růžové posuvníky nechaly na pokoji, jedna na řádek. Na těch stránkách se vrátí vlastní posuvníky prohlížeče. Subdomény se také počítají."
+  },
+  "explainPosition": {
+    "description": "Plain-language explanation under the position picker.",
+    "message": "Na které straně žije posuvník pro pohyb nahoru a dolů. Vpravo je běžné. Vlevo je fajn pro levé ruce, nebo když stránka dává svá tlačítka doprava."
+  },
+  "explainScrollDirection": {
+    "description": "Plain-language explanation under the scroll direction picker.",
+    "message": "Automaticky znamená, že posuvník následuje stránku: stránky v arabštině, hebrejštině a urdštině se čtou zprava doleva, takže se posuvník zrcadlí. Opačně převrátí tažení, jako byste tlačili samotnou stránku."
+  },
+  "explainSpeed": {
+    "description": "Plain-language explanation under the speed slider.",
+    "message": "Jak rychle se stránka hýbe, když táhnete jezdce. Poloviční rychlost znamená, že se stránka hýbe pomaleji než váš prst, takže se snáz čte."
+  },
+  "explainTooltips": {
+    "description": "Plain-language explanation under the tooltips toggle.",
+    "message": "Malé vyskakovací poznámky, které vysvětlují každé nastavení, když na něj najedete nebo na něj přejdete tabulátorem. Vypněte to, pokud vás vyskakovací okna ruší — psaná vysvětlení zůstanou."
+  },
+  "explainVertical": {
+    "description": "Plain-language explanation under the vertical toggle.",
+    "message": "Posuvník na straně, který hýbe stránkou nahoru a dolů. Vypněte ho, pokud chcete jen dolní posuvník."
+  },
+  "explainWidth": {
+    "description": "Plain-language explanation under the width slider.",
+    "message": "Jak tlustý posuvník je. Větší se snáz chytá prstem. Menší zabírá méně stránky."
+  },
+  "exportButton": {
+    "description": "Button: export settings to a file.",
+    "message": "Exportovat nastavení"
+  },
+  "footerBuiltBy": {
+    "description": "Footer credit line. Keep names, links and URLs exactly; translate 'Built by' and 'Open source'.",
+    "message": "Vytvořila Sonja Kelley · Dollhouse Deviants · Otevřený zdroj (MIT): <a href=\"https://github.com/musclehed03/deviant-pink-scrollbars\">github.com/musclehed03/deviant-pink-scrollbars</a> · <a href=\"https://dollhousedeviants.com\">dollhousedeviants.com</a>"
+  },
+  "footerNote": {
+    "description": "Footer privacy note.",
+    "message": "Žádná data se nesbírají. Nastavení zůstávají ve vašem prohlížeči (a synchronizují se s vaším účtem prohlížeče, pokud používáte synchronizaci). Chyby zůstávají na tomto zařízení."
+  },
+  "hPositionBottom": {
+    "description": "Position option: bottom edge.",
+    "message": "Dolní okraj"
+  },
+  "hPositionLabel": {
+    "description": "Label for the horizontal bar position picker.",
+    "message": "Pozice vodorovného posuvníku"
+  },
+  "hPositionTop": {
+    "description": "Position option: top edge.",
+    "message": "Horní okraj"
+  },
+  "headerSub": {
+    "description": "Sub-heading under the extension name on the options page; the version number follows. 'Dollhouse Deviants' and 'Sensory Suite' are names, keep them.",
+    "message": "Dollhouse Deviants™ Sensory Suite ovládání · verze"
+  },
+  "hexError": {
+    "description": "Status shown when a typed hex code is not valid.",
+    "message": "Hex potřebuje 6 číslic, jako #FF1E89."
+  },
+  "importButton": {
+    "description": "Button: import settings from a file.",
+    "message": "Importovat nastavení"
+  },
+  "importFailed": {
+    "description": "Status shown when an imported settings file cannot be read.",
+    "message": "Import se nezdařil — ten soubor není platný JSON s nastavením."
+  },
+  "incognitoHeading": {
+    "description": "Section heading: incognito / private windows.",
+    "message": "Anonymní režim"
+  },
+  "incognitoNote1": {
+    "description": "First paragraph of the incognito section.",
+    "message": "Toto rozšíření může běžet v anonymních/soukromých oknech, ale jen pokud to vyberete vy — prohlížeče nikdy nedovolí rozšíření, aby si to zapnulo samo, a na této stránce pro to není žádné tlačítko. Přepínač je ve vašem prohlížeči:"
+  },
+  "incognitoNote2": {
+    "description": "Per-browser steps for allowing private windows. Keep browser names, the brave://, chrome://, edge:// and about: addresses, and the <strong> and <br> tags exactly; translate the menu words inside the <strong> tags to match the browser's own wording in that language where known.",
+    "message": "<strong>Brave:</strong> brave://extensions → Deviant Pink Scrollbars → <strong>Podrobnosti</strong> → <strong>Povolit v soukromém režimu</strong>.<br><strong>Chrome:</strong> chrome://extensions → Podrobnosti → <strong>Povolit v anonymním režimu</strong>.<br><strong>Edge:</strong> edge://extensions → Podrobnosti → <strong>Povolit v režimu InPrivate</strong>.<br><strong>Firefox:</strong> about:addons → Deviant Pink Scrollbars → <strong>Spouštět v soukromých oknech: Povolit</strong>."
+  },
+  "incognitoNote3": {
+    "description": "Last paragraph of the incognito section.",
+    "message": "Nastavení tam platí také. Chyby se ze soukromých stránek nikdy nezaznamenávají."
+  },
+  "labelArrows": {
+    "description": "Label for the arrow buttons toggle.",
+    "message": "Tlačítka se šipkami"
+  },
+  "labelEnabled": {
+    "description": "Label for the master on/off switch.",
+    "message": "Posuvníky zapnuté"
+  },
+  "labelHorizontal": {
+    "description": "Label for the horizontal bar toggle.",
+    "message": "Vodorovný posuvník (dolní okraj)"
+  },
+  "labelTooltips": {
+    "description": "Label for the tooltips toggle.",
+    "message": "Popisky na této stránce"
+  },
+  "labelVertical": {
+    "description": "Label for the vertical bar toggle.",
+    "message": "Svislý posuvník (pravý okraj)"
+  },
+  "minThumbLabel": {
+    "description": "Label for the minimum thumb slider; the pixel value follows.",
+    "message": "Minimální délka jezdce:"
+  },
+  "pageTitle": {
+    "description": "Options page browser-tab title.",
+    "message": "Deviant Pink Scrollbars — Nastavení"
+  },
+  "paletteAchromatopsia": {
+    "description": "Palette option. Keep the medical terms; translate the part in parentheses.",
+    "message": "Achromatopsia / monochromacy (žádná barva)"
+  },
+  "paletteCustom": {
+    "description": "Palette option: custom color.",
+    "message": "Vlastní — použijte svůj vlastní hex"
+  },
+  "paletteCyan": {
+    "description": "Palette option: cyan.",
+    "message": "Azurová"
+  },
+  "paletteDeuteranomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Deuteranomaly (slabé vidění zelené)"
+  },
+  "paletteDeuteranopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Deuteranopia (slepota na zelenou)"
+  },
+  "paletteGrayscale": {
+    "description": "Palette option: grayscale.",
+    "message": "Šedá škála"
+  },
+  "paletteGroupColorblind": {
+    "description": "Group label for the color-blind palettes.",
+    "message": "Podpora pro barvoslepé"
+  },
+  "paletteLabel": {
+    "description": "Label for the palette picker.",
+    "message": "Paleta barev"
+  },
+  "palettePink": {
+    "description": "Palette option. 'Deviant Pink' is the palette name, keep it; translate '(default)'.",
+    "message": "Deviant Pink (výchozí)"
+  },
+  "paletteProtanomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Protanomaly (slabé vidění červené)"
+  },
+  "paletteProtanopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Protanopia (slepota na červenou)"
+  },
+  "paletteTritanomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Tritanomaly (slabé vidění modré)"
+  },
+  "paletteTritanopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Tritanopia (slepota na modrou)"
+  },
+  "paletteWhite": {
+    "description": "Palette option: white, high contrast.",
+    "message": "Bílá / vysoký kontrast"
+  },
+  "pausedSitesLabel": {
+    "description": "Label for the paused sites text box.",
+    "message": "Pozastavené stránky (jedna na řádek)"
+  },
+  "pausedSitesPlaceholder": {
+    "description": "Example sites in the paused sites box. Example domains stay the same in every language.",
+    "message": "example.com\nbank.example.org"
+  },
+  "positionLabel": {
+    "description": "Label for the vertical bar position picker.",
+    "message": "Pozice svislého posuvníku"
+  },
+  "positionLeft": {
+    "description": "Position option: left edge.",
+    "message": "Levý okraj"
+  },
+  "positionRight": {
+    "description": "Position option: right edge.",
+    "message": "Pravý okraj"
+  },
+  "previewLabel": {
+    "description": "Heading for the live test area.",
+    "message": "Zkuste to tady — nemusíte opouštět tuto stránku"
+  },
+  "previewNote": {
+    "description": "Note under the test area heading.",
+    "message": "Toto testovací pole používá vaše nastavení ve skutečné velikosti, na straně, kterou jste vybrali. Táhněte jezdce, klepejte na šipky, zkontrolujte úchop a rychlost — změňte jakékoli nastavení výše a testovací pole se změní s ním, přímo tady."
+  },
+  "reportErrorButton": {
+    "description": "Button: open a bug report form.",
+    "message": "Nahlásit chybu (zdarma)"
+  },
+  "resetButton": {
+    "description": "Button: reset all settings.",
+    "message": "Obnovit výchozí"
+  },
+  "saveFailed": {
+    "description": "Status shown when saving fails; the browser's error wording follows.",
+    "message": "Nepodařilo se uložit: $error$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "QUOTA_BYTES quota exceeded"
+      }
+    }
+  },
+  "savedOk": {
+    "description": "Status shown after settings save.",
+    "message": "Uloženo — otevřené stránky se hned aktualizují."
+  },
+  "scrollDirectionAuto": {
+    "description": "Scroll direction option: automatic.",
+    "message": "Automaticky — podle směru stránky (s ohledem na RTL)"
+  },
+  "scrollDirectionLabel": {
+    "description": "Label for the scroll direction picker.",
+    "message": "Směr posouvání"
+  },
+  "scrollDirectionNormal": {
+    "description": "Scroll direction option: normal.",
+    "message": "Normální"
+  },
+  "scrollDirectionOpposite": {
+    "description": "Scroll direction option: opposite.",
+    "message": "Opačný (přirozené posouvání)"
+  },
+  "speedFaster": {
+    "description": "Drag speed wording.",
+    "message": "rychleji ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.75"
+      }
+    }
+  },
+  "speedFull": {
+    "description": "Drag speed wording for full speed.",
+    "message": "plná rychlost"
+  },
+  "speedHalf": {
+    "description": "Drag speed wording for the default half speed.",
+    "message": "poloviční rychlost"
+  },
+  "speedLabel": {
+    "description": "Label for the drag speed slider; the speed wording follows.",
+    "message": "Rychlost tažení:"
+  },
+  "speedSlow": {
+    "description": "Drag speed wording.",
+    "message": "pomalu ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.4"
+      }
+    }
+  },
+  "speedVerySlow": {
+    "description": "Drag speed wording for the slowest settings.",
+    "message": "velmi pomalu ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.25"
+      }
+    }
+  },
+  "suggestButton": {
+    "description": "Button: open a suggestion form.",
+    "message": "Navrhnout funkci (zdarma)"
+  },
+  "suggestTitle": {
+    "description": "Pre-filled GitHub issue title for a suggestion.",
+    "message": "Návrh"
+  },
+  "suggestWhatHelps": {
+    "description": "Suggestion form prompt.",
+    "message": "Co by pomohlo:"
+  },
+  "suggestWhoHelps": {
+    "description": "Suggestion form prompt.",
+    "message": "Komu to pomůže / kdy:"
+  },
+  "suiteHeading": {
+    "description": "Section heading. 'Sensory Suite' is the name of the settings suite, keep it.",
+    "message": "Sensory Suite"
+  },
+  "suiteNote": {
+    "description": "Intro paragraph on the options page.",
+    "message": "Vytvořeno pro prsty, dotykové obrazovky, citlivost na světlo, barvoslepost a mozky, které při čtení nesnesou další podněty. Změny se ukládají automaticky a hned platí pro otevřené stránky."
+  },
+  "supportHeading": {
+    "description": "Section heading: support the developer.",
+    "message": "Podpořte vývojářku — zdarma, podle vaší volby"
+  },
+  "supportNote1": {
+    "description": "First paragraph of the support section.",
+    "message": "Toto rozšíření je zdarma a nic nesbírá. Pokud chcete pomoct, můžete — zcela podle vaší volby, nic se nepošle, dokud nestisknete tlačítko a sami nevyplníte formulář:"
+  },
+  "supportNote2": {
+    "description": "Second paragraph of the support section. Keep the <strong> tags around the translated 'Copy errors' button name.",
+    "message": "Nahlášení chyby přiloží jen to, co vložíte — použijte nejdřív <strong>Kopírovat chyby</strong> níže, pokud chcete přiložit i zaznamenaný seznam. Dary mohou přijít později; zatím je dobrá zpráva o chybě nebo návrh tou nejlepší podporou, jaká existuje. ❤️"
+  },
+  "testAreaLabel": {
+    "description": "Accessible label for the test box.",
+    "message": "Testovací oblast posuvníku. Táhněte růžové jezdce nebo použijte klávesy se šipkami."
+  },
+  "testLine": {
+    "description": "One line of filler text inside the test box.",
+    "message": "Řádek $num$ — táhněte růžového jezdce, klepněte na šipku, vnímejte rychlost. Tento řádek je schválně široký, aby měl postranní posuvník kam jít → → →",
+    "placeholders": {
+      "num": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "testReadout": {
+    "description": "Status line under the test box reporting the test scroll position.",
+    "message": "Testovací pozice: dolů $down$%, napříč $across$% · posuvník $width$px · rychlost tažení $speed$.",
+    "placeholders": {
+      "across": {
+        "content": "$2",
+        "example": "10"
+      },
+      "down": {
+        "content": "$1",
+        "example": "25"
+      },
+      "speed": {
+        "content": "$4",
+        "example": "half speed"
+      },
+      "width": {
+        "content": "$3",
+        "example": "50"
+      }
+    }
+  },
+  "testScrollDown": {
+    "description": "Accessible label for the test down arrow.",
+    "message": "Test posunout dolů"
+  },
+  "testScrollLeft": {
+    "description": "Accessible label for the test left arrow.",
+    "message": "Test posunout doleva"
+  },
+  "testScrollRight": {
+    "description": "Accessible label for the test right arrow.",
+    "message": "Test posunout doprava"
+  },
+  "testScrollUp": {
+    "description": "Accessible label for the test up arrow.",
+    "message": "Test posunout nahoru"
+  },
+  "tipArrowStep": {
+    "description": "Tooltip for the arrow step picker.",
+    "message": "Když vyberete větší skok, každé klepnutí na šipku posune stránku dál."
+  },
+  "tipArrows": {
+    "description": "Tooltip for the arrow buttons toggle.",
+    "message": "Když to zapnete, na koncích každého posuvníku se objeví velká trojúhelníková tlačítka, na která lze klepnout."
+  },
+  "tipAutoHide": {
+    "description": "Tooltip for the auto-hide toggle.",
+    "message": "Když to zapnete, posuvníky po 3 tichých sekundách zmizí. Posouvání nebo dotyk okraje je přivede zpět. Nikdy se neskryjí, když táhnete."
+  },
+  "tipClearErrors": {
+    "description": "Tooltip for the clear errors button.",
+    "message": "Smazat zaznamenané chyby z tohoto zařízení."
+  },
+  "tipCopyErrors": {
+    "description": "Tooltip for the copy errors button.",
+    "message": "Zkopírovat seznam chyb, abyste ho mohli vložit do hlášení chyby."
+  },
+  "tipCustomColor": {
+    "description": "Tooltip for the custom color picker.",
+    "message": "Když tady vyberete barvu, jezdec se natře přesně tou barvou. Vedle můžete také napsat hex kód."
+  },
+  "tipCustomColorHex": {
+    "description": "Tooltip for the hex code field.",
+    "message": "Když napíšete hex kód jako #FF1E89 a stisknete Tab, jezdec se natře přesně tou barvou."
+  },
+  "tipEnabled": {
+    "description": "Tooltip for the master switch.",
+    "message": "Když to zapnete, dostanete na každé stránce velké posuvníky na prst. Když to vypnete, vrátí se tenké posuvníky prohlížeče."
+  },
+  "tipExport": {
+    "description": "Tooltip for the export button.",
+    "message": "Stáhnout vaše nastavení jako soubor, který si můžete nechat nebo sdílet."
+  },
+  "tipHPosition": {
+    "description": "Tooltip for the horizontal bar position picker.",
+    "message": "Když vyberete Nahoře, posuvník pro pohyb vlevo a vpravo se přesune na horní okraj, dál od chatovacích polí. Když vyberete Dole, vrátí se zpět."
+  },
+  "tipHorizontal": {
+    "description": "Tooltip for the horizontal bar toggle.",
+    "message": "Když to zapnete, ukáže se dolní posuvník pro pohyb vlevo a vpravo, ale jen když je stránka příliš široká."
+  },
+  "tipImport": {
+    "description": "Tooltip for the import button.",
+    "message": "Načíst nastavení ze souboru, který jste dříve exportovali."
+  },
+  "tipMinThumb": {
+    "description": "Tooltip for the minimum thumb slider.",
+    "message": "Posuňte doprava a jezdec se nikdy nezmenší pod tuto velikost, ani na super dlouhých stránkách."
+  },
+  "tipPalette": {
+    "description": "Tooltip for the palette picker.",
+    "message": "Když vyberete sadu barev, posuvníky se hned přebarví. Sady pro barvoslepé jsou udělané tak, aby jezdec vždy vynikl proti drážce."
+  },
+  "tipPausedSites": {
+    "description": "Tooltip for the paused sites text box.",
+    "message": "Když sem napíšete stránku, růžové posuvníky se na té stránce vypnou a vrátí se její běžné posuvníky. Jedna stránka na řádek."
+  },
+  "tipPosition": {
+    "description": "Tooltip for the vertical bar position picker.",
+    "message": "Když vyberete Vlevo, postranní posuvník se přesune na levý okraj. Když vyberete Vpravo, vrátí se tam, kde ho většina lidí čeká."
+  },
+  "tipReportError": {
+    "description": "Tooltip for the report button.",
+    "message": "Otevřít předvyplněné hlášení chyby. Nic se nepošle, dokud ho tam neodešlete."
+  },
+  "tipReset": {
+    "description": "Tooltip for the reset button.",
+    "message": "Zpět na 50px Deviant Pink, poloviční rychlost, vše zapnuté."
+  },
+  "tipScrollDirection": {
+    "description": "Tooltip for the scroll direction picker.",
+    "message": "Automaticky zrcadlí posuvník na stránkách zprava doleva, jako je arabština. Opačně převrátí tažení, takže to působí, jako byste tlačili stránku."
+  },
+  "tipSpeed": {
+    "description": "Tooltip for the drag speed slider.",
+    "message": "Posuňte doleva a stránka se hýbe pomaleji než váš prst, což se snáz čte. Posuňte doprava pro plnou rychlost."
+  },
+  "tipSuggest": {
+    "description": "Tooltip for the suggest button.",
+    "message": "Otevřít předvyplněný formulář návrhu. Nic se nepošle, dokud ho tam neodešlete."
+  },
+  "tipTooltips": {
+    "description": "Tooltip for the tooltips toggle.",
+    "message": "Když to zapnete, budou se ukazovat malá vyskakovací vysvětlení jako toto. Psaná vysvětlení pod každým nastavením vždy zůstanou."
+  },
+  "tipVertical": {
+    "description": "Tooltip for the vertical bar toggle.",
+    "message": "Když to zapnete, ukáže se postranní posuvník pro pohyb nahoru a dolů."
+  },
+  "tipWidth": {
+    "description": "Tooltip for the width slider.",
+    "message": "Posuňte doprava a posuvník bude tlustší a snáz se chytí. Posuňte doleva a zabere méně místa."
+  },
+  "widthLabel": {
+    "description": "Label for the width slider; the pixel value follows.",
+    "message": "Šířka posuvníku:"
+  }
+}

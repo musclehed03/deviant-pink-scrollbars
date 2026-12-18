@@ -1,0 +1,646 @@
+{
+  "appDesc": {
+    "description": "Extension description shown in the browser's extension manager and store listings.",
+    "message": "Fingerstore rosa rullefelt med store pilknapper på alle nettsider, som passer til systemvinduene."
+  },
+  "appName": {
+    "description": "Extension name. Brand name, do not translate.",
+    "message": "Deviant Pink Scrollbars"
+  },
+  "arrowStepLabel": {
+    "description": "Label for the arrow step picker.",
+    "message": "Trinn for pilknapper"
+  },
+  "arrowStepLarge": {
+    "description": "Arrow step option: large.",
+    "message": "Stort hopp"
+  },
+  "arrowStepMedium": {
+    "description": "Arrow step option: medium; translate '(default)'.",
+    "message": "Middels hopp (standard)"
+  },
+  "arrowStepSmall": {
+    "description": "Arrow step option: small.",
+    "message": "Lite hopp"
+  },
+  "autoHideLabel": {
+    "description": "Label for the auto-hide toggle.",
+    "message": "Skjul automatisk når den ikke brukes"
+  },
+  "bugRecordedErrors": {
+    "description": "Bug report form prompt. 'Copy errors' is the button name; use its translation.",
+    "message": "Lagrede feil (lim inn fra Kopier feil hvis du vil ha dem med):"
+  },
+  "bugSettings": {
+    "description": "Bug report line describing the current settings. The palette value is an internal palette name and stays as-is.",
+    "message": "Innstillinger: felt $width$px, palett $palette$, drahastighet $speed$",
+    "placeholders": {
+      "palette": {
+        "content": "$2",
+        "example": "pink"
+      },
+      "speed": {
+        "content": "$3",
+        "example": "0.5"
+      },
+      "width": {
+        "content": "$1",
+        "example": "50"
+      }
+    }
+  },
+  "bugTitle": {
+    "description": "Pre-filled GitHub issue title for a bug report.",
+    "message": "Feilrapport"
+  },
+  "bugWhatExpected": {
+    "description": "Bug report form prompt.",
+    "message": "Hva jeg forventet:"
+  },
+  "bugWhatHappened": {
+    "description": "Bug report form prompt.",
+    "message": "Hva som skjedde:"
+  },
+  "clearErrorsButton": {
+    "description": "Button: delete the recorded errors.",
+    "message": "Fjern feil"
+  },
+  "copiedOk": {
+    "description": "Status after copying the error list.",
+    "message": "Kopiert — lim det inn i en feilrapport."
+  },
+  "copyErrorsButton": {
+    "description": "Button: copy the error list.",
+    "message": "Kopier feil"
+  },
+  "copyFailed": {
+    "description": "Status when copying the error list fails.",
+    "message": "Kopieringen mislyktes — merk listen og kopier den for hånd."
+  },
+  "customColorHexLabel": {
+    "description": "Accessible label for the hex code text field.",
+    "message": "Hexkode for egen farge"
+  },
+  "customColorLabel": {
+    "description": "Label for the custom color picker.",
+    "message": "Egen farge på tommelen"
+  },
+  "errorAt": {
+    "description": "Word before the file name in an error list entry.",
+    "message": "ved"
+  },
+  "errorListLabel": {
+    "description": "Accessible label for the error list.",
+    "message": "Lagrede feil"
+  },
+  "errorPage": {
+    "description": "Word before the page address in an error list entry.",
+    "message": "side"
+  },
+  "errorSeenTimes": {
+    "description": "Note in the error list when the same error happened more than once.",
+    "message": "(sett $count$ ganger)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "errorsCopyHeader": {
+    "description": "First line of the copied error list. Brand name stays.",
+    "message": "Deviant Pink Scrollbars feil:"
+  },
+  "errorsCountMany": {
+    "description": "Error count line when more than one error is recorded.",
+    "message": "$count$ feil lagret på denne enheten.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "errorsCountOne": {
+    "description": "Error count line when exactly one error is recorded.",
+    "message": "$count$ feil lagret på denne enheten.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "errorsHeading": {
+    "description": "Section heading: recorded errors.",
+    "message": "Innsamlede feil"
+  },
+  "errorsNone": {
+    "description": "Shown when the error list is empty.",
+    "message": "Ingen feil lagret."
+  },
+  "errorsNote": {
+    "description": "Note in the errors section.",
+    "message": "Hvis selve rullefeltet får en feil, lagres den her, bare på denne enheten — den sendes aldri noe sted. Kopier listen til en feilrapport hvis noe ser feil ut."
+  },
+  "explainArrowStep": {
+    "description": "Plain-language explanation under the arrow step picker.",
+    "message": "Hvor langt ett trykk på en pilknapp hopper på siden. Lite hopp, middels hopp eller stort hopp."
+  },
+  "explainArrows": {
+    "description": "Plain-language explanation under the arrows toggle.",
+    "message": "De store trekantknappene i endene av hvert felt. Trykk på en, og siden hopper litt. Slå dem av hvis du bare vil ha tommelen."
+  },
+  "explainAutoHide": {
+    "description": "Plain-language explanation under the auto-hide toggle.",
+    "message": "Feltene blekner bort etter 3 stille sekunder, så ingenting forstyrrer deg mens du leser. Rull eller rør ved kanten, og de kommer rett tilbake."
+  },
+  "explainCustomColor": {
+    "description": "Plain-language explanation under the custom color picker.",
+    "message": "Velg hvilken farge du vil, eller skriv hexkoden dens — det hemmelige navnet hver farge har, som #FF1E89 for sterk rosa."
+  },
+  "explainEnabled": {
+    "description": "Plain-language explanation under the master switch.",
+    "message": "Den store bryteren. På betyr at du får de store feltene som er lette å gripe. Av betyr at nettleserens egne tynne felt kommer tilbake."
+  },
+  "explainHPosition": {
+    "description": "Plain-language explanation under the horizontal position picker.",
+    "message": "Hvor feltet for venstre og høyre bor. Nederst er normalt. Øverst holder det unna chatbokser og videokontroller nederst."
+  },
+  "explainHorizontal": {
+    "description": "Plain-language explanation under the horizontal toggle.",
+    "message": "Feltet nederst som flytter siden til venstre og høyre. Det vises bare når siden er for bred til å passe."
+  },
+  "explainMinThumb": {
+    "description": "Plain-language explanation under the minimum thumb slider.",
+    "message": "På en superlang side krymper tommelen. Dette er det minste den får lov til å bli, så den alltid kan gripes."
+  },
+  "explainPalette": {
+    "description": "Plain-language explanation under the palette picker.",
+    "message": "Fargefamilien for feltene. Det finnes egne sett for alle slags fargeblindhet, pluss gråtoner, pluss din egen farge."
+  },
+  "explainPausedSites": {
+    "description": "Plain-language explanation under the paused sites box.",
+    "message": "Nettsteder der du vil at de rosa feltene skal la deg være i fred, ett per linje. På de nettstedene kommer nettleserens egne felt tilbake. Underdomener teller også."
+  },
+  "explainPosition": {
+    "description": "Plain-language explanation under the position picker.",
+    "message": "Hvilken side feltet for opp og ned bor på. Høyre er normalt. Venstre er fint for venstrehender, eller når en side legger knappene sine til høyre."
+  },
+  "explainScrollDirection": {
+    "description": "Plain-language explanation under the scroll direction picker.",
+    "message": "Auto betyr at feltet følger siden: sider på arabisk, hebraisk og urdu leses fra høyre til venstre, så feltet speiler seg selv. Motsatt snur dragningen, som å skyve selve siden."
+  },
+  "explainSpeed": {
+    "description": "Plain-language explanation under the speed slider.",
+    "message": "Hvor fort siden beveger seg når du drar tommelen. Halv hastighet betyr at siden beveger seg saktere enn fingeren din, så det er lettere å lese."
+  },
+  "explainTooltips": {
+    "description": "Plain-language explanation under the tooltips toggle.",
+    "message": "De små popup-notatene som forklarer hver innstilling når du holder musen over den eller tabber til den. Slå dette av hvis popup-vinduene plager deg — de skrevne forklaringene blir værende."
+  },
+  "explainVertical": {
+    "description": "Plain-language explanation under the vertical toggle.",
+    "message": "Feltet på siden som flytter siden opp og ned. Slå det av hvis du bare vil ha feltet nederst."
+  },
+  "explainWidth": {
+    "description": "Plain-language explanation under the width slider.",
+    "message": "Hvor tykt feltet er. Større er lettere å gripe med en finger. Mindre tar opp mindre av siden."
+  },
+  "exportButton": {
+    "description": "Button: export settings to a file.",
+    "message": "Eksporter innstillinger"
+  },
+  "footerBuiltBy": {
+    "description": "Footer credit line. Keep names, links and URLs exactly; translate 'Built by' and 'Open source'.",
+    "message": "Bygget av Sonja Kelley · Dollhouse Deviants · Åpen kildekode (MIT): <a href=\"https://github.com/musclehed03/deviant-pink-scrollbars\">github.com/musclehed03/deviant-pink-scrollbars</a> · <a href=\"https://dollhousedeviants.com\">dollhousedeviants.com</a>"
+  },
+  "footerNote": {
+    "description": "Footer privacy note.",
+    "message": "Ingen data samles inn. Innstillinger blir i nettleseren din (og synkroniseres med nettleserkontoen din hvis du bruker synkronisering). Feil blir på denne enheten."
+  },
+  "hPositionBottom": {
+    "description": "Position option: bottom edge.",
+    "message": "Nederste kant"
+  },
+  "hPositionLabel": {
+    "description": "Label for the horizontal bar position picker.",
+    "message": "Plassering av vannrett felt"
+  },
+  "hPositionTop": {
+    "description": "Position option: top edge.",
+    "message": "Øverste kant"
+  },
+  "headerSub": {
+    "description": "Sub-heading under the extension name on the options page; the version number follows. 'Dollhouse Deviants' and 'Sensory Suite' are names, keep them.",
+    "message": "Dollhouse Deviants™ Sensory Suite kontroller · versjon"
+  },
+  "hexError": {
+    "description": "Status shown when a typed hex code is not valid.",
+    "message": "Hex trenger 6 sifre, som #FF1E89."
+  },
+  "importButton": {
+    "description": "Button: import settings from a file.",
+    "message": "Importer innstillinger"
+  },
+  "importFailed": {
+    "description": "Status shown when an imported settings file cannot be read.",
+    "message": "Importen mislyktes — den filen er ikke gyldig JSON for innstillinger."
+  },
+  "incognitoHeading": {
+    "description": "Section heading: incognito / private windows.",
+    "message": "Inkognito"
+  },
+  "incognitoNote1": {
+    "description": "First paragraph of the incognito section.",
+    "message": "Denne utvidelsen kan kjøre i inkognito-/private vinduer, men bare hvis du velger det — nettlesere lar aldri en utvidelse slå det på selv, og det finnes ingen knapp for det på denne siden. Bryteren finnes i nettleseren din:"
+  },
+  "incognitoNote2": {
+    "description": "Per-browser steps for allowing private windows. Keep browser names, the brave://, chrome://, edge:// and about: addresses, and the <strong> and <br> tags exactly; translate the menu words inside the <strong> tags to match the browser's own wording in that language where known.",
+    "message": "<strong>Brave:</strong> brave://extensions → Deviant Pink Scrollbars → <strong>Detaljer</strong> → <strong>Tillat i privat</strong>.<br><strong>Chrome:</strong> chrome://extensions → Detaljer → <strong>Tillat i inkognito</strong>.<br><strong>Edge:</strong> edge://extensions → Detaljer → <strong>Tillat i InPrivate</strong>.<br><strong>Firefox:</strong> about:addons → Deviant Pink Scrollbars → <strong>Kjør i private vinduer: Tillat</strong>."
+  },
+  "incognitoNote3": {
+    "description": "Last paragraph of the incognito section.",
+    "message": "Innstillinger gjelder også der. Feil lagres aldri fra private sider."
+  },
+  "labelArrows": {
+    "description": "Label for the arrow buttons toggle.",
+    "message": "Pilknapper"
+  },
+  "labelEnabled": {
+    "description": "Label for the master on/off switch.",
+    "message": "Rullefelt på"
+  },
+  "labelHorizontal": {
+    "description": "Label for the horizontal bar toggle.",
+    "message": "Vannrett felt (nederste kant)"
+  },
+  "labelTooltips": {
+    "description": "Label for the tooltips toggle.",
+    "message": "Verktøytips på denne siden"
+  },
+  "labelVertical": {
+    "description": "Label for the vertical bar toggle.",
+    "message": "Loddrett felt (høyre kant)"
+  },
+  "minThumbLabel": {
+    "description": "Label for the minimum thumb slider; the pixel value follows.",
+    "message": "Minste lengde på tommelen:"
+  },
+  "pageTitle": {
+    "description": "Options page browser-tab title.",
+    "message": "Deviant Pink Scrollbars — Innstillinger"
+  },
+  "paletteAchromatopsia": {
+    "description": "Palette option. Keep the medical terms; translate the part in parentheses.",
+    "message": "Achromatopsia / monochromacy (ingen farge)"
+  },
+  "paletteCustom": {
+    "description": "Palette option: custom color.",
+    "message": "Egen — bruk din egen hex"
+  },
+  "paletteCyan": {
+    "description": "Palette option: cyan.",
+    "message": "Cyan"
+  },
+  "paletteDeuteranomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Deuteranomaly (svakt grønt syn)"
+  },
+  "paletteDeuteranopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Deuteranopia (grønnblind)"
+  },
+  "paletteGrayscale": {
+    "description": "Palette option: grayscale.",
+    "message": "Gråtoner"
+  },
+  "paletteGroupColorblind": {
+    "description": "Group label for the color-blind palettes.",
+    "message": "Støtte for fargeblindhet"
+  },
+  "paletteLabel": {
+    "description": "Label for the palette picker.",
+    "message": "Fargepalett"
+  },
+  "palettePink": {
+    "description": "Palette option. 'Deviant Pink' is the palette name, keep it; translate '(default)'.",
+    "message": "Deviant Pink (standard)"
+  },
+  "paletteProtanomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Protanomaly (svakt rødt syn)"
+  },
+  "paletteProtanopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Protanopia (rødblind)"
+  },
+  "paletteTritanomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Tritanomaly (svakt blått syn)"
+  },
+  "paletteTritanopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Tritanopia (blåblind)"
+  },
+  "paletteWhite": {
+    "description": "Palette option: white, high contrast.",
+    "message": "Hvit / høy kontrast"
+  },
+  "pausedSitesLabel": {
+    "description": "Label for the paused sites text box.",
+    "message": "Nettsteder på pause (ett per linje)"
+  },
+  "pausedSitesPlaceholder": {
+    "description": "Example sites in the paused sites box. Example domains stay the same in every language.",
+    "message": "example.com\nbank.example.org"
+  },
+  "positionLabel": {
+    "description": "Label for the vertical bar position picker.",
+    "message": "Plassering av loddrett felt"
+  },
+  "positionLeft": {
+    "description": "Position option: left edge.",
+    "message": "Venstre kant"
+  },
+  "positionRight": {
+    "description": "Position option: right edge.",
+    "message": "Høyre kant"
+  },
+  "previewLabel": {
+    "description": "Heading for the live test area.",
+    "message": "Prøv det her — du trenger ikke forlate denne siden"
+  },
+  "previewNote": {
+    "description": "Note under the test area heading.",
+    "message": "Denne testboksen bruker innstillingene dine i virkelig størrelse, på siden du valgte. Dra tomlene, trykk på pilene, sjekk grepet og hastigheten — endre en innstilling ovenfor, og testboksen endrer seg med den, rett her."
+  },
+  "reportErrorButton": {
+    "description": "Button: open a bug report form.",
+    "message": "Rapporter en feil (gratis)"
+  },
+  "resetButton": {
+    "description": "Button: reset all settings.",
+    "message": "Tilbakestill til standard"
+  },
+  "saveFailed": {
+    "description": "Status shown when saving fails; the browser's error wording follows.",
+    "message": "Kunne ikke lagre: $error$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "QUOTA_BYTES quota exceeded"
+      }
+    }
+  },
+  "savedOk": {
+    "description": "Status shown after settings save.",
+    "message": "Lagret — åpne sider oppdateres med en gang."
+  },
+  "scrollDirectionAuto": {
+    "description": "Scroll direction option: automatic.",
+    "message": "Auto — følg sidens retning (RTL-bevisst)"
+  },
+  "scrollDirectionLabel": {
+    "description": "Label for the scroll direction picker.",
+    "message": "Rulleretning"
+  },
+  "scrollDirectionNormal": {
+    "description": "Scroll direction option: normal.",
+    "message": "Normal"
+  },
+  "scrollDirectionOpposite": {
+    "description": "Scroll direction option: opposite.",
+    "message": "Motsatt (naturlig rulling)"
+  },
+  "speedFaster": {
+    "description": "Drag speed wording.",
+    "message": "raskere ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.75"
+      }
+    }
+  },
+  "speedFull": {
+    "description": "Drag speed wording for full speed.",
+    "message": "full hastighet"
+  },
+  "speedHalf": {
+    "description": "Drag speed wording for the default half speed.",
+    "message": "halv hastighet"
+  },
+  "speedLabel": {
+    "description": "Label for the drag speed slider; the speed wording follows.",
+    "message": "Drahastighet:"
+  },
+  "speedSlow": {
+    "description": "Drag speed wording.",
+    "message": "sakte ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.4"
+      }
+    }
+  },
+  "speedVerySlow": {
+    "description": "Drag speed wording for the slowest settings.",
+    "message": "veldig sakte ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.25"
+      }
+    }
+  },
+  "suggestButton": {
+    "description": "Button: open a suggestion form.",
+    "message": "Foreslå en funksjon (gratis)"
+  },
+  "suggestTitle": {
+    "description": "Pre-filled GitHub issue title for a suggestion.",
+    "message": "Forslag"
+  },
+  "suggestWhatHelps": {
+    "description": "Suggestion form prompt.",
+    "message": "Hva ville hjulpet:"
+  },
+  "suggestWhoHelps": {
+    "description": "Suggestion form prompt.",
+    "message": "Hvem det hjelper / når:"
+  },
+  "suiteHeading": {
+    "description": "Section heading. 'Sensory Suite' is the name of the settings suite, keep it.",
+    "message": "Sensory Suite"
+  },
+  "suiteNote": {
+    "description": "Intro paragraph on the options page.",
+    "message": "Bygget for fingre, berøringsskjermer, lysfølsomhet, fargeblindhet og hjerner som ikke tåler ekstra stimulering mens de leser. Endringer lagres automatisk og gjelder for åpne sider med en gang."
+  },
+  "supportHeading": {
+    "description": "Section heading: support the developer.",
+    "message": "Støtt utvikleren — gratis, etter eget valg"
+  },
+  "supportNote1": {
+    "description": "First paragraph of the support section.",
+    "message": "Denne utvidelsen er gratis og samler inn ingenting. Hvis du vil hjelpe, kan du — helt etter eget valg, ingenting sendes med mindre du trykker på en knapp og fyller ut skjemaet selv:"
+  },
+  "supportNote2": {
+    "description": "Second paragraph of the support section. Keep the <strong> tags around the translated 'Copy errors' button name.",
+    "message": "Å rapportere en feil legger bare ved det du limer inn — bruk <strong>Kopier feil</strong> nedenfor først hvis du vil ha den lagrede listen med. Donasjoner kan komme senere; foreløpig er en god feilrapport eller et godt forslag den beste støtten som finnes. ❤️"
+  },
+  "testAreaLabel": {
+    "description": "Accessible label for the test box.",
+    "message": "Testområde for rullefelt. Dra de rosa tomlene eller bruk piltastene."
+  },
+  "testLine": {
+    "description": "One line of filler text inside the test box.",
+    "message": "Linje $num$ — dra den rosa tommelen, trykk på en pil, kjenn hastigheten. Denne linjen er bred med vilje, så feltet sidelengs har et sted å gå → → →",
+    "placeholders": {
+      "num": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "testReadout": {
+    "description": "Status line under the test box reporting the test scroll position.",
+    "message": "Testplassering: ned $down$%, bortover $across$% · felt $width$px · drahastighet $speed$.",
+    "placeholders": {
+      "across": {
+        "content": "$2",
+        "example": "10"
+      },
+      "down": {
+        "content": "$1",
+        "example": "25"
+      },
+      "speed": {
+        "content": "$4",
+        "example": "half speed"
+      },
+      "width": {
+        "content": "$3",
+        "example": "50"
+      }
+    }
+  },
+  "testScrollDown": {
+    "description": "Accessible label for the test down arrow.",
+    "message": "Test rull ned"
+  },
+  "testScrollLeft": {
+    "description": "Accessible label for the test left arrow.",
+    "message": "Test rull til venstre"
+  },
+  "testScrollRight": {
+    "description": "Accessible label for the test right arrow.",
+    "message": "Test rull til høyre"
+  },
+  "testScrollUp": {
+    "description": "Accessible label for the test up arrow.",
+    "message": "Test rull opp"
+  },
+  "tipArrowStep": {
+    "description": "Tooltip for the arrow step picker.",
+    "message": "Hvis du velger et større hopp, vil hvert piltrykk flytte siden lenger."
+  },
+  "tipArrows": {
+    "description": "Tooltip for the arrow buttons toggle.",
+    "message": "Hvis du slår på dette, settes store trykkbare trekantknapper i endene av hvert felt."
+  },
+  "tipAutoHide": {
+    "description": "Tooltip for the auto-hide toggle.",
+    "message": "Hvis du slår på dette, blekner feltene bort etter 3 stille sekunder. Å rulle eller røre ved kanten bringer dem tilbake. De skjuler seg aldri mens du drar."
+  },
+  "tipClearErrors": {
+    "description": "Tooltip for the clear errors button.",
+    "message": "Slett de lagrede feilene fra denne enheten."
+  },
+  "tipCopyErrors": {
+    "description": "Tooltip for the copy errors button.",
+    "message": "Kopier feillisten, så du kan lime den inn i en feilrapport."
+  },
+  "tipCustomColor": {
+    "description": "Tooltip for the custom color picker.",
+    "message": "Hvis du velger en farge her, males tommelen i akkurat den fargen. Du kan også skrive en hexkode ved siden av den."
+  },
+  "tipCustomColorHex": {
+    "description": "Tooltip for the hex code field.",
+    "message": "Hvis du skriver en hexkode som #FF1E89 og trykker på Tab, males tommelen i akkurat den fargen."
+  },
+  "tipEnabled": {
+    "description": "Tooltip for the master switch.",
+    "message": "Hvis du slår på dette, får du store fingerstore felt på alle sider. Hvis du slår det av, kommer nettleserens tynne felt tilbake."
+  },
+  "tipExport": {
+    "description": "Tooltip for the export button.",
+    "message": "Last ned innstillingene dine som en fil du kan beholde eller dele."
+  },
+  "tipHPosition": {
+    "description": "Tooltip for the horizontal bar position picker.",
+    "message": "Hvis du velger Øverst, flyttes feltet for venstre og høyre til øverste kant, unna chatbokser. Hvis du velger Nederst, settes det tilbake."
+  },
+  "tipHorizontal": {
+    "description": "Tooltip for the horizontal bar toggle.",
+    "message": "Hvis du slår på dette, vises feltet nederst for å flytte til venstre og høyre, men bare når siden er for bred."
+  },
+  "tipImport": {
+    "description": "Tooltip for the import button.",
+    "message": "Last inn innstillinger fra en fil du eksporterte tidligere."
+  },
+  "tipMinThumb": {
+    "description": "Tooltip for the minimum thumb slider.",
+    "message": "Skyv til høyre, og tommelen krymper aldri under den størrelsen, selv på superlange sider."
+  },
+  "tipPalette": {
+    "description": "Tooltip for the palette picker.",
+    "message": "Hvis du velger et fargesett, farges feltene om med en gang. Settene for fargeblindhet er laget slik at tommelen alltid skiller seg ut fra sporet."
+  },
+  "tipPausedSites": {
+    "description": "Tooltip for the paused sites text box.",
+    "message": "Hvis du skriver et nettsted her, slås de rosa feltene av på det nettstedet, og de vanlige feltene dets kommer tilbake. Ett nettsted per linje."
+  },
+  "tipPosition": {
+    "description": "Tooltip for the vertical bar position picker.",
+    "message": "Hvis du velger Venstre, flyttes sidefeltet til venstre kant. Hvis du velger Høyre, settes det tilbake der de fleste forventer det."
+  },
+  "tipReportError": {
+    "description": "Tooltip for the report button.",
+    "message": "Åpne en forhåndsutfylt feilrapport. Ingenting sendes før du sender den inn der."
+  },
+  "tipReset": {
+    "description": "Tooltip for the reset button.",
+    "message": "Tilbake til 50px Deviant Pink, halv hastighet, alt på."
+  },
+  "tipScrollDirection": {
+    "description": "Tooltip for the scroll direction picker.",
+    "message": "Auto speiler feltet på sider fra høyre til venstre som arabisk. Motsatt snur dragningen, så det føles som å skyve siden."
+  },
+  "tipSpeed": {
+    "description": "Tooltip for the drag speed slider.",
+    "message": "Skyv til venstre, og siden beveger seg saktere enn fingeren din, noe som er lettere å lese. Skyv til høyre for full hastighet."
+  },
+  "tipSuggest": {
+    "description": "Tooltip for the suggest button.",
+    "message": "Åpne et forhåndsutfylt forslagsskjema. Ingenting sendes før du sender det inn der."
+  },
+  "tipTooltips": {
+    "description": "Tooltip for the tooltips toggle.",
+    "message": "Hvis du slår på dette, vises små popup-forklaringer som denne. De skrevne forklaringene under hver innstilling blir alltid værende."
+  },
+  "tipVertical": {
+    "description": "Tooltip for the vertical bar toggle.",
+    "message": "Hvis du slår på dette, vises sidefeltet for å flytte opp og ned."
+  },
+  "tipWidth": {
+    "description": "Tooltip for the width slider.",
+    "message": "Skyv til høyre, og feltet blir tykkere og lettere å gripe. Skyv til venstre, og det tar opp mindre plass."
+  },
+  "widthLabel": {
+    "description": "Label for the width slider; the pixel value follows.",
+    "message": "Bredde på rullefelt:"
+  }
+}

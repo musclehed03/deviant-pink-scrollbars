@@ -1,8 +1,9 @@
 {
   "manifest_version": 3,
-  "name": "Deviant Pink Scrollbars",
+  "default_locale": "en",
+  "name": "__MSG_appName__",
   "version": "2.7",
-  "description": "Finger-sized pink scrollbars with big arrow buttons on every web page, matching the system windows.",
+  "description": "__MSG_appDesc__",
   "permissions": [
     "storage"
   ],

@@ -1,0 +1,646 @@
+{
+  "appDesc": {
+    "description": "Extension description shown in the browser's extension manager and store listings.",
+    "message": "แถบเลื่อนสีชมพูขนาดเท่านิ้วมือ พร้อมปุ่มลูกศรใหญ่ในทุกเว็บเพจ ตรงกับหน้าต่างของระบบ"
+  },
+  "appName": {
+    "description": "Extension name. Brand name, do not translate.",
+    "message": "Deviant Pink Scrollbars"
+  },
+  "arrowStepLabel": {
+    "description": "Label for the arrow step picker.",
+    "message": "ขั้นของปุ่มลูกศร"
+  },
+  "arrowStepLarge": {
+    "description": "Arrow step option: large.",
+    "message": "กระโดดใหญ่"
+  },
+  "arrowStepMedium": {
+    "description": "Arrow step option: medium; translate '(default)'.",
+    "message": "กระโดดปานกลาง (ค่าเริ่มต้น)"
+  },
+  "arrowStepSmall": {
+    "description": "Arrow step option: small.",
+    "message": "กระโดดเล็ก"
+  },
+  "autoHideLabel": {
+    "description": "Label for the auto-hide toggle.",
+    "message": "ซ่อนอัตโนมัติเมื่อไม่ได้ใช้"
+  },
+  "bugRecordedErrors": {
+    "description": "Bug report form prompt. 'Copy errors' is the button name; use its translation.",
+    "message": "ข้อผิดพลาดที่บันทึกไว้ (วางจาก คัดลอกข้อผิดพลาด หากต้องการรวมไว้):"
+  },
+  "bugSettings": {
+    "description": "Bug report line describing the current settings. The palette value is an internal palette name and stays as-is.",
+    "message": "การตั้งค่า: แถบ $width$px, พาเลต $palette$, ความเร็วในการลาก $speed$",
+    "placeholders": {
+      "palette": {
+        "content": "$2",
+        "example": "pink"
+      },
+      "speed": {
+        "content": "$3",
+        "example": "0.5"
+      },
+      "width": {
+        "content": "$1",
+        "example": "50"
+      }
+    }
+  },
+  "bugTitle": {
+    "description": "Pre-filled GitHub issue title for a bug report.",
+    "message": "รายงานข้อผิดพลาด"
+  },
+  "bugWhatExpected": {
+    "description": "Bug report form prompt.",
+    "message": "สิ่งที่ฉันคาดหวัง:"
+  },
+  "bugWhatHappened": {
+    "description": "Bug report form prompt.",
+    "message": "สิ่งที่เกิดขึ้น:"
+  },
+  "clearErrorsButton": {
+    "description": "Button: delete the recorded errors.",
+    "message": "ล้างข้อผิดพลาด"
+  },
+  "copiedOk": {
+    "description": "Status after copying the error list.",
+    "message": "คัดลอกแล้ว — วางลงในรายงานข้อผิดพลาด"
+  },
+  "copyErrorsButton": {
+    "description": "Button: copy the error list.",
+    "message": "คัดลอกข้อผิดพลาด"
+  },
+  "copyFailed": {
+    "description": "Status when copying the error list fails.",
+    "message": "คัดลอกไม่สำเร็จ — เลือกรายการและคัดลอกด้วยตัวเอง"
+  },
+  "customColorHexLabel": {
+    "description": "Accessible label for the hex code text field.",
+    "message": "รหัส hex ของสีที่กำหนดเอง"
+  },
+  "customColorLabel": {
+    "description": "Label for the custom color picker.",
+    "message": "สีของตัวเลื่อนที่กำหนดเอง"
+  },
+  "errorAt": {
+    "description": "Word before the file name in an error list entry.",
+    "message": "ที่"
+  },
+  "errorListLabel": {
+    "description": "Accessible label for the error list.",
+    "message": "ข้อผิดพลาดที่บันทึกไว้"
+  },
+  "errorPage": {
+    "description": "Word before the page address in an error list entry.",
+    "message": "หน้า"
+  },
+  "errorSeenTimes": {
+    "description": "Note in the error list when the same error happened more than once.",
+    "message": "(เห็น $count$ ครั้ง)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "errorsCopyHeader": {
+    "description": "First line of the copied error list. Brand name stays.",
+    "message": "ข้อผิดพลาด Deviant Pink Scrollbars:"
+  },
+  "errorsCountMany": {
+    "description": "Error count line when more than one error is recorded.",
+    "message": "บันทึกข้อผิดพลาด $count$ รายการในอุปกรณ์นี้",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "errorsCountOne": {
+    "description": "Error count line when exactly one error is recorded.",
+    "message": "บันทึกข้อผิดพลาด $count$ รายการในอุปกรณ์นี้",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "errorsHeading": {
+    "description": "Section heading: recorded errors.",
+    "message": "ข้อผิดพลาดที่รวบรวมไว้"
+  },
+  "errorsNone": {
+    "description": "Shown when the error list is empty.",
+    "message": "ไม่มีข้อผิดพลาดที่บันทึกไว้"
+  },
+  "errorsNote": {
+    "description": "Note in the errors section.",
+    "message": "หากแถบเลื่อนเองพบข้อผิดพลาด จะบันทึกไว้ที่นี่ในอุปกรณ์นี้เท่านั้น — ไม่ส่งไปที่ไหนเลย คัดลอกรายการลงในรายงานข้อผิดพลาดหากมีอะไรดูผิดปกติ"
+  },
+  "explainArrowStep": {
+    "description": "Plain-language explanation under the arrow step picker.",
+    "message": "หน้าจะกระโดดไปไกลแค่ไหนเมื่อแตะปุ่มลูกศรหนึ่งครั้ง กระโดดเล็ก กระโดดปานกลาง หรือกระโดดใหญ่"
+  },
+  "explainArrows": {
+    "description": "Plain-language explanation under the arrows toggle.",
+    "message": "ปุ่มสามเหลี่ยมใหญ่ที่ปลายของแต่ละแถบ แตะปุ่มหนึ่งและหน้าจะกระโดดเล็กน้อย ปิดปุ่มเหล่านี้หากต้องการเฉพาะตัวเลื่อน"
+  },
+  "explainAutoHide": {
+    "description": "Plain-language explanation under the auto-hide toggle.",
+    "message": "แถบจะจางหายไปหลังจากเงียบ 3 วินาที เพื่อไม่ให้มีอะไรรบกวนขณะอ่าน เลื่อนหรือแตะขอบและแถบจะกลับมาทันที"
+  },
+  "explainCustomColor": {
+    "description": "Plain-language explanation under the custom color picker.",
+    "message": "เลือกสีใดก็ได้ที่ชอบ หรือพิมพ์รหัส hex — ชื่อลับที่ทุกสีมี เช่น #FF1E89 สำหรับสีชมพูร้อน"
+  },
+  "explainEnabled": {
+    "description": "Plain-language explanation under the master switch.",
+    "message": "สวิตช์ใหญ่ เปิดหมายความว่าคุณได้แถบใหญ่ที่จับง่าย ปิดหมายความว่าแถบบาง ๆ ของเบราว์เซอร์จะกลับมา"
+  },
+  "explainHPosition": {
+    "description": "Plain-language explanation under the horizontal position picker.",
+    "message": "แถบซ้าย-และ-ขวาอยู่ที่ไหน ด้านล่างเป็นปกติ ด้านบนทำให้มันอยู่ห่างจากกล่องแชทและตัวควบคุมวิดีโอที่ด้านล่าง"
+  },
+  "explainHorizontal": {
+    "description": "Plain-language explanation under the horizontal toggle.",
+    "message": "แถบที่ด้านล่างที่เลื่อนหน้าไปทางซ้ายและขวา จะแสดงเฉพาะเมื่อหน้ากว้างเกินกว่าจะพอดี"
+  },
+  "explainMinThumb": {
+    "description": "Plain-language explanation under the minimum thumb slider.",
+    "message": "ในหน้าที่ยาวมาก ตัวเลื่อนจะหดลง นี่คือขนาดเล็กที่สุดที่อนุญาตให้เป็นได้ จึงจับได้ง่ายเสมอ"
+  },
+  "explainPalette": {
+    "description": "Plain-language explanation under the palette picker.",
+    "message": "ตระกูลสีสำหรับแถบ มีชุดพิเศษสำหรับตาบอดสีทุกชนิด บวกกับโทนสีเทา บวกกับสีของคุณเอง"
+  },
+  "explainPausedSites": {
+    "description": "Plain-language explanation under the paused sites box.",
+    "message": "เว็บไซต์ที่คุณต้องการให้แถบสีชมพูไม่รบกวน หนึ่งเว็บต่อหนึ่งบรรทัด ในเว็บไซต์เหล่านั้น แถบของเบราว์เซอร์จะกลับมา โดเมนย่อยก็นับด้วย"
+  },
+  "explainPosition": {
+    "description": "Plain-language explanation under the position picker.",
+    "message": "แถบขึ้น-และ-ลงอยู่ด้านไหน ขวาเป็นปกติ ซ้ายดีสำหรับมือซ้าย หรือเมื่อหน้าเว็บวางปุ่มไว้ทางขวา"
+  },
+  "explainScrollDirection": {
+    "description": "Plain-language explanation under the scroll direction picker.",
+    "message": "อัตโนมัติหมายความว่าแถบจะตามหน้า: หน้าภาษาอาหรับ ฮีบรู และอูรดูอ่านจากขวาไปซ้าย ดังนั้นแถบจะสะท้อนตัวเอง ตรงข้ามจะพลิกการลาก เหมือนผลักหน้าเอง"
+  },
+  "explainSpeed": {
+    "description": "Plain-language explanation under the speed slider.",
+    "message": "หน้าเคลื่อนที่เร็วแค่ไหนเมื่อคุณลากตัวเลื่อน ครึ่งความเร็วหมายความว่าหน้าเคลื่อนที่ช้ากว่านิ้วของคุณ จึงอ่านง่ายกว่า"
+  },
+  "explainTooltips": {
+    "description": "Plain-language explanation under the tooltips toggle.",
+    "message": "บันทึกเล็ก ๆ ที่ปรากฏขึ้นเพื่ออธิบายการตั้งค่าแต่ละอย่างเมื่อคุณวางเมาส์เหนือหรือแท็บไปถึง ปิดสิ่งนี้หากหน้าต่างที่ปรากฏรบกวนคุณ — คำอธิบายที่เป็นตัวหนังสือยังคงอยู่"
+  },
+  "explainVertical": {
+    "description": "Plain-language explanation under the vertical toggle.",
+    "message": "แถบด้านข้างที่เลื่อนหน้าขึ้นและลง ปิดหากต้องการเฉพาะแถบด้านล่าง"
+  },
+  "explainWidth": {
+    "description": "Plain-language explanation under the width slider.",
+    "message": "แถบหนาแค่ไหน ใหญ่กว่าจับด้วยนิ้วได้ง่ายกว่า เล็กกว่าใช้พื้นที่หน้าน้อยกว่า"
+  },
+  "exportButton": {
+    "description": "Button: export settings to a file.",
+    "message": "ส่งออกการตั้งค่า"
+  },
+  "footerBuiltBy": {
+    "description": "Footer credit line. Keep names, links and URLs exactly; translate 'Built by' and 'Open source'.",
+    "message": "สร้างโดย Sonja Kelley · Dollhouse Deviants · โอเพนซอร์ส (MIT): <a href=\"https://github.com/musclehed03/deviant-pink-scrollbars\">github.com/musclehed03/deviant-pink-scrollbars</a> · <a href=\"https://dollhousedeviants.com\">dollhousedeviants.com</a>"
+  },
+  "footerNote": {
+    "description": "Footer privacy note.",
+    "message": "ไม่มีการเก็บข้อมูล การตั้งค่าอยู่ในเบราว์เซอร์ของคุณ (และซิงค์กับบัญชีเบราว์เซอร์ของคุณหากคุณใช้การซิงค์) ข้อผิดพลาดอยู่ในอุปกรณ์นี้"
+  },
+  "hPositionBottom": {
+    "description": "Position option: bottom edge.",
+    "message": "ขอบล่าง"
+  },
+  "hPositionLabel": {
+    "description": "Label for the horizontal bar position picker.",
+    "message": "ตำแหน่งแถบแนวนอน"
+  },
+  "hPositionTop": {
+    "description": "Position option: top edge.",
+    "message": "ขอบบน"
+  },
+  "headerSub": {
+    "description": "Sub-heading under the extension name on the options page; the version number follows. 'Dollhouse Deviants' and 'Sensory Suite' are names, keep them.",
+    "message": "ตัวควบคุม Dollhouse Deviants™ Sensory Suite · เวอร์ชัน"
+  },
+  "hexError": {
+    "description": "Status shown when a typed hex code is not valid.",
+    "message": "Hex ต้องมี 6 หลัก เช่น #FF1E89"
+  },
+  "importButton": {
+    "description": "Button: import settings from a file.",
+    "message": "นำเข้าการตั้งค่า"
+  },
+  "importFailed": {
+    "description": "Status shown when an imported settings file cannot be read.",
+    "message": "นำเข้าไม่สำเร็จ — ไฟล์นั้นไม่ใช่ JSON การตั้งค่าที่ถูกต้อง"
+  },
+  "incognitoHeading": {
+    "description": "Section heading: incognito / private windows.",
+    "message": "ไม่ระบุตัวตน"
+  },
+  "incognitoNote1": {
+    "description": "First paragraph of the incognito section.",
+    "message": "ส่วนขยายนี้สามารถทำงานในหน้าต่างไม่ระบุตัวตน/ส่วนตัวได้ แต่เฉพาะเมื่อคุณเลือกเท่านั้น — เบราว์เซอร์ไม่เคยอนุญาตให้ส่วนขยายเปิดสิ่งนั้นเอง และไม่มีปุ่มสำหรับมันในหน้านี้ สวิตช์อยู่ในเบราว์เซอร์ของคุณ:"
+  },
+  "incognitoNote2": {
+    "description": "Per-browser steps for allowing private windows. Keep browser names, the brave://, chrome://, edge:// and about: addresses, and the <strong> and <br> tags exactly; translate the menu words inside the <strong> tags to match the browser's own wording in that language where known.",
+    "message": "<strong>Brave:</strong> brave://extensions → Deviant Pink Scrollbars → <strong>รายละเอียด</strong> → <strong>อนุญาตในโหมดส่วนตัว</strong>.<br><strong>Chrome:</strong> chrome://extensions → รายละเอียด → <strong>อนุญาตในโหมดไม่ระบุตัวตน</strong>.<br><strong>Edge:</strong> edge://extensions → รายละเอียด → <strong>อนุญาตใน InPrivate</strong>.<br><strong>Firefox:</strong> about:addons → Deviant Pink Scrollbars → <strong>เรียกใช้ในหน้าต่างส่วนตัว: อนุญาต</strong>."
+  },
+  "incognitoNote3": {
+    "description": "Last paragraph of the incognito section.",
+    "message": "การตั้งค่ามีผลที่นั่นด้วย ข้อผิดพลาดจะไม่ถูกบันทึกจากหน้าส่วนตัวเลย"
+  },
+  "labelArrows": {
+    "description": "Label for the arrow buttons toggle.",
+    "message": "ปุ่มลูกศร"
+  },
+  "labelEnabled": {
+    "description": "Label for the master on/off switch.",
+    "message": "แถบเลื่อนเปิด"
+  },
+  "labelHorizontal": {
+    "description": "Label for the horizontal bar toggle.",
+    "message": "แถบแนวนอน (ขอบล่าง)"
+  },
+  "labelTooltips": {
+    "description": "Label for the tooltips toggle.",
+    "message": "คำแนะนำเครื่องมือในหน้านี้"
+  },
+  "labelVertical": {
+    "description": "Label for the vertical bar toggle.",
+    "message": "แถบแนวตั้ง (ขอบขวา)"
+  },
+  "minThumbLabel": {
+    "description": "Label for the minimum thumb slider; the pixel value follows.",
+    "message": "ความยาวตัวเลื่อนขั้นต่ำ:"
+  },
+  "pageTitle": {
+    "description": "Options page browser-tab title.",
+    "message": "Deviant Pink Scrollbars — การตั้งค่า"
+  },
+  "paletteAchromatopsia": {
+    "description": "Palette option. Keep the medical terms; translate the part in parentheses.",
+    "message": "Achromatopsia / monochromacy (ไม่มีสี)"
+  },
+  "paletteCustom": {
+    "description": "Palette option: custom color.",
+    "message": "กำหนดเอง — นำ hex ของคุณมาเอง"
+  },
+  "paletteCyan": {
+    "description": "Palette option: cyan.",
+    "message": "สีฟ้าเขียว"
+  },
+  "paletteDeuteranomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Deuteranomaly (อ่อนสีเขียว)"
+  },
+  "paletteDeuteranopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Deuteranopia (ตาบอดสีเขียว)"
+  },
+  "paletteGrayscale": {
+    "description": "Palette option: grayscale.",
+    "message": "โทนสีเทา"
+  },
+  "paletteGroupColorblind": {
+    "description": "Group label for the color-blind palettes.",
+    "message": "การสนับสนุนตาบอดสี"
+  },
+  "paletteLabel": {
+    "description": "Label for the palette picker.",
+    "message": "พาเลตสี"
+  },
+  "palettePink": {
+    "description": "Palette option. 'Deviant Pink' is the palette name, keep it; translate '(default)'.",
+    "message": "Deviant Pink (ค่าเริ่มต้น)"
+  },
+  "paletteProtanomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Protanomaly (อ่อนสีแดง)"
+  },
+  "paletteProtanopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Protanopia (ตาบอดสีแดง)"
+  },
+  "paletteTritanomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Tritanomaly (อ่อนสีน้ำเงิน)"
+  },
+  "paletteTritanopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Tritanopia (ตาบอดสีน้ำเงิน)"
+  },
+  "paletteWhite": {
+    "description": "Palette option: white, high contrast.",
+    "message": "สีขาว / ความคมชัดสูง"
+  },
+  "pausedSitesLabel": {
+    "description": "Label for the paused sites text box.",
+    "message": "เว็บไซต์ที่หยุดไว้ (หนึ่งเว็บต่อหนึ่งบรรทัด)"
+  },
+  "pausedSitesPlaceholder": {
+    "description": "Example sites in the paused sites box. Example domains stay the same in every language.",
+    "message": "example.com\nbank.example.org"
+  },
+  "positionLabel": {
+    "description": "Label for the vertical bar position picker.",
+    "message": "ตำแหน่งแถบแนวตั้ง"
+  },
+  "positionLeft": {
+    "description": "Position option: left edge.",
+    "message": "ขอบซ้าย"
+  },
+  "positionRight": {
+    "description": "Position option: right edge.",
+    "message": "ขอบขวา"
+  },
+  "previewLabel": {
+    "description": "Heading for the live test area.",
+    "message": "ลองที่นี่ — ไม่ต้องออกจากหน้านี้"
+  },
+  "previewNote": {
+    "description": "Note under the test area heading.",
+    "message": "กล่องทดสอบนี้ใช้การตั้งค่าของคุณในขนาดจริง ในด้านที่คุณเลือก ลากตัวเลื่อน แตะลูกศร ตรวจสอบการจับและความเร็วของคุณ — เปลี่ยนการตั้งค่าใด ๆ ด้านบนและกล่องทดสอบจะเปลี่ยนตาม ตรงนี้เลย"
+  },
+  "reportErrorButton": {
+    "description": "Button: open a bug report form.",
+    "message": "รายงานข้อผิดพลาด (ฟรี)"
+  },
+  "resetButton": {
+    "description": "Button: reset all settings.",
+    "message": "รีเซ็ตเป็นค่าเริ่มต้น"
+  },
+  "saveFailed": {
+    "description": "Status shown when saving fails; the browser's error wording follows.",
+    "message": "ไม่สามารถบันทึกได้: $error$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "QUOTA_BYTES quota exceeded"
+      }
+    }
+  },
+  "savedOk": {
+    "description": "Status shown after settings save.",
+    "message": "บันทึกแล้ว — หน้าที่เปิดอยู่จะอัปเดตทันที"
+  },
+  "scrollDirectionAuto": {
+    "description": "Scroll direction option: automatic.",
+    "message": "อัตโนมัติ — ตามทิศทางของหน้า (รู้ RTL)"
+  },
+  "scrollDirectionLabel": {
+    "description": "Label for the scroll direction picker.",
+    "message": "ทิศทางการเลื่อน"
+  },
+  "scrollDirectionNormal": {
+    "description": "Scroll direction option: normal.",
+    "message": "ปกติ"
+  },
+  "scrollDirectionOpposite": {
+    "description": "Scroll direction option: opposite.",
+    "message": "ตรงข้าม (การเลื่อนแบบธรรมชาติ)"
+  },
+  "speedFaster": {
+    "description": "Drag speed wording.",
+    "message": "เร็วกว่า ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.75"
+      }
+    }
+  },
+  "speedFull": {
+    "description": "Drag speed wording for full speed.",
+    "message": "ความเร็วเต็ม"
+  },
+  "speedHalf": {
+    "description": "Drag speed wording for the default half speed.",
+    "message": "ครึ่งความเร็ว"
+  },
+  "speedLabel": {
+    "description": "Label for the drag speed slider; the speed wording follows.",
+    "message": "ความเร็วในการลาก:"
+  },
+  "speedSlow": {
+    "description": "Drag speed wording.",
+    "message": "ช้า ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.4"
+      }
+    }
+  },
+  "speedVerySlow": {
+    "description": "Drag speed wording for the slowest settings.",
+    "message": "ช้ามาก ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.25"
+      }
+    }
+  },
+  "suggestButton": {
+    "description": "Button: open a suggestion form.",
+    "message": "แนะนำคุณสมบัติ (ฟรี)"
+  },
+  "suggestTitle": {
+    "description": "Pre-filled GitHub issue title for a suggestion.",
+    "message": "ข้อเสนอแนะ"
+  },
+  "suggestWhatHelps": {
+    "description": "Suggestion form prompt.",
+    "message": "อะไรจะช่วยได้:"
+  },
+  "suggestWhoHelps": {
+    "description": "Suggestion form prompt.",
+    "message": "ช่วยใคร / เมื่อใด:"
+  },
+  "suiteHeading": {
+    "description": "Section heading. 'Sensory Suite' is the name of the settings suite, keep it.",
+    "message": "Sensory Suite"
+  },
+  "suiteNote": {
+    "description": "Intro paragraph on the options page.",
+    "message": "สร้างขึ้นสำหรับนิ้วมือ หน้าจอสัมผัส ความไวต่อแสง ตาบอดสี และสมองที่รับสิ่งเร้าเพิ่มเติมขณะอ่านไม่ไหว การเปลี่ยนแปลงจะบันทึกอัตโนมัติและมีผลกับหน้าที่เปิดอยู่ทันที"
+  },
+  "supportHeading": {
+    "description": "Section heading: support the developer.",
+    "message": "สนับสนุนผู้พัฒนา — ฟรี ตามความสมัครใจ"
+  },
+  "supportNote1": {
+    "description": "First paragraph of the support section.",
+    "message": "ส่วนขยายนี้ฟรีและไม่เก็บอะไรเลย หากคุณต้องการช่วย คุณทำได้ — โดยสมัครใจทั้งหมด ไม่มีอะไรถูกส่งเว้นแต่คุณจะกดปุ่มและกรอกแบบฟอร์มด้วยตัวเอง:"
+  },
+  "supportNote2": {
+    "description": "Second paragraph of the support section. Keep the <strong> tags around the translated 'Copy errors' button name.",
+    "message": "การรายงานข้อผิดพลาดจะแนบเฉพาะสิ่งที่คุณวาง — ใช้ <strong>คัดลอกข้อผิดพลาด</strong> ด้านล่างก่อนหากคุณต้องการรวมรายการที่บันทึกไว้ การบริจาคอาจมาทีหลัง; ตอนนี้ รายงานข้อผิดพลาดหรือข้อเสนอแนะที่ดีคือการสนับสนุนที่ดีที่สุดที่มีอยู่ ❤️"
+  },
+  "testAreaLabel": {
+    "description": "Accessible label for the test box.",
+    "message": "พื้นที่ทดสอบแถบเลื่อน ลากตัวเลื่อนสีชมพูหรือใช้ปุ่มลูกศร"
+  },
+  "testLine": {
+    "description": "One line of filler text inside the test box.",
+    "message": "บรรทัด $num$ — ลากตัวเลื่อนสีชมพู แตะลูกศร รู้สึกถึงความเร็ว บรรทัดนี้กว้างโดยตั้งใจเพื่อให้แถบด้านข้างมีที่ไป → → →",
+    "placeholders": {
+      "num": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "testReadout": {
+    "description": "Status line under the test box reporting the test scroll position.",
+    "message": "ตำแหน่งทดสอบ: ลง $down$%, ข้าม $across$% · แถบ $width$px · ความเร็วในการลาก $speed$.",
+    "placeholders": {
+      "across": {
+        "content": "$2",
+        "example": "10"
+      },
+      "down": {
+        "content": "$1",
+        "example": "25"
+      },
+      "speed": {
+        "content": "$4",
+        "example": "half speed"
+      },
+      "width": {
+        "content": "$3",
+        "example": "50"
+      }
+    }
+  },
+  "testScrollDown": {
+    "description": "Accessible label for the test down arrow.",
+    "message": "ทดสอบเลื่อนลง"
+  },
+  "testScrollLeft": {
+    "description": "Accessible label for the test left arrow.",
+    "message": "ทดสอบเลื่อนซ้าย"
+  },
+  "testScrollRight": {
+    "description": "Accessible label for the test right arrow.",
+    "message": "ทดสอบเลื่อนขวา"
+  },
+  "testScrollUp": {
+    "description": "Accessible label for the test up arrow.",
+    "message": "ทดสอบเลื่อนขึ้น"
+  },
+  "tipArrowStep": {
+    "description": "Tooltip for the arrow step picker.",
+    "message": "การเลือกกระโดดที่ใหญ่กว่าจะทำให้การแตะลูกศรแต่ละครั้งเลื่อนหน้าไปไกลกว่าเดิม"
+  },
+  "tipArrows": {
+    "description": "Tooltip for the arrow buttons toggle.",
+    "message": "การเปิดสิ่งนี้จะใส่ปุ่มสามเหลี่ยมใหญ่ที่แตะได้ที่ปลายของแต่ละแถบ"
+  },
+  "tipAutoHide": {
+    "description": "Tooltip for the auto-hide toggle.",
+    "message": "การเปิดสิ่งนี้จะทำให้แถบจางหายไปหลังจากเงียบ 3 วินาที การเลื่อนหรือแตะขอบจะนำแถบกลับมา แถบจะไม่ซ่อนขณะคุณลาก"
+  },
+  "tipClearErrors": {
+    "description": "Tooltip for the clear errors button.",
+    "message": "ลบข้อผิดพลาดที่บันทึกไว้ออกจากอุปกรณ์นี้"
+  },
+  "tipCopyErrors": {
+    "description": "Tooltip for the copy errors button.",
+    "message": "คัดลอกรายการข้อผิดพลาดเพื่อให้คุณวางลงในรายงานข้อผิดพลาดได้"
+  },
+  "tipCustomColor": {
+    "description": "Tooltip for the custom color picker.",
+    "message": "การเลือกสีที่นี่จะทาตัวเลื่อนให้เป็นสีนั้นพอดี คุณยังพิมพ์รหัส hex ข้าง ๆ ได้ด้วย"
+  },
+  "tipCustomColorHex": {
+    "description": "Tooltip for the hex code field.",
+    "message": "การพิมพ์รหัส hex เช่น #FF1E89 และกด Tab จะทาตัวเลื่อนให้เป็นสีนั้นพอดี"
+  },
+  "tipEnabled": {
+    "description": "Tooltip for the master switch.",
+    "message": "การเปิดสิ่งนี้จะให้แถบใหญ่ขนาดนิ้วมือในทุกหน้า การปิดจะนำแถบบาง ๆ ของเบราว์เซอร์กลับมา"
+  },
+  "tipExport": {
+    "description": "Tooltip for the export button.",
+    "message": "ดาวน์โหลดการตั้งค่าของคุณเป็นไฟล์ที่คุณเก็บหรือแชร์ได้"
+  },
+  "tipHPosition": {
+    "description": "Tooltip for the horizontal bar position picker.",
+    "message": "การเลือก ด้านบน จะย้ายแถบซ้าย-และ-ขวาไปที่ขอบบน ห่างจากกล่องแชท การเลือก ด้านล่าง จะนำมันกลับมา"
+  },
+  "tipHorizontal": {
+    "description": "Tooltip for the horizontal bar toggle.",
+    "message": "การเปิดสิ่งนี้จะแสดงแถบด้านล่างสำหรับเลื่อนซ้ายและขวา แต่เฉพาะเมื่อหน้ากว้างเกินไป"
+  },
+  "tipImport": {
+    "description": "Tooltip for the import button.",
+    "message": "โหลดการตั้งค่าจากไฟล์ที่คุณส่งออกก่อนหน้านี้"
+  },
+  "tipMinThumb": {
+    "description": "Tooltip for the minimum thumb slider.",
+    "message": "เลื่อนไปทางขวาและตัวเลื่อนจะไม่หดต่ำกว่าขนาดนั้น แม้ในหน้าที่ยาวมาก"
+  },
+  "tipPalette": {
+    "description": "Tooltip for the palette picker.",
+    "message": "การเลือกชุดสีจะเปลี่ยนสีแถบทันที ชุดสำหรับตาบอดสีทำขึ้นเพื่อให้ตัวเลื่อนโดดเด่นจากรางเสมอ"
+  },
+  "tipPausedSites": {
+    "description": "Tooltip for the paused sites text box.",
+    "message": "การพิมพ์เว็บไซต์ที่นี่จะปิดแถบสีชมพูในเว็บไซต์นั้นและนำแถบปกติของมันกลับมา หนึ่งเว็บไซต์ต่อหนึ่งบรรทัด"
+  },
+  "tipPosition": {
+    "description": "Tooltip for the vertical bar position picker.",
+    "message": "การเลือก ซ้าย จะย้ายแถบด้านข้างไปที่ขอบซ้าย การเลือก ขวา จะนำมันกลับไปที่ที่คนส่วนใหญ่คาดหวัง"
+  },
+  "tipReportError": {
+    "description": "Tooltip for the report button.",
+    "message": "เปิดรายงานข้อผิดพลาดที่กรอกไว้ล่วงหน้า ไม่มีอะไรถูกส่งจนกว่าคุณจะส่งที่นั่น"
+  },
+  "tipReset": {
+    "description": "Tooltip for the reset button.",
+    "message": "กลับไปเป็น 50px Deviant Pink, ครึ่งความเร็ว, เปิดทุกอย่าง"
+  },
+  "tipScrollDirection": {
+    "description": "Tooltip for the scroll direction picker.",
+    "message": "อัตโนมัติจะสะท้อนแถบในหน้าขวาไปซ้ายเช่นภาษาอาหรับ ตรงข้ามจะพลิกการลากให้รู้สึกเหมือนผลักหน้า"
+  },
+  "tipSpeed": {
+    "description": "Tooltip for the drag speed slider.",
+    "message": "เลื่อนไปทางซ้ายและหน้าจะเคลื่อนที่ช้ากว่านิ้วของคุณ ซึ่งอ่านง่ายกว่า เลื่อนไปทางขวาเพื่อความเร็วเต็ม"
+  },
+  "tipSuggest": {
+    "description": "Tooltip for the suggest button.",
+    "message": "เปิดแบบฟอร์มข้อเสนอแนะที่กรอกไว้ล่วงหน้า ไม่มีอะไรถูกส่งจนกว่าคุณจะส่งที่นั่น"
+  },
+  "tipTooltips": {
+    "description": "Tooltip for the tooltips toggle.",
+    "message": "การเปิดสิ่งนี้จะแสดงคำอธิบายเล็ก ๆ ที่ปรากฏขึ้นเช่นนี้ คำอธิบายที่เป็นตัวหนังสือใต้การตั้งค่าแต่ละอย่างยังคงอยู่เสมอ"
+  },
+  "tipVertical": {
+    "description": "Tooltip for the vertical bar toggle.",
+    "message": "การเปิดสิ่งนี้จะแสดงแถบด้านข้างสำหรับเลื่อนขึ้นและลง"
+  },
+  "tipWidth": {
+    "description": "Tooltip for the width slider.",
+    "message": "เลื่อนไปทางขวาและแถบจะหนาขึ้นและจับง่ายขึ้น เลื่อนไปทางซ้ายและมันจะใช้พื้นที่น้อยลง"
+  },
+  "widthLabel": {
+    "description": "Label for the width slider; the pixel value follows.",
+    "message": "ความกว้างของแถบเลื่อน:"
+  }
+}

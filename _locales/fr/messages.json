@@ -1,0 +1,646 @@
+{
+  "appDesc": {
+    "description": "Extension description shown in the browser's extension manager and store listings.",
+    "message": "Barres de défilement roses de la taille d'un doigt, avec de gros boutons fléchés sur chaque page web, assorties aux fenêtres du système."
+  },
+  "appName": {
+    "description": "Extension name. Brand name, do not translate.",
+    "message": "Deviant Pink Scrollbars"
+  },
+  "arrowStepLabel": {
+    "description": "Label for the arrow step picker.",
+    "message": "Pas du bouton fléché"
+  },
+  "arrowStepLarge": {
+    "description": "Arrow step option: large.",
+    "message": "Grand saut"
+  },
+  "arrowStepMedium": {
+    "description": "Arrow step option: medium; translate '(default)'.",
+    "message": "Saut moyen (par défaut)"
+  },
+  "arrowStepSmall": {
+    "description": "Arrow step option: small.",
+    "message": "Petit saut"
+  },
+  "autoHideLabel": {
+    "description": "Label for the auto-hide toggle.",
+    "message": "Masquer automatiquement au repos"
+  },
+  "bugRecordedErrors": {
+    "description": "Bug report form prompt. 'Copy errors' is the button name; use its translation.",
+    "message": "Erreurs enregistrées (collez le contenu de Copier les erreurs si vous voulez les inclure) :"
+  },
+  "bugSettings": {
+    "description": "Bug report line describing the current settings. The palette value is an internal palette name and stays as-is.",
+    "message": "Réglages : barre $width$px, palette $palette$, vitesse de glissement $speed$",
+    "placeholders": {
+      "palette": {
+        "content": "$2",
+        "example": "pink"
+      },
+      "speed": {
+        "content": "$3",
+        "example": "0.5"
+      },
+      "width": {
+        "content": "$1",
+        "example": "50"
+      }
+    }
+  },
+  "bugTitle": {
+    "description": "Pre-filled GitHub issue title for a bug report.",
+    "message": "Rapport de bug"
+  },
+  "bugWhatExpected": {
+    "description": "Bug report form prompt.",
+    "message": "Ce que j'attendais :"
+  },
+  "bugWhatHappened": {
+    "description": "Bug report form prompt.",
+    "message": "Ce qui s'est passé :"
+  },
+  "clearErrorsButton": {
+    "description": "Button: delete the recorded errors.",
+    "message": "Effacer les erreurs"
+  },
+  "copiedOk": {
+    "description": "Status after copying the error list.",
+    "message": "Copié — collez-le dans un rapport de bug."
+  },
+  "copyErrorsButton": {
+    "description": "Button: copy the error list.",
+    "message": "Copier les erreurs"
+  },
+  "copyFailed": {
+    "description": "Status when copying the error list fails.",
+    "message": "La copie a échoué — sélectionnez la liste et copiez-la à la main."
+  },
+  "customColorHexLabel": {
+    "description": "Accessible label for the hex code text field.",
+    "message": "Code hexadécimal de la couleur personnalisée"
+  },
+  "customColorLabel": {
+    "description": "Label for the custom color picker.",
+    "message": "Couleur personnalisée du curseur"
+  },
+  "errorAt": {
+    "description": "Word before the file name in an error list entry.",
+    "message": "dans"
+  },
+  "errorListLabel": {
+    "description": "Accessible label for the error list.",
+    "message": "Erreurs enregistrées"
+  },
+  "errorPage": {
+    "description": "Word before the page address in an error list entry.",
+    "message": "page"
+  },
+  "errorSeenTimes": {
+    "description": "Note in the error list when the same error happened more than once.",
+    "message": "(vu $count$ fois)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "errorsCopyHeader": {
+    "description": "First line of the copied error list. Brand name stays.",
+    "message": "Erreurs de Deviant Pink Scrollbars :"
+  },
+  "errorsCountMany": {
+    "description": "Error count line when more than one error is recorded.",
+    "message": "$count$ erreurs enregistrées sur cet appareil.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "errorsCountOne": {
+    "description": "Error count line when exactly one error is recorded.",
+    "message": "$count$ erreur enregistrée sur cet appareil.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "errorsHeading": {
+    "description": "Section heading: recorded errors.",
+    "message": "Erreurs recueillies"
+  },
+  "errorsNone": {
+    "description": "Shown when the error list is empty.",
+    "message": "Aucune erreur enregistrée."
+  },
+  "errorsNote": {
+    "description": "Note in the errors section.",
+    "message": "Si la barre de défilement elle-même rencontre une erreur, elle est notée ici, sur cet appareil seulement — jamais envoyée nulle part. Copiez la liste dans un rapport de bug si quelque chose semble anormal."
+  },
+  "explainArrowStep": {
+    "description": "Plain-language explanation under the arrow step picker.",
+    "message": "De combien la page saute avec un appui sur un bouton fléché. Petit saut, saut moyen ou grand saut."
+  },
+  "explainArrows": {
+    "description": "Plain-language explanation under the arrows toggle.",
+    "message": "Les gros boutons en triangle aux extrémités de chaque barre. Touchez-en un et la page saute un peu. Désactivez-les si vous voulez seulement le curseur."
+  },
+  "explainAutoHide": {
+    "description": "Plain-language explanation under the auto-hide toggle.",
+    "message": "Les barres s'effacent après 3 secondes de calme pour que rien ne vous distraie pendant que vous lisez. Faites défiler ou touchez le bord et elles reviennent tout de suite."
+  },
+  "explainCustomColor": {
+    "description": "Plain-language explanation under the custom color picker.",
+    "message": "Choisissez la couleur que vous voulez, ou tapez son code hexadécimal — le nom secret que chaque couleur possède, comme #FF1E89 pour le rose vif."
+  },
+  "explainEnabled": {
+    "description": "Plain-language explanation under the master switch.",
+    "message": "Le gros interrupteur. Activé signifie que vous avez les grandes barres faciles à saisir. Désactivé signifie que les fines barres du navigateur reviennent."
+  },
+  "explainHPosition": {
+    "description": "Plain-language explanation under the horizontal position picker.",
+    "message": "Où vit la barre gauche-droite. En bas, c'est normal. En haut, elle reste loin des zones de discussion et des commandes vidéo en bas."
+  },
+  "explainHorizontal": {
+    "description": "Plain-language explanation under the horizontal toggle.",
+    "message": "La barre du bas qui déplace la page vers la gauche et la droite. Elle n'apparaît que quand la page est trop large pour tenir."
+  },
+  "explainMinThumb": {
+    "description": "Plain-language explanation under the minimum thumb slider.",
+    "message": "Sur une très longue page, le curseur rétrécit. Voici la plus petite taille qu'il peut atteindre, pour qu'il reste toujours saisissable."
+  },
+  "explainPalette": {
+    "description": "Plain-language explanation under the palette picker.",
+    "message": "La famille de couleurs pour les barres. Il y a des ensembles spéciaux pour chaque type de daltonisme, plus les niveaux de gris, plus votre propre couleur."
+  },
+  "explainPausedSites": {
+    "description": "Plain-language explanation under the paused sites box.",
+    "message": "Les sites où vous voulez que les barres roses vous laissent tranquille, un par ligne. Sur ces sites, les barres du navigateur reviennent. Les sous-domaines comptent aussi."
+  },
+  "explainPosition": {
+    "description": "Plain-language explanation under the position picker.",
+    "message": "De quel côté vit la barre haut-bas. À droite, c'est normal. À gauche, c'est pratique pour les mains gauches, ou quand une page met ses boutons à droite."
+  },
+  "explainScrollDirection": {
+    "description": "Plain-language explanation under the scroll direction picker.",
+    "message": "Auto signifie que la barre suit la page : les pages en arabe, en hébreu et en ourdou se lisent de droite à gauche, donc la barre se reflète. Opposé inverse le glissement, comme si vous poussiez la page elle-même."
+  },
+  "explainSpeed": {
+    "description": "Plain-language explanation under the speed slider.",
+    "message": "À quelle vitesse la page bouge quand vous faites glisser le curseur. Demi-vitesse signifie que la page bouge plus lentement que votre doigt, donc la lecture est plus facile."
+  },
+  "explainTooltips": {
+    "description": "Plain-language explanation under the tooltips toggle.",
+    "message": "Les petites notes surgissantes qui expliquent chaque réglage quand vous passez dessus ou y arrivez par tabulation. Désactivez-les si ces notes vous gênent — les explications écrites restent."
+  },
+  "explainVertical": {
+    "description": "Plain-language explanation under the vertical toggle.",
+    "message": "La barre sur le côté qui déplace la page vers le haut et le bas. Désactivez-la si vous voulez seulement la barre du bas."
+  },
+  "explainWidth": {
+    "description": "Plain-language explanation under the width slider.",
+    "message": "Quelle est l'épaisseur de la barre. Plus grande, elle est plus facile à saisir avec un doigt. Plus petite, elle prend moins de place sur la page."
+  },
+  "exportButton": {
+    "description": "Button: export settings to a file.",
+    "message": "Exporter les réglages"
+  },
+  "footerBuiltBy": {
+    "description": "Footer credit line. Keep names, links and URLs exactly; translate 'Built by' and 'Open source'.",
+    "message": "Créé par Sonja Kelley · Dollhouse Deviants · Code source ouvert (MIT) : <a href=\"https://github.com/musclehed03/deviant-pink-scrollbars\">github.com/musclehed03/deviant-pink-scrollbars</a> · <a href=\"https://dollhousedeviants.com\">dollhousedeviants.com</a>"
+  },
+  "footerNote": {
+    "description": "Footer privacy note.",
+    "message": "Aucune donnée collectée. Les réglages restent dans votre navigateur (et se synchronisent avec votre compte de navigateur si vous utilisez la synchronisation). Les erreurs restent sur cet appareil."
+  },
+  "hPositionBottom": {
+    "description": "Position option: bottom edge.",
+    "message": "Bord inférieur"
+  },
+  "hPositionLabel": {
+    "description": "Label for the horizontal bar position picker.",
+    "message": "Position de la barre horizontale"
+  },
+  "hPositionTop": {
+    "description": "Position option: top edge.",
+    "message": "Bord supérieur"
+  },
+  "headerSub": {
+    "description": "Sub-heading under the extension name on the options page; the version number follows. 'Dollhouse Deviants' and 'Sensory Suite' are names, keep them.",
+    "message": "Commandes de Dollhouse Deviants™ Sensory Suite · version"
+  },
+  "hexError": {
+    "description": "Status shown when a typed hex code is not valid.",
+    "message": "Le code hexadécimal doit avoir 6 chiffres, comme #FF1E89."
+  },
+  "importButton": {
+    "description": "Button: import settings from a file.",
+    "message": "Importer les réglages"
+  },
+  "importFailed": {
+    "description": "Status shown when an imported settings file cannot be read.",
+    "message": "L'importation a échoué — ce fichier n'est pas un JSON de réglages valide."
+  },
+  "incognitoHeading": {
+    "description": "Section heading: incognito / private windows.",
+    "message": "Navigation privée"
+  },
+  "incognitoNote1": {
+    "description": "First paragraph of the incognito section.",
+    "message": "Cette extension peut fonctionner dans les fenêtres de navigation privée, mais seulement si vous le choisissez — les navigateurs ne laissent jamais une extension activer cela toute seule, et il n'y a pas de bouton pour cela sur cette page. L'interrupteur se trouve dans votre navigateur :"
+  },
+  "incognitoNote2": {
+    "description": "Per-browser steps for allowing private windows. Keep browser names, the brave://, chrome://, edge:// and about: addresses, and the <strong> and <br> tags exactly; translate the menu words inside the <strong> tags to match the browser's own wording in that language where known.",
+    "message": "<strong>Brave :</strong> brave://extensions → Deviant Pink Scrollbars → <strong>Détails</strong> → <strong>Autoriser en mode privé</strong>.<br><strong>Chrome :</strong> chrome://extensions → Détails → <strong>Autoriser en mode navigation privée</strong>.<br><strong>Edge :</strong> edge://extensions → Détails → <strong>Autoriser InPrivate</strong>.<br><strong>Firefox :</strong> about:addons → Deviant Pink Scrollbars → <strong>Exécuter dans les fenêtres privées : Autoriser</strong>."
+  },
+  "incognitoNote3": {
+    "description": "Last paragraph of the incognito section.",
+    "message": "Les réglages s'y appliquent aussi. Les erreurs ne sont jamais enregistrées depuis les pages privées."
+  },
+  "labelArrows": {
+    "description": "Label for the arrow buttons toggle.",
+    "message": "Boutons fléchés"
+  },
+  "labelEnabled": {
+    "description": "Label for the master on/off switch.",
+    "message": "Barres de défilement activées"
+  },
+  "labelHorizontal": {
+    "description": "Label for the horizontal bar toggle.",
+    "message": "Barre horizontale (bord inférieur)"
+  },
+  "labelTooltips": {
+    "description": "Label for the tooltips toggle.",
+    "message": "Info-bulles sur cette page"
+  },
+  "labelVertical": {
+    "description": "Label for the vertical bar toggle.",
+    "message": "Barre verticale (bord droit)"
+  },
+  "minThumbLabel": {
+    "description": "Label for the minimum thumb slider; the pixel value follows.",
+    "message": "Longueur minimale du curseur :"
+  },
+  "pageTitle": {
+    "description": "Options page browser-tab title.",
+    "message": "Deviant Pink Scrollbars — Réglages"
+  },
+  "paletteAchromatopsia": {
+    "description": "Palette option. Keep the medical terms; translate the part in parentheses.",
+    "message": "Achromatopsia / monochromacy (aucune couleur)"
+  },
+  "paletteCustom": {
+    "description": "Palette option: custom color.",
+    "message": "Personnalisé — apportez votre propre code hexadécimal"
+  },
+  "paletteCyan": {
+    "description": "Palette option: cyan.",
+    "message": "Cyan"
+  },
+  "paletteDeuteranomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Deuteranomaly (vert faible)"
+  },
+  "paletteDeuteranopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Deuteranopia (aveugle au vert)"
+  },
+  "paletteGrayscale": {
+    "description": "Palette option: grayscale.",
+    "message": "Niveaux de gris"
+  },
+  "paletteGroupColorblind": {
+    "description": "Group label for the color-blind palettes.",
+    "message": "Aide pour le daltonisme"
+  },
+  "paletteLabel": {
+    "description": "Label for the palette picker.",
+    "message": "Palette de couleurs"
+  },
+  "palettePink": {
+    "description": "Palette option. 'Deviant Pink' is the palette name, keep it; translate '(default)'.",
+    "message": "Deviant Pink (par défaut)"
+  },
+  "paletteProtanomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Protanomaly (rouge faible)"
+  },
+  "paletteProtanopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Protanopia (aveugle au rouge)"
+  },
+  "paletteTritanomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Tritanomaly (bleu faible)"
+  },
+  "paletteTritanopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Tritanopia (aveugle au bleu)"
+  },
+  "paletteWhite": {
+    "description": "Palette option: white, high contrast.",
+    "message": "Blanc / contraste élevé"
+  },
+  "pausedSitesLabel": {
+    "description": "Label for the paused sites text box.",
+    "message": "Sites en pause (un par ligne)"
+  },
+  "pausedSitesPlaceholder": {
+    "description": "Example sites in the paused sites box. Example domains stay the same in every language.",
+    "message": "example.com\nbank.example.org"
+  },
+  "positionLabel": {
+    "description": "Label for the vertical bar position picker.",
+    "message": "Position de la barre verticale"
+  },
+  "positionLeft": {
+    "description": "Position option: left edge.",
+    "message": "Bord gauche"
+  },
+  "positionRight": {
+    "description": "Position option: right edge.",
+    "message": "Bord droit"
+  },
+  "previewLabel": {
+    "description": "Heading for the live test area.",
+    "message": "Essayez ici — pas besoin de quitter cette page"
+  },
+  "previewNote": {
+    "description": "Note under the test area heading.",
+    "message": "Cette zone de test utilise vos réglages à taille réelle, du côté que vous avez choisi. Faites glisser les curseurs, touchez les flèches, vérifiez la prise et la vitesse — changez un réglage ci-dessus et la zone de test change avec, ici même."
+  },
+  "reportErrorButton": {
+    "description": "Button: open a bug report form.",
+    "message": "Signaler une erreur (gratuit)"
+  },
+  "resetButton": {
+    "description": "Button: reset all settings.",
+    "message": "Réinitialiser par défaut"
+  },
+  "saveFailed": {
+    "description": "Status shown when saving fails; the browser's error wording follows.",
+    "message": "Impossible d'enregistrer : $error$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "QUOTA_BYTES quota exceeded"
+      }
+    }
+  },
+  "savedOk": {
+    "description": "Status shown after settings save.",
+    "message": "Enregistré — les pages ouvertes se mettent à jour tout de suite."
+  },
+  "scrollDirectionAuto": {
+    "description": "Scroll direction option: automatic.",
+    "message": "Auto — suivre la direction de la page (compatible RTL)"
+  },
+  "scrollDirectionLabel": {
+    "description": "Label for the scroll direction picker.",
+    "message": "Direction de défilement"
+  },
+  "scrollDirectionNormal": {
+    "description": "Scroll direction option: normal.",
+    "message": "Normale"
+  },
+  "scrollDirectionOpposite": {
+    "description": "Scroll direction option: opposite.",
+    "message": "Opposée (défilement naturel)"
+  },
+  "speedFaster": {
+    "description": "Drag speed wording.",
+    "message": "plus rapide ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.75"
+      }
+    }
+  },
+  "speedFull": {
+    "description": "Drag speed wording for full speed.",
+    "message": "pleine vitesse"
+  },
+  "speedHalf": {
+    "description": "Drag speed wording for the default half speed.",
+    "message": "demi-vitesse"
+  },
+  "speedLabel": {
+    "description": "Label for the drag speed slider; the speed wording follows.",
+    "message": "Vitesse de glissement :"
+  },
+  "speedSlow": {
+    "description": "Drag speed wording.",
+    "message": "lent ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.4"
+      }
+    }
+  },
+  "speedVerySlow": {
+    "description": "Drag speed wording for the slowest settings.",
+    "message": "très lent ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.25"
+      }
+    }
+  },
+  "suggestButton": {
+    "description": "Button: open a suggestion form.",
+    "message": "Suggérer une fonction (gratuit)"
+  },
+  "suggestTitle": {
+    "description": "Pre-filled GitHub issue title for a suggestion.",
+    "message": "Suggestion"
+  },
+  "suggestWhatHelps": {
+    "description": "Suggestion form prompt.",
+    "message": "Ce qui aiderait :"
+  },
+  "suggestWhoHelps": {
+    "description": "Suggestion form prompt.",
+    "message": "Qui cela aide / quand :"
+  },
+  "suiteHeading": {
+    "description": "Section heading. 'Sensory Suite' is the name of the settings suite, keep it.",
+    "message": "Sensory Suite"
+  },
+  "suiteNote": {
+    "description": "Intro paragraph on the options page.",
+    "message": "Conçu pour les doigts, les écrans tactiles, la sensibilité à la lumière, le daltonisme et les cerveaux qui ne supportent pas de stimulation supplémentaire pendant la lecture. Les changements s'enregistrent automatiquement et s'appliquent tout de suite aux pages ouvertes."
+  },
+  "supportHeading": {
+    "description": "Section heading: support the developer.",
+    "message": "Soutenez la développeuse — gratuit, par choix"
+  },
+  "supportNote1": {
+    "description": "First paragraph of the support section.",
+    "message": "Cette extension est gratuite et ne collecte rien. Si vous voulez aider, vous pouvez — entièrement par choix, rien n'est envoyé sauf si vous appuyez sur un bouton et remplissez le formulaire vous-même :"
+  },
+  "supportNote2": {
+    "description": "Second paragraph of the support section. Keep the <strong> tags around the translated 'Copy errors' button name.",
+    "message": "Signaler une erreur joint seulement ce que vous collez — utilisez d'abord <strong>Copier les erreurs</strong> ci-dessous si vous voulez inclure la liste enregistrée. Les dons viendront peut-être plus tard ; pour l'instant, un bon rapport de bug ou une suggestion est le meilleur soutien qui soit. ❤️"
+  },
+  "testAreaLabel": {
+    "description": "Accessible label for the test box.",
+    "message": "Zone de test de la barre de défilement. Faites glisser les curseurs roses ou utilisez les touches fléchées."
+  },
+  "testLine": {
+    "description": "One line of filler text inside the test box.",
+    "message": "Ligne $num$ — faites glisser le curseur rose, touchez une flèche, sentez la vitesse. Cette ligne est large exprès pour que la barre latérale ait où aller → → →",
+    "placeholders": {
+      "num": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "testReadout": {
+    "description": "Status line under the test box reporting the test scroll position.",
+    "message": "Position de test : vers le bas $down$%, en travers $across$% · barre $width$px · vitesse de glissement $speed$.",
+    "placeholders": {
+      "across": {
+        "content": "$2",
+        "example": "10"
+      },
+      "down": {
+        "content": "$1",
+        "example": "25"
+      },
+      "speed": {
+        "content": "$4",
+        "example": "half speed"
+      },
+      "width": {
+        "content": "$3",
+        "example": "50"
+      }
+    }
+  },
+  "testScrollDown": {
+    "description": "Accessible label for the test down arrow.",
+    "message": "Faire défiler le test vers le bas"
+  },
+  "testScrollLeft": {
+    "description": "Accessible label for the test left arrow.",
+    "message": "Faire défiler le test vers la gauche"
+  },
+  "testScrollRight": {
+    "description": "Accessible label for the test right arrow.",
+    "message": "Faire défiler le test vers la droite"
+  },
+  "testScrollUp": {
+    "description": "Accessible label for the test up arrow.",
+    "message": "Faire défiler le test vers le haut"
+  },
+  "tipArrowStep": {
+    "description": "Tooltip for the arrow step picker.",
+    "message": "Choisir un saut plus grand fera avancer la page plus loin à chaque appui sur une flèche."
+  },
+  "tipArrows": {
+    "description": "Tooltip for the arrow buttons toggle.",
+    "message": "Activer ceci mettra de gros boutons en triangle faciles à toucher aux extrémités de chaque barre."
+  },
+  "tipAutoHide": {
+    "description": "Tooltip for the auto-hide toggle.",
+    "message": "Activer ceci fera disparaître les barres après 3 secondes de calme. Faire défiler ou toucher le bord les ramène. Elles ne se cachent jamais pendant que vous glissez."
+  },
+  "tipClearErrors": {
+    "description": "Tooltip for the clear errors button.",
+    "message": "Supprimer les erreurs enregistrées de cet appareil."
+  },
+  "tipCopyErrors": {
+    "description": "Tooltip for the copy errors button.",
+    "message": "Copier la liste des erreurs pour la coller dans un rapport de bug."
+  },
+  "tipCustomColor": {
+    "description": "Tooltip for the custom color picker.",
+    "message": "Choisir une couleur ici peindra le curseur exactement de cette couleur. Vous pouvez aussi taper un code hexadécimal à côté."
+  },
+  "tipCustomColorHex": {
+    "description": "Tooltip for the hex code field.",
+    "message": "Taper un code hexadécimal comme #FF1E89 et appuyer sur Tab peindra le curseur exactement de cette couleur."
+  },
+  "tipEnabled": {
+    "description": "Tooltip for the master switch.",
+    "message": "Activer ceci vous donnera de grandes barres de la taille d'un doigt sur chaque page. Le désactiver ramène les fines barres du navigateur."
+  },
+  "tipExport": {
+    "description": "Tooltip for the export button.",
+    "message": "Télécharger vos réglages dans un fichier que vous pouvez garder ou partager."
+  },
+  "tipHPosition": {
+    "description": "Tooltip for the horizontal bar position picker.",
+    "message": "Choisir Haut déplacera la barre gauche-droite vers le bord supérieur, loin des zones de discussion. Choisir Bas la remet en place."
+  },
+  "tipHorizontal": {
+    "description": "Tooltip for the horizontal bar toggle.",
+    "message": "Activer ceci affichera la barre du bas pour aller à gauche et à droite, mais seulement quand la page est trop large."
+  },
+  "tipImport": {
+    "description": "Tooltip for the import button.",
+    "message": "Charger les réglages depuis un fichier exporté plus tôt."
+  },
+  "tipMinThumb": {
+    "description": "Tooltip for the minimum thumb slider.",
+    "message": "Glissez vers la droite et le curseur ne rétrécira jamais en dessous de cette taille, même sur de très longues pages."
+  },
+  "tipPalette": {
+    "description": "Tooltip for the palette picker.",
+    "message": "Choisir un ensemble de couleurs recolorera les barres tout de suite. Les ensembles pour daltoniens sont faits pour que le curseur ressorte toujours de la piste."
+  },
+  "tipPausedSites": {
+    "description": "Tooltip for the paused sites text box.",
+    "message": "Taper un site ici désactivera les barres roses sur ce site et ramènera ses barres normales. Un site par ligne."
+  },
+  "tipPosition": {
+    "description": "Tooltip for the vertical bar position picker.",
+    "message": "Choisir Gauche déplacera la barre latérale vers le bord gauche. Choisir Droite la remet là où la plupart des gens l'attendent."
+  },
+  "tipReportError": {
+    "description": "Tooltip for the report button.",
+    "message": "Ouvrir un rapport de bug pré-rempli. Rien n'est envoyé tant que vous ne l'envoyez pas là-bas."
+  },
+  "tipReset": {
+    "description": "Tooltip for the reset button.",
+    "message": "Retour à 50px Deviant Pink, demi-vitesse, tout activé."
+  },
+  "tipScrollDirection": {
+    "description": "Tooltip for the scroll direction picker.",
+    "message": "Auto reflétera la barre sur les pages de droite à gauche comme l'arabe. Opposé inversera le glissement pour donner l'impression de pousser la page."
+  },
+  "tipSpeed": {
+    "description": "Tooltip for the drag speed slider.",
+    "message": "Glissez vers la gauche et la page bouge plus lentement que votre doigt, ce qui est plus facile à lire. Glissez vers la droite pour la pleine vitesse."
+  },
+  "tipSuggest": {
+    "description": "Tooltip for the suggest button.",
+    "message": "Ouvrir un formulaire de suggestion pré-rempli. Rien n'est envoyé tant que vous ne l'envoyez pas là-bas."
+  },
+  "tipTooltips": {
+    "description": "Tooltip for the tooltips toggle.",
+    "message": "Activer ceci affichera de petites explications surgissantes comme celle-ci. Les explications écrites sous chaque réglage restent toujours."
+  },
+  "tipVertical": {
+    "description": "Tooltip for the vertical bar toggle.",
+    "message": "Activer ceci affichera la barre latérale pour aller vers le haut et le bas."
+  },
+  "tipWidth": {
+    "description": "Tooltip for the width slider.",
+    "message": "Glissez vers la droite et la barre devient plus épaisse et plus facile à saisir. Glissez vers la gauche et elle prend moins de place."
+  },
+  "widthLabel": {
+    "description": "Label for the width slider; the pixel value follows.",
+    "message": "Largeur de la barre de défilement :"
+  }
+}

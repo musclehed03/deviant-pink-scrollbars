@@ -1,0 +1,646 @@
+{
+  "appDesc": {
+    "description": "Extension description shown in the browser's extension manager and store listings.",
+    "message": "すべてのウェブページに、指の大きさのピンクのスクロールバーと大きな矢印ボタンを表示します。システムのウィンドウにも合います。"
+  },
+  "appName": {
+    "description": "Extension name. Brand name, do not translate.",
+    "message": "Deviant Pink Scrollbars"
+  },
+  "arrowStepLabel": {
+    "description": "Label for the arrow step picker.",
+    "message": "矢印ボタンの進み方"
+  },
+  "arrowStepLarge": {
+    "description": "Arrow step option: large.",
+    "message": "大きくジャンプ"
+  },
+  "arrowStepMedium": {
+    "description": "Arrow step option: medium; translate '(default)'.",
+    "message": "中くらいジャンプ（デフォルト）"
+  },
+  "arrowStepSmall": {
+    "description": "Arrow step option: small.",
+    "message": "小さくジャンプ"
+  },
+  "autoHideLabel": {
+    "description": "Label for the auto-hide toggle.",
+    "message": "使わないときは自動で隠す"
+  },
+  "bugRecordedErrors": {
+    "description": "Bug report form prompt. 'Copy errors' is the button name; use its translation.",
+    "message": "記録されたエラー（入れたい場合は「エラーをコピー」から貼り付けてください）:"
+  },
+  "bugSettings": {
+    "description": "Bug report line describing the current settings. The palette value is an internal palette name and stays as-is.",
+    "message": "設定: バー $width$px、パレット $palette$、ドラッグ速度 $speed$",
+    "placeholders": {
+      "palette": {
+        "content": "$2",
+        "example": "pink"
+      },
+      "speed": {
+        "content": "$3",
+        "example": "0.5"
+      },
+      "width": {
+        "content": "$1",
+        "example": "50"
+      }
+    }
+  },
+  "bugTitle": {
+    "description": "Pre-filled GitHub issue title for a bug report.",
+    "message": "バグ報告"
+  },
+  "bugWhatExpected": {
+    "description": "Bug report form prompt.",
+    "message": "期待していたこと:"
+  },
+  "bugWhatHappened": {
+    "description": "Bug report form prompt.",
+    "message": "起きたこと:"
+  },
+  "clearErrorsButton": {
+    "description": "Button: delete the recorded errors.",
+    "message": "エラーを消す"
+  },
+  "copiedOk": {
+    "description": "Status after copying the error list.",
+    "message": "コピーしました — バグ報告に貼り付けてください。"
+  },
+  "copyErrorsButton": {
+    "description": "Button: copy the error list.",
+    "message": "エラーをコピー"
+  },
+  "copyFailed": {
+    "description": "Status when copying the error list fails.",
+    "message": "コピーできませんでした — リストを選んで、手動でコピーしてください。"
+  },
+  "customColorHexLabel": {
+    "description": "Accessible label for the hex code text field.",
+    "message": "カスタムカラーの16進数コード"
+  },
+  "customColorLabel": {
+    "description": "Label for the custom color picker.",
+    "message": "つまみのカスタムカラー"
+  },
+  "errorAt": {
+    "description": "Word before the file name in an error list entry.",
+    "message": "場所"
+  },
+  "errorListLabel": {
+    "description": "Accessible label for the error list.",
+    "message": "記録されたエラー"
+  },
+  "errorPage": {
+    "description": "Word before the page address in an error list entry.",
+    "message": "ページ"
+  },
+  "errorSeenTimes": {
+    "description": "Note in the error list when the same error happened more than once.",
+    "message": "（$count$回見ました）",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "errorsCopyHeader": {
+    "description": "First line of the copied error list. Brand name stays.",
+    "message": "Deviant Pink Scrollbars のエラー:"
+  },
+  "errorsCountMany": {
+    "description": "Error count line when more than one error is recorded.",
+    "message": "このデバイスに $count$件のエラーが記録されています。",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "errorsCountOne": {
+    "description": "Error count line when exactly one error is recorded.",
+    "message": "このデバイスに $count$件のエラーが記録されています。",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "errorsHeading": {
+    "description": "Section heading: recorded errors.",
+    "message": "集まったエラー"
+  },
+  "errorsNone": {
+    "description": "Shown when the error list is empty.",
+    "message": "エラーは記録されていません。"
+  },
+  "errorsNote": {
+    "description": "Note in the errors section.",
+    "message": "スクロールバー自体にエラーが起きた場合、このデバイスだけに記録されます — どこにも送られません。何かおかしいと思ったら、リストをバグ報告にコピーしてください。"
+  },
+  "explainArrowStep": {
+    "description": "Plain-language explanation under the arrow step picker.",
+    "message": "矢印ボタンを1回タップしたときに、ページがどれだけジャンプするかです。小さく、中くらい、大きくから選べます。"
+  },
+  "explainArrows": {
+    "description": "Plain-language explanation under the arrows toggle.",
+    "message": "各バーの両端にある大きな三角形のボタンです。タップするとページが少しジャンプします。つまみだけにしたい場合はオフにしてください。"
+  },
+  "explainAutoHide": {
+    "description": "Plain-language explanation under the auto-hide toggle.",
+    "message": "読んでいる間に邪魔にならないよう、3秒静かになるとバーが消えます。スクロールするか端に触れると、すぐに戻ります。"
+  },
+  "explainCustomColor": {
+    "description": "Plain-language explanation under the custom color picker.",
+    "message": "好きな色を選ぶか、16進数コードを入力してください — #FF1E89（ホットピンク）のように、すべての色にある秘密の名前です。"
+  },
+  "explainEnabled": {
+    "description": "Plain-language explanation under the master switch.",
+    "message": "大きなスイッチです。オンにすると、大きくてつかみやすいバーになります。オフにすると、ブラウザの細いバーに戻ります。"
+  },
+  "explainHPosition": {
+    "description": "Plain-language explanation under the horizontal position picker.",
+    "message": "左右バーの場所です。下が普通です。上にすると、下にあるチャットボックスや動画のボタンから離れます。"
+  },
+  "explainHorizontal": {
+    "description": "Plain-language explanation under the horizontal toggle.",
+    "message": "ページを左右に動かす、下のバーです。ページが広すぎて収まらないときだけ表示されます。"
+  },
+  "explainMinThumb": {
+    "description": "Plain-language explanation under the minimum thumb slider.",
+    "message": "とても長いページでは、つまみが小さくなります。これは許される最小の大きさで、いつもつかめるようにします。"
+  },
+  "explainPalette": {
+    "description": "Plain-language explanation under the palette picker.",
+    "message": "バーの色のグループです。色覚の種類ごとに特別なセットがあり、グレースケールや、自分の色も選べます。"
+  },
+  "explainPausedSites": {
+    "description": "Plain-language explanation under the paused sites box.",
+    "message": "ピンクのバーを休ませたいサイトを、1行に1つずつ書きます。そのサイトではブラウザのバーに戻ります。サブドメインも対象です。"
+  },
+  "explainPosition": {
+    "description": "Plain-language explanation under the position picker.",
+    "message": "上下バーがどちらの側にあるかです。右が普通です。左は左手に便利ですし、ページが右側にボタンを置くときにも便利です。"
+  },
+  "explainScrollDirection": {
+    "description": "Plain-language explanation under the scroll direction picker.",
+    "message": "自動にすると、バーはページに合わせます。アラビア語、ヘブライ語、ウルドゥー語のページは右から左へ読むので、バーも左右反対になります。逆にすると、ページ自体を押すようにドラッグが反対になります。"
+  },
+  "explainSpeed": {
+    "description": "Plain-language explanation under the speed slider.",
+    "message": "つまみをドラッグしたときにページが動く速さです。半分の速さにすると、ページは指よりゆっくり動くので、読みやすくなります。"
+  },
+  "explainTooltips": {
+    "description": "Plain-language explanation under the tooltips toggle.",
+    "message": "設定の上にマウスを置くか Tab で移動したときに、その設定を説明する小さなメモです。邪魔な場合はオフにしてください — 書かれた説明は残ります。"
+  },
+  "explainVertical": {
+    "description": "Plain-language explanation under the vertical toggle.",
+    "message": "ページを上下に動かす、横のバーです。下のバーだけにしたい場合はオフにしてください。"
+  },
+  "explainWidth": {
+    "description": "Plain-language explanation under the width slider.",
+    "message": "バーの太さです。大きいほど指でつかみやすくなります。小さいほどページの場所を取りません。"
+  },
+  "exportButton": {
+    "description": "Button: export settings to a file.",
+    "message": "設定をエクスポート"
+  },
+  "footerBuiltBy": {
+    "description": "Footer credit line. Keep names, links and URLs exactly; translate 'Built by' and 'Open source'.",
+    "message": "作成者 Sonja Kelley · Dollhouse Deviants · オープンソース (MIT): <a href=\"https://github.com/musclehed03/deviant-pink-scrollbars\">github.com/musclehed03/deviant-pink-scrollbars</a> · <a href=\"https://dollhousedeviants.com\">dollhousedeviants.com</a>"
+  },
+  "footerNote": {
+    "description": "Footer privacy note.",
+    "message": "データは集めません。設定はブラウザの中に残ります（同期を使う場合はブラウザアカウントと同期します）。エラーはこのデバイスに残ります。"
+  },
+  "hPositionBottom": {
+    "description": "Position option: bottom edge.",
+    "message": "下の端"
+  },
+  "hPositionLabel": {
+    "description": "Label for the horizontal bar position picker.",
+    "message": "横バーの位置"
+  },
+  "hPositionTop": {
+    "description": "Position option: top edge.",
+    "message": "上の端"
+  },
+  "headerSub": {
+    "description": "Sub-heading under the extension name on the options page; the version number follows. 'Dollhouse Deviants' and 'Sensory Suite' are names, keep them.",
+    "message": "Dollhouse Deviants™ Sensory Suite の設定 · バージョン"
+  },
+  "hexError": {
+    "description": "Status shown when a typed hex code is not valid.",
+    "message": "16進数コードは #FF1E89 のように6桁が必要です。"
+  },
+  "importButton": {
+    "description": "Button: import settings from a file.",
+    "message": "設定をインポート"
+  },
+  "importFailed": {
+    "description": "Status shown when an imported settings file cannot be read.",
+    "message": "インポートできませんでした — そのファイルは正しい設定 JSON ではありません。"
+  },
+  "incognitoHeading": {
+    "description": "Section heading: incognito / private windows.",
+    "message": "シークレットモード"
+  },
+  "incognitoNote1": {
+    "description": "First paragraph of the incognito section.",
+    "message": "この拡張機能はシークレット／プライベート ウィンドウでも動きますが、あなたが選んだ場合だけです。ブラウザは拡張機能が自分でこれをオンにすることを決して許しませんし、このページにはそのボタンはありません。スイッチはブラウザの中にあります:"
+  },
+  "incognitoNote2": {
+    "description": "Per-browser steps for allowing private windows. Keep browser names, the brave://, chrome://, edge:// and about: addresses, and the <strong> and <br> tags exactly; translate the menu words inside the <strong> tags to match the browser's own wording in that language where known.",
+    "message": "<strong>Brave:</strong> brave://extensions → Deviant Pink Scrollbars → <strong>詳細</strong> → <strong>プライベート ウィンドウで許可</strong>.<br><strong>Chrome:</strong> chrome://extensions → 詳細 → <strong>シークレット モードでの実行を許可する</strong>.<br><strong>Edge:</strong> edge://extensions → 詳細 → <strong>InPrivate で許可</strong>.<br><strong>Firefox:</strong> about:addons → Deviant Pink Scrollbars → <strong>プライベート ウィンドウで実行: 許可</strong>."
+  },
+  "incognitoNote3": {
+    "description": "Last paragraph of the incognito section.",
+    "message": "設定はそこでも使われます。プライベートページからエラーが記録されることはありません。"
+  },
+  "labelArrows": {
+    "description": "Label for the arrow buttons toggle.",
+    "message": "矢印ボタン"
+  },
+  "labelEnabled": {
+    "description": "Label for the master on/off switch.",
+    "message": "スクロールバーをオン"
+  },
+  "labelHorizontal": {
+    "description": "Label for the horizontal bar toggle.",
+    "message": "横バー（下の端）"
+  },
+  "labelTooltips": {
+    "description": "Label for the tooltips toggle.",
+    "message": "このページのツールチップ"
+  },
+  "labelVertical": {
+    "description": "Label for the vertical bar toggle.",
+    "message": "縦バー（右の端）"
+  },
+  "minThumbLabel": {
+    "description": "Label for the minimum thumb slider; the pixel value follows.",
+    "message": "つまみの最小の長さ:"
+  },
+  "pageTitle": {
+    "description": "Options page browser-tab title.",
+    "message": "Deviant Pink Scrollbars — 設定"
+  },
+  "paletteAchromatopsia": {
+    "description": "Palette option. Keep the medical terms; translate the part in parentheses.",
+    "message": "Achromatopsia / monochromacy（色なし）"
+  },
+  "paletteCustom": {
+    "description": "Palette option: custom color.",
+    "message": "カスタム — 自分の16進数コードを使う"
+  },
+  "paletteCyan": {
+    "description": "Palette option: cyan.",
+    "message": "Cyan"
+  },
+  "paletteDeuteranomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Deuteranomaly（緑が弱い）"
+  },
+  "paletteDeuteranopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Deuteranopia（緑が見えない）"
+  },
+  "paletteGrayscale": {
+    "description": "Palette option: grayscale.",
+    "message": "グレースケール"
+  },
+  "paletteGroupColorblind": {
+    "description": "Group label for the color-blind palettes.",
+    "message": "色覚サポート"
+  },
+  "paletteLabel": {
+    "description": "Label for the palette picker.",
+    "message": "カラーパレット"
+  },
+  "palettePink": {
+    "description": "Palette option. 'Deviant Pink' is the palette name, keep it; translate '(default)'.",
+    "message": "Deviant Pink（デフォルト）"
+  },
+  "paletteProtanomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Protanomaly（赤が弱い）"
+  },
+  "paletteProtanopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Protanopia（赤が見えない）"
+  },
+  "paletteTritanomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Tritanomaly（青が弱い）"
+  },
+  "paletteTritanopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Tritanopia（青が見えない）"
+  },
+  "paletteWhite": {
+    "description": "Palette option: white, high contrast.",
+    "message": "白 / 高コントラスト"
+  },
+  "pausedSitesLabel": {
+    "description": "Label for the paused sites text box.",
+    "message": "一時停止するサイト（1行に1つ）"
+  },
+  "pausedSitesPlaceholder": {
+    "description": "Example sites in the paused sites box. Example domains stay the same in every language.",
+    "message": "example.com\nbank.example.org"
+  },
+  "positionLabel": {
+    "description": "Label for the vertical bar position picker.",
+    "message": "縦バーの位置"
+  },
+  "positionLeft": {
+    "description": "Position option: left edge.",
+    "message": "左の端"
+  },
+  "positionRight": {
+    "description": "Position option: right edge.",
+    "message": "右の端"
+  },
+  "previewLabel": {
+    "description": "Heading for the live test area.",
+    "message": "ここで試せます — このページを離れる必要はありません"
+  },
+  "previewNote": {
+    "description": "Note under the test area heading.",
+    "message": "このテストボックスは、あなたの設定を実際の大きさで、選んだ側に表示します。つまみをドラッグしたり、矢印をタップしたりして、つかみ心地と速さを確かめてください — 上の設定を変えると、テストボックスもここで一緒に変わります。"
+  },
+  "reportErrorButton": {
+    "description": "Button: open a bug report form.",
+    "message": "エラーを報告する（無料）"
+  },
+  "resetButton": {
+    "description": "Button: reset all settings.",
+    "message": "デフォルトに戻す"
+  },
+  "saveFailed": {
+    "description": "Status shown when saving fails; the browser's error wording follows.",
+    "message": "保存できませんでした: $error$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "QUOTA_BYTES quota exceeded"
+      }
+    }
+  },
+  "savedOk": {
+    "description": "Status shown after settings save.",
+    "message": "保存しました — 開いているページはすぐに更新されます。"
+  },
+  "scrollDirectionAuto": {
+    "description": "Scroll direction option: automatic.",
+    "message": "自動 — ページの方向に合わせる（RTL対応）"
+  },
+  "scrollDirectionLabel": {
+    "description": "Label for the scroll direction picker.",
+    "message": "スクロールの方向"
+  },
+  "scrollDirectionNormal": {
+    "description": "Scroll direction option: normal.",
+    "message": "通常"
+  },
+  "scrollDirectionOpposite": {
+    "description": "Scroll direction option: opposite.",
+    "message": "逆（自然なスクロール）"
+  },
+  "speedFaster": {
+    "description": "Drag speed wording.",
+    "message": "速い（$speed$×）",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.75"
+      }
+    }
+  },
+  "speedFull": {
+    "description": "Drag speed wording for full speed.",
+    "message": "最高速度"
+  },
+  "speedHalf": {
+    "description": "Drag speed wording for the default half speed.",
+    "message": "半分の速さ"
+  },
+  "speedLabel": {
+    "description": "Label for the drag speed slider; the speed wording follows.",
+    "message": "ドラッグ速度:"
+  },
+  "speedSlow": {
+    "description": "Drag speed wording.",
+    "message": "遅い（$speed$×）",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.4"
+      }
+    }
+  },
+  "speedVerySlow": {
+    "description": "Drag speed wording for the slowest settings.",
+    "message": "とても遅い（$speed$×）",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.25"
+      }
+    }
+  },
+  "suggestButton": {
+    "description": "Button: open a suggestion form.",
+    "message": "機能を提案する（無料）"
+  },
+  "suggestTitle": {
+    "description": "Pre-filled GitHub issue title for a suggestion.",
+    "message": "提案"
+  },
+  "suggestWhatHelps": {
+    "description": "Suggestion form prompt.",
+    "message": "何が助けになるか:"
+  },
+  "suggestWhoHelps": {
+    "description": "Suggestion form prompt.",
+    "message": "誰の助けになるか / いつ:"
+  },
+  "suiteHeading": {
+    "description": "Section heading. 'Sensory Suite' is the name of the settings suite, keep it.",
+    "message": "Sensory Suite"
+  },
+  "suiteNote": {
+    "description": "Intro paragraph on the options page.",
+    "message": "指、タッチスクリーン、光への敏感さ、色覚、そして読んでいる間に余分な刺激を受けられない脳のために作りました。変更は自動で保存され、開いているページにすぐに反映されます。"
+  },
+  "supportHeading": {
+    "description": "Section heading: support the developer.",
+    "message": "開発者を応援する — 無料で、あなたの自由です"
+  },
+  "supportNote1": {
+    "description": "First paragraph of the support section.",
+    "message": "この拡張機能は無料で、何も集めません。助けたい場合はできます — すべてあなたの自由です。あなたがボタンを押してフォームを自分で送信するまで、何も送られません:"
+  },
+  "supportNote2": {
+    "description": "Second paragraph of the support section. Keep the <strong> tags around the translated 'Copy errors' button name.",
+    "message": "エラーを報告すると、あなたが貼り付けたものだけが添付されます — 記録されたリストを入れたい場合は、まず下の<strong>エラーをコピー</strong>を使ってください。寄付は後でできるかもしれません。今は、良いバグ報告や提案が一番の応援です。 ❤️"
+  },
+  "testAreaLabel": {
+    "description": "Accessible label for the test box.",
+    "message": "スクロールバーのテストエリアです。ピンクのつまみをドラッグするか、矢印キーを使ってください。"
+  },
+  "testLine": {
+    "description": "One line of filler text inside the test box.",
+    "message": "$num$行目 — ピンクのつまみをドラッグし、矢印をタップして、速さを感じてください。この行は横バーが動けるよう、わざと広くしています → → →",
+    "placeholders": {
+      "num": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "testReadout": {
+    "description": "Status line under the test box reporting the test scroll position.",
+    "message": "テスト位置: 下 $down$%、横 $across$% · バー $width$px · ドラッグ速度 $speed$。",
+    "placeholders": {
+      "across": {
+        "content": "$2",
+        "example": "10"
+      },
+      "down": {
+        "content": "$1",
+        "example": "25"
+      },
+      "speed": {
+        "content": "$4",
+        "example": "half speed"
+      },
+      "width": {
+        "content": "$3",
+        "example": "50"
+      }
+    }
+  },
+  "testScrollDown": {
+    "description": "Accessible label for the test down arrow.",
+    "message": "テスト: 下へスクロール"
+  },
+  "testScrollLeft": {
+    "description": "Accessible label for the test left arrow.",
+    "message": "テスト: 左へスクロール"
+  },
+  "testScrollRight": {
+    "description": "Accessible label for the test right arrow.",
+    "message": "テスト: 右へスクロール"
+  },
+  "testScrollUp": {
+    "description": "Accessible label for the test up arrow.",
+    "message": "テスト: 上へスクロール"
+  },
+  "tipArrowStep": {
+    "description": "Tooltip for the arrow step picker.",
+    "message": "大きなジャンプを選ぶと、矢印をタップするたびにページがもっと遠くまで動きます。"
+  },
+  "tipArrows": {
+    "description": "Tooltip for the arrow buttons toggle.",
+    "message": "これをオンにすると、各バーの両端に、タップできる大きな三角形のボタンが付きます。"
+  },
+  "tipAutoHide": {
+    "description": "Tooltip for the auto-hide toggle.",
+    "message": "これをオンにすると、3秒静かになったあとバーが消えます。スクロールするか端に触れると戻ります。ドラッグ中は決して隠れません。"
+  },
+  "tipClearErrors": {
+    "description": "Tooltip for the clear errors button.",
+    "message": "このデバイスから記録されたエラーを消します。"
+  },
+  "tipCopyErrors": {
+    "description": "Tooltip for the copy errors button.",
+    "message": "エラーのリストをコピーして、バグ報告に貼り付けられるようにします。"
+  },
+  "tipCustomColor": {
+    "description": "Tooltip for the custom color picker.",
+    "message": "ここで色を選ぶと、つまみがその色に正確に塗られます。横に16進数コードを入力することもできます。"
+  },
+  "tipCustomColorHex": {
+    "description": "Tooltip for the hex code field.",
+    "message": "#FF1E89 のような16進数コードを入力して Tab を押すと、つまみがその色に正確に塗られます。"
+  },
+  "tipEnabled": {
+    "description": "Tooltip for the master switch.",
+    "message": "これをオンにすると、すべてのページに大きくて指の大きさのバーが出ます。オフにするとブラウザの細いバーに戻ります。"
+  },
+  "tipExport": {
+    "description": "Tooltip for the export button.",
+    "message": "設定をファイルとしてダウンロードします。保存したり共有したりできます。"
+  },
+  "tipHPosition": {
+    "description": "Tooltip for the horizontal bar position picker.",
+    "message": "上を選ぶと、左右バーが上の端に移動し、チャットボックスから離れます。下を選ぶと元に戻ります。"
+  },
+  "tipHorizontal": {
+    "description": "Tooltip for the horizontal bar toggle.",
+    "message": "これをオンにすると、左右に動かすための下のバーが表示されます。ただしページが広すぎるときだけです。"
+  },
+  "tipImport": {
+    "description": "Tooltip for the import button.",
+    "message": "前にエクスポートしたファイルから設定を読み込みます。"
+  },
+  "tipMinThumb": {
+    "description": "Tooltip for the minimum thumb slider.",
+    "message": "右へスライドすると、とても長いページでも、つまみはその大きさより小さくなりません。"
+  },
+  "tipPalette": {
+    "description": "Tooltip for the palette picker.",
+    "message": "色のセットを選ぶと、バーはすぐにその色に変わります。色覚用のセットは、つまみがトラックからいつも目立つように作られています。"
+  },
+  "tipPausedSites": {
+    "description": "Tooltip for the paused sites text box.",
+    "message": "ここにサイトを入力すると、そのサイトではピンクのバーがオフになり、通常のバーに戻ります。1行に1サイトです。"
+  },
+  "tipPosition": {
+    "description": "Tooltip for the vertical bar position picker.",
+    "message": "左を選ぶと、横のバーが左の端に移動します。右を選ぶと、ほとんどの人が期待する場所に戻ります。"
+  },
+  "tipReportError": {
+    "description": "Tooltip for the report button.",
+    "message": "入力済みのバグ報告を開きます。そこで送信するまで、何も送られません。"
+  },
+  "tipReset": {
+    "description": "Tooltip for the reset button.",
+    "message": "50px の Deviant Pink、半分の速さ、すべてオンに戻します。"
+  },
+  "tipScrollDirection": {
+    "description": "Tooltip for the scroll direction picker.",
+    "message": "自動にすると、アラビア語のような右から左のページではバーが左右反対になります。逆にすると、ページを押すようにドラッグが反対になります。"
+  },
+  "tipSpeed": {
+    "description": "Tooltip for the drag speed slider.",
+    "message": "左へスライドすると、ページは指よりゆっくり動くので読みやすくなります。右へスライドすると最高速度になります。"
+  },
+  "tipSuggest": {
+    "description": "Tooltip for the suggest button.",
+    "message": "入力済みの提案フォームを開きます。そこで送信するまで、何も送られません。"
+  },
+  "tipTooltips": {
+    "description": "Tooltip for the tooltips toggle.",
+    "message": "これをオンにすると、このような小さな説明が表示されます。各設定の下にある書かれた説明は、いつも残ります。"
+  },
+  "tipVertical": {
+    "description": "Tooltip for the vertical bar toggle.",
+    "message": "これをオンにすると、上下に動かすための横のバーが表示されます。"
+  },
+  "tipWidth": {
+    "description": "Tooltip for the width slider.",
+    "message": "右へスライドするとバーが太くなり、つかみやすくなります。左へスライドすると場所を取りません。"
+  },
+  "widthLabel": {
+    "description": "Label for the width slider; the pixel value follows.",
+    "message": "スクロールバーの幅:"
+  }
+}

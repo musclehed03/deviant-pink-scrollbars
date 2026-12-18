@@ -1,0 +1,646 @@
+{
+  "appDesc": {
+    "description": "Extension description shown in the browser's extension manager and store listings.",
+    "message": "Розовые полосы прокрутки размером с палец с большими кнопками-стрелками на каждой веб-странице, подходящие к окнам системы."
+  },
+  "appName": {
+    "description": "Extension name. Brand name, do not translate.",
+    "message": "Deviant Pink Scrollbars"
+  },
+  "arrowStepLabel": {
+    "description": "Label for the arrow step picker.",
+    "message": "Шаг кнопки-стрелки"
+  },
+  "arrowStepLarge": {
+    "description": "Arrow step option: large.",
+    "message": "Большой прыжок"
+  },
+  "arrowStepMedium": {
+    "description": "Arrow step option: medium; translate '(default)'.",
+    "message": "Средний прыжок (по умолчанию)"
+  },
+  "arrowStepSmall": {
+    "description": "Arrow step option: small.",
+    "message": "Маленький прыжок"
+  },
+  "autoHideLabel": {
+    "description": "Label for the auto-hide toggle.",
+    "message": "Автоматически прятать, когда ничего не происходит"
+  },
+  "bugRecordedErrors": {
+    "description": "Bug report form prompt. 'Copy errors' is the button name; use its translation.",
+    "message": "Записанные ошибки (вставьте их из Копировать ошибки, если хотите приложить):"
+  },
+  "bugSettings": {
+    "description": "Bug report line describing the current settings. The palette value is an internal palette name and stays as-is.",
+    "message": "Настройки: полоса $width$px, палитра $palette$, скорость перетаскивания $speed$",
+    "placeholders": {
+      "palette": {
+        "content": "$2",
+        "example": "pink"
+      },
+      "speed": {
+        "content": "$3",
+        "example": "0.5"
+      },
+      "width": {
+        "content": "$1",
+        "example": "50"
+      }
+    }
+  },
+  "bugTitle": {
+    "description": "Pre-filled GitHub issue title for a bug report.",
+    "message": "Отчёт об ошибке"
+  },
+  "bugWhatExpected": {
+    "description": "Bug report form prompt.",
+    "message": "Что я ожидал/ожидала:"
+  },
+  "bugWhatHappened": {
+    "description": "Bug report form prompt.",
+    "message": "Что произошло:"
+  },
+  "clearErrorsButton": {
+    "description": "Button: delete the recorded errors.",
+    "message": "Очистить ошибки"
+  },
+  "copiedOk": {
+    "description": "Status after copying the error list.",
+    "message": "Скопировано — вставьте это в отчёт об ошибке."
+  },
+  "copyErrorsButton": {
+    "description": "Button: copy the error list.",
+    "message": "Копировать ошибки"
+  },
+  "copyFailed": {
+    "description": "Status when copying the error list fails.",
+    "message": "Не удалось скопировать — выделите список и скопируйте его вручную."
+  },
+  "customColorHexLabel": {
+    "description": "Accessible label for the hex code text field.",
+    "message": "Hex-код своего цвета"
+  },
+  "customColorLabel": {
+    "description": "Label for the custom color picker.",
+    "message": "Свой цвет ползунка"
+  },
+  "errorAt": {
+    "description": "Word before the file name in an error list entry.",
+    "message": "в"
+  },
+  "errorListLabel": {
+    "description": "Accessible label for the error list.",
+    "message": "Записанные ошибки"
+  },
+  "errorPage": {
+    "description": "Word before the page address in an error list entry.",
+    "message": "страница"
+  },
+  "errorSeenTimes": {
+    "description": "Note in the error list when the same error happened more than once.",
+    "message": "(видели $count$ раза)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "errorsCopyHeader": {
+    "description": "First line of the copied error list. Brand name stays.",
+    "message": "Ошибки Deviant Pink Scrollbars:"
+  },
+  "errorsCountMany": {
+    "description": "Error count line when more than one error is recorded.",
+    "message": "Записано $count$ ошибки на этом устройстве.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "errorsCountOne": {
+    "description": "Error count line when exactly one error is recorded.",
+    "message": "Записана $count$ ошибка на этом устройстве.",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "errorsHeading": {
+    "description": "Section heading: recorded errors.",
+    "message": "Собранные ошибки"
+  },
+  "errorsNone": {
+    "description": "Shown when the error list is empty.",
+    "message": "Ошибок не записано."
+  },
+  "errorsNote": {
+    "description": "Note in the errors section.",
+    "message": "Если сама полоса прокрутки столкнётся с ошибкой, это записывается здесь, только на этом устройстве — никогда никуда не отправляется. Скопируйте список в отчёт об ошибке, если что-то выглядит неправильно."
+  },
+  "explainArrowStep": {
+    "description": "Plain-language explanation under the arrow step picker.",
+    "message": "Как далеко одно нажатие кнопки-стрелки прыгает по странице. Маленький прыжок, средний прыжок или большой прыжок."
+  },
+  "explainArrows": {
+    "description": "Plain-language explanation under the arrows toggle.",
+    "message": "Большие треугольные кнопки на концах каждой полосы. Нажмите одну, и страница немного прыгнет. Выключите их, если хотите только ползунок."
+  },
+  "explainAutoHide": {
+    "description": "Plain-language explanation under the auto-hide toggle.",
+    "message": "Полосы исчезают после 3 тихих секунд, чтобы ничто не отвлекало вас во время чтения. Прокрутите или коснитесь края, и они сразу вернутся."
+  },
+  "explainCustomColor": {
+    "description": "Plain-language explanation under the custom color picker.",
+    "message": "Выберите любой цвет, который вам нравится, или введите его hex-код — тайное имя, которое есть у каждого цвета, например #FF1E89 для ярко-розового."
+  },
+  "explainEnabled": {
+    "description": "Plain-language explanation under the master switch.",
+    "message": "Большой переключатель. Включено значит, что вы получаете большие, лёгкие для захвата полосы. Выключено значит, что возвращаются тонкие полосы самого браузера."
+  },
+  "explainHPosition": {
+    "description": "Plain-language explanation under the horizontal position picker.",
+    "message": "Где живёт полоса для движения влево и вправо. Внизу — это нормально. Вверху держит её подальше от полей чата и кнопок видео внизу."
+  },
+  "explainHorizontal": {
+    "description": "Plain-language explanation under the horizontal toggle.",
+    "message": "Полоса внизу, которая двигает страницу влево и вправо. Она появляется только тогда, когда страница слишком широкая, чтобы поместиться."
+  },
+  "explainMinThumb": {
+    "description": "Plain-language explanation under the minimum thumb slider.",
+    "message": "На очень длинной странице ползунок сжимается. Это самый маленький размер, который ему разрешено иметь, чтобы его всегда можно было схватить."
+  },
+  "explainPalette": {
+    "description": "Plain-language explanation under the palette picker.",
+    "message": "Семейство цветов для полос. Есть специальные наборы для каждого вида дальтонизма, плюс оттенки серого, плюс ваш собственный цвет."
+  },
+  "explainPausedSites": {
+    "description": "Plain-language explanation under the paused sites box.",
+    "message": "Сайты, на которых вы хотите, чтобы розовые полосы оставили вас в покое, по одному в строке. На этих сайтах возвращаются полосы самого браузера. Поддомены тоже считаются."
+  },
+  "explainPosition": {
+    "description": "Plain-language explanation under the position picker.",
+    "message": "С какой стороны живёт полоса для движения вверх и вниз. Справа — это нормально. Слева удобно для левых рук или когда страница ставит свои кнопки справа."
+  },
+  "explainScrollDirection": {
+    "description": "Plain-language explanation under the scroll direction picker.",
+    "message": "Авто значит, что полоса следует за страницей: страницы на арабском, иврите и урду читаются справа налево, поэтому полоса отражает себя зеркально. Наоборот переворачивает перетаскивание, как будто вы толкаете саму страницу."
+  },
+  "explainSpeed": {
+    "description": "Plain-language explanation under the speed slider.",
+    "message": "Как быстро движется страница, когда вы перетаскиваете ползунок. Половина скорости значит, что страница движется медленнее вашего пальца, поэтому читать легче."
+  },
+  "explainTooltips": {
+    "description": "Plain-language explanation under the tooltips toggle.",
+    "message": "Маленькие всплывающие заметки, которые объясняют каждую настройку, когда вы наводите на неё или переходите к ней клавишей Tab. Выключите это, если всплывающие окна вас раздражают — письменные объяснения останутся."
+  },
+  "explainVertical": {
+    "description": "Plain-language explanation under the vertical toggle.",
+    "message": "Полоса сбоку, которая двигает страницу вверх и вниз. Выключите её, если хотите только нижнюю полосу."
+  },
+  "explainWidth": {
+    "description": "Plain-language explanation under the width slider.",
+    "message": "Насколько толстая полоса. Большая легче схватить пальцем. Маленькая занимает меньше страницы."
+  },
+  "exportButton": {
+    "description": "Button: export settings to a file.",
+    "message": "Экспортировать настройки"
+  },
+  "footerBuiltBy": {
+    "description": "Footer credit line. Keep names, links and URLs exactly; translate 'Built by' and 'Open source'.",
+    "message": "Сделано: Sonja Kelley · Dollhouse Deviants · Открытый код (MIT): <a href=\"https://github.com/musclehed03/deviant-pink-scrollbars\">github.com/musclehed03/deviant-pink-scrollbars</a> · <a href=\"https://dollhousedeviants.com\">dollhousedeviants.com</a>"
+  },
+  "footerNote": {
+    "description": "Footer privacy note.",
+    "message": "Никакие данные не собираются. Настройки остаются в вашем браузере (и синхронизируются с аккаунтом браузера, если вы пользуетесь синхронизацией). Ошибки остаются на этом устройстве."
+  },
+  "hPositionBottom": {
+    "description": "Position option: bottom edge.",
+    "message": "Нижний край"
+  },
+  "hPositionLabel": {
+    "description": "Label for the horizontal bar position picker.",
+    "message": "Положение горизонтальной полосы"
+  },
+  "hPositionTop": {
+    "description": "Position option: top edge.",
+    "message": "Верхний край"
+  },
+  "headerSub": {
+    "description": "Sub-heading under the extension name on the options page; the version number follows. 'Dollhouse Deviants' and 'Sensory Suite' are names, keep them.",
+    "message": "Управление Dollhouse Deviants™ Sensory Suite · версия"
+  },
+  "hexError": {
+    "description": "Status shown when a typed hex code is not valid.",
+    "message": "Hex нужно 6 цифр, например #FF1E89."
+  },
+  "importButton": {
+    "description": "Button: import settings from a file.",
+    "message": "Импортировать настройки"
+  },
+  "importFailed": {
+    "description": "Status shown when an imported settings file cannot be read.",
+    "message": "Не удалось импортировать — этот файл не является действительным JSON настроек."
+  },
+  "incognitoHeading": {
+    "description": "Section heading: incognito / private windows.",
+    "message": "Инкогнито"
+  },
+  "incognitoNote1": {
+    "description": "First paragraph of the incognito section.",
+    "message": "Это расширение может работать в окнах инкогнито/приватных окнах, но только если вы сами это выберете — браузеры никогда не позволяют расширению включить это самостоятельно, и на этой странице нет кнопки для этого. Переключатель находится в вашем браузере:"
+  },
+  "incognitoNote2": {
+    "description": "Per-browser steps for allowing private windows. Keep browser names, the brave://, chrome://, edge:// and about: addresses, and the <strong> and <br> tags exactly; translate the menu words inside the <strong> tags to match the browser's own wording in that language where known.",
+    "message": "<strong>Brave:</strong> brave://extensions → Deviant Pink Scrollbars → <strong>Подробнее</strong> → <strong>Разрешить в приватном режиме</strong>.<br><strong>Chrome:</strong> chrome://extensions → Подробнее → <strong>Разрешить использование в режиме инкогнито</strong>.<br><strong>Edge:</strong> edge://extensions → Подробнее → <strong>Разрешить в InPrivate</strong>.<br><strong>Firefox:</strong> about:addons → Deviant Pink Scrollbars → <strong>Запуск в приватных окнах: Разрешить</strong>."
+  },
+  "incognitoNote3": {
+    "description": "Last paragraph of the incognito section.",
+    "message": "Настройки действуют и там. Ошибки никогда не записываются с приватных страниц."
+  },
+  "labelArrows": {
+    "description": "Label for the arrow buttons toggle.",
+    "message": "Кнопки-стрелки"
+  },
+  "labelEnabled": {
+    "description": "Label for the master on/off switch.",
+    "message": "Полосы прокрутки включены"
+  },
+  "labelHorizontal": {
+    "description": "Label for the horizontal bar toggle.",
+    "message": "Горизонтальная полоса (нижний край)"
+  },
+  "labelTooltips": {
+    "description": "Label for the tooltips toggle.",
+    "message": "Подсказки на этой странице"
+  },
+  "labelVertical": {
+    "description": "Label for the vertical bar toggle.",
+    "message": "Вертикальная полоса (правый край)"
+  },
+  "minThumbLabel": {
+    "description": "Label for the minimum thumb slider; the pixel value follows.",
+    "message": "Минимальная длина ползунка:"
+  },
+  "pageTitle": {
+    "description": "Options page browser-tab title.",
+    "message": "Deviant Pink Scrollbars — Настройки"
+  },
+  "paletteAchromatopsia": {
+    "description": "Palette option. Keep the medical terms; translate the part in parentheses.",
+    "message": "Achromatopsia / monochromacy (без цвета)"
+  },
+  "paletteCustom": {
+    "description": "Palette option: custom color.",
+    "message": "Свой — используйте собственный hex"
+  },
+  "paletteCyan": {
+    "description": "Palette option: cyan.",
+    "message": "Циан"
+  },
+  "paletteDeuteranomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Deuteranomaly (слабое видение зелёного)"
+  },
+  "paletteDeuteranopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Deuteranopia (слепота на зелёный)"
+  },
+  "paletteGrayscale": {
+    "description": "Palette option: grayscale.",
+    "message": "Оттенки серого"
+  },
+  "paletteGroupColorblind": {
+    "description": "Group label for the color-blind palettes.",
+    "message": "Поддержка при дальтонизме"
+  },
+  "paletteLabel": {
+    "description": "Label for the palette picker.",
+    "message": "Палитра цветов"
+  },
+  "palettePink": {
+    "description": "Palette option. 'Deviant Pink' is the palette name, keep it; translate '(default)'.",
+    "message": "Deviant Pink (по умолчанию)"
+  },
+  "paletteProtanomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Protanomaly (слабое видение красного)"
+  },
+  "paletteProtanopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Protanopia (слепота на красный)"
+  },
+  "paletteTritanomaly": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Tritanomaly (слабое видение синего)"
+  },
+  "paletteTritanopia": {
+    "description": "Palette option. Keep the medical term; translate the part in parentheses.",
+    "message": "Tritanopia (слепота на синий)"
+  },
+  "paletteWhite": {
+    "description": "Palette option: white, high contrast.",
+    "message": "Белый / высокий контраст"
+  },
+  "pausedSitesLabel": {
+    "description": "Label for the paused sites text box.",
+    "message": "Приостановленные сайты (по одному в строке)"
+  },
+  "pausedSitesPlaceholder": {
+    "description": "Example sites in the paused sites box. Example domains stay the same in every language.",
+    "message": "example.com\nbank.example.org"
+  },
+  "positionLabel": {
+    "description": "Label for the vertical bar position picker.",
+    "message": "Положение вертикальной полосы"
+  },
+  "positionLeft": {
+    "description": "Position option: left edge.",
+    "message": "Левый край"
+  },
+  "positionRight": {
+    "description": "Position option: right edge.",
+    "message": "Правый край"
+  },
+  "previewLabel": {
+    "description": "Heading for the live test area.",
+    "message": "Попробуйте здесь — не нужно покидать эту страницу"
+  },
+  "previewNote": {
+    "description": "Note under the test area heading.",
+    "message": "Это тестовое поле использует ваши настройки в настоящем размере, с той стороны, которую вы выбрали. Перетаскивайте ползунки, нажимайте стрелки, проверяйте захват и скорость — измените любую настройку выше, и тестовое поле изменится вместе с ней, прямо здесь."
+  },
+  "reportErrorButton": {
+    "description": "Button: open a bug report form.",
+    "message": "Сообщить об ошибке (бесплатно)"
+  },
+  "resetButton": {
+    "description": "Button: reset all settings.",
+    "message": "Сбросить к начальным"
+  },
+  "saveFailed": {
+    "description": "Status shown when saving fails; the browser's error wording follows.",
+    "message": "Не удалось сохранить: $error$",
+    "placeholders": {
+      "error": {
+        "content": "$1",
+        "example": "QUOTA_BYTES quota exceeded"
+      }
+    }
+  },
+  "savedOk": {
+    "description": "Status shown after settings save.",
+    "message": "Сохранено — открытые страницы обновляются сразу."
+  },
+  "scrollDirectionAuto": {
+    "description": "Scroll direction option: automatic.",
+    "message": "Авто — следовать за направлением страницы (учитывает RTL)"
+  },
+  "scrollDirectionLabel": {
+    "description": "Label for the scroll direction picker.",
+    "message": "Направление прокрутки"
+  },
+  "scrollDirectionNormal": {
+    "description": "Scroll direction option: normal.",
+    "message": "Обычное"
+  },
+  "scrollDirectionOpposite": {
+    "description": "Scroll direction option: opposite.",
+    "message": "Наоборот (естественная прокрутка)"
+  },
+  "speedFaster": {
+    "description": "Drag speed wording.",
+    "message": "быстрее ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.75"
+      }
+    }
+  },
+  "speedFull": {
+    "description": "Drag speed wording for full speed.",
+    "message": "полная скорость"
+  },
+  "speedHalf": {
+    "description": "Drag speed wording for the default half speed.",
+    "message": "половина скорости"
+  },
+  "speedLabel": {
+    "description": "Label for the drag speed slider; the speed wording follows.",
+    "message": "Скорость перетаскивания:"
+  },
+  "speedSlow": {
+    "description": "Drag speed wording.",
+    "message": "медленно ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.4"
+      }
+    }
+  },
+  "speedVerySlow": {
+    "description": "Drag speed wording for the slowest settings.",
+    "message": "очень медленно ($speed$×)",
+    "placeholders": {
+      "speed": {
+        "content": "$1",
+        "example": "0.25"
+      }
+    }
+  },
+  "suggestButton": {
+    "description": "Button: open a suggestion form.",
+    "message": "Предложить функцию (бесплатно)"
+  },
+  "suggestTitle": {
+    "description": "Pre-filled GitHub issue title for a suggestion.",
+    "message": "Предложение"
+  },
+  "suggestWhatHelps": {
+    "description": "Suggestion form prompt.",
+    "message": "Что бы помогло:"
+  },
+  "suggestWhoHelps": {
+    "description": "Suggestion form prompt.",
+    "message": "Кому это помогает / когда:"
+  },
+  "suiteHeading": {
+    "description": "Section heading. 'Sensory Suite' is the name of the settings suite, keep it.",
+    "message": "Sensory Suite"
+  },
+  "suiteNote": {
+    "description": "Intro paragraph on the options page.",
+    "message": "Сделано для пальцев, сенсорных экранов, чувствительности к свету, дальтонизма и мозга, который не может выдержать лишнюю стимуляцию во время чтения. Изменения сохраняются автоматически и сразу действуют на открытых страницах."
+  },
+  "supportHeading": {
+    "description": "Section heading: support the developer.",
+    "message": "Поддержать разработчицу — бесплатно, по выбору"
+  },
+  "supportNote1": {
+    "description": "First paragraph of the support section.",
+    "message": "Это расширение бесплатное и ничего не собирает. Если вы хотите помочь, вы можете — полностью по выбору, ничего не отправляется, пока вы сами не нажмёте кнопку и не заполните форму самостоятельно:"
+  },
+  "supportNote2": {
+    "description": "Second paragraph of the support section. Keep the <strong> tags around the translated 'Copy errors' button name.",
+    "message": "Сообщение об ошибке прилагает только то, что вы вставите — сначала используйте <strong>Копировать ошибки</strong> ниже, если хотите приложить записанный список. Пожертвования могут появиться позже; пока хороший отчёт об ошибке или предложение — это лучшая поддержка, какая есть. ❤️"
+  },
+  "testAreaLabel": {
+    "description": "Accessible label for the test box.",
+    "message": "Тестовая область полосы прокрутки. Перетаскивайте розовые ползунки или пользуйтесь клавишами-стрелками."
+  },
+  "testLine": {
+    "description": "One line of filler text inside the test box.",
+    "message": "Строка $num$ — перетащите розовый ползунок, нажмите стрелку, почувствуйте скорость. Эта строка специально широкая, чтобы боковой полосе было куда идти → → →",
+    "placeholders": {
+      "num": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "testReadout": {
+    "description": "Status line under the test box reporting the test scroll position.",
+    "message": "Тестовое положение: вниз $down$%, вбок $across$% · полоса $width$px · скорость перетаскивания $speed$.",
+    "placeholders": {
+      "across": {
+        "content": "$2",
+        "example": "10"
+      },
+      "down": {
+        "content": "$1",
+        "example": "25"
+      },
+      "speed": {
+        "content": "$4",
+        "example": "half speed"
+      },
+      "width": {
+        "content": "$3",
+        "example": "50"
+      }
+    }
+  },
+  "testScrollDown": {
+    "description": "Accessible label for the test down arrow.",
+    "message": "Тест: прокрутить вниз"
+  },
+  "testScrollLeft": {
+    "description": "Accessible label for the test left arrow.",
+    "message": "Тест: прокрутить влево"
+  },
+  "testScrollRight": {
+    "description": "Accessible label for the test right arrow.",
+    "message": "Тест: прокрутить вправо"
+  },
+  "testScrollUp": {
+    "description": "Accessible label for the test up arrow.",
+    "message": "Тест: прокрутить вверх"
+  },
+  "tipArrowStep": {
+    "description": "Tooltip for the arrow step picker.",
+    "message": "Выбор большего прыжка сделает так, что каждое нажатие стрелки будет двигать страницу дальше."
+  },
+  "tipArrows": {
+    "description": "Tooltip for the arrow buttons toggle.",
+    "message": "Включение этого добавит большие треугольные кнопки, на которые можно нажимать, на концах каждой полосы."
+  },
+  "tipAutoHide": {
+    "description": "Tooltip for the auto-hide toggle.",
+    "message": "Включение этого сделает так, что полосы будут исчезать после 3 тихих секунд. Прокрутка или касание края вернёт их. Они никогда не прячутся, пока вы перетаскиваете."
+  },
+  "tipClearErrors": {
+    "description": "Tooltip for the clear errors button.",
+    "message": "Удалить записанные ошибки с этого устройства."
+  },
+  "tipCopyErrors": {
+    "description": "Tooltip for the copy errors button.",
+    "message": "Скопировать список ошибок, чтобы вы могли вставить его в отчёт об ошибке."
+  },
+  "tipCustomColor": {
+    "description": "Tooltip for the custom color picker.",
+    "message": "Выбор цвета здесь покрасит ползунок именно в этот цвет. Вы также можете ввести hex-код рядом."
+  },
+  "tipCustomColorHex": {
+    "description": "Tooltip for the hex code field.",
+    "message": "Ввод hex-кода, например #FF1E89, и нажатие Tab покрасит ползунок именно в этот цвет."
+  },
+  "tipEnabled": {
+    "description": "Tooltip for the master switch.",
+    "message": "Включение этого даст вам большие полосы размером с палец на каждой странице. Выключение вернёт тонкие полосы браузера."
+  },
+  "tipExport": {
+    "description": "Tooltip for the export button.",
+    "message": "Скачать ваши настройки как файл, который вы можете сохранить или которым можете поделиться."
+  },
+  "tipHPosition": {
+    "description": "Tooltip for the horizontal bar position picker.",
+    "message": "Выбор Вверху переместит полосу влево-вправо на верхний край, подальше от полей чата. Выбор Внизу вернёт её назад."
+  },
+  "tipHorizontal": {
+    "description": "Tooltip for the horizontal bar toggle.",
+    "message": "Включение этого покажет нижнюю полосу для движения влево и вправо, но только когда страница слишком широкая."
+  },
+  "tipImport": {
+    "description": "Tooltip for the import button.",
+    "message": "Загрузить настройки из файла, который вы экспортировали раньше."
+  },
+  "tipMinThumb": {
+    "description": "Tooltip for the minimum thumb slider.",
+    "message": "Сдвиньте вправо, и ползунок никогда не сожмётся ниже этого размера, даже на очень длинных страницах."
+  },
+  "tipPalette": {
+    "description": "Tooltip for the palette picker.",
+    "message": "Выбор набора цветов сразу перекрасит полосы. Наборы для дальтонизма сделаны так, чтобы ползунок всегда выделялся на фоне дорожки."
+  },
+  "tipPausedSites": {
+    "description": "Tooltip for the paused sites text box.",
+    "message": "Ввод сайта здесь выключит розовые полосы на этом сайте и вернёт его обычные полосы. По одному сайту в строке."
+  },
+  "tipPosition": {
+    "description": "Tooltip for the vertical bar position picker.",
+    "message": "Выбор Слева переместит боковую полосу на левый край. Выбор Справа вернёт её туда, где большинство людей её ожидает."
+  },
+  "tipReportError": {
+    "description": "Tooltip for the report button.",
+    "message": "Открыть заранее заполненный отчёт об ошибке. Ничего не отправляется, пока вы не отправите его там."
+  },
+  "tipReset": {
+    "description": "Tooltip for the reset button.",
+    "message": "Вернуться к 50px Deviant Pink, половине скорости, всё включено."
+  },
+  "tipScrollDirection": {
+    "description": "Tooltip for the scroll direction picker.",
+    "message": "Авто отразит полосу зеркально на страницах справа налево, например на арабском. Наоборот перевернёт перетаскивание, чтобы это ощущалось как толкание страницы."
+  },
+  "tipSpeed": {
+    "description": "Tooltip for the drag speed slider.",
+    "message": "Сдвиньте влево, и страница будет двигаться медленнее вашего пальца, что легче читать. Сдвиньте вправо для полной скорости."
+  },
+  "tipSuggest": {
+    "description": "Tooltip for the suggest button.",
+    "message": "Открыть заранее заполненную форму предложения. Ничего не отправляется, пока вы не отправите её там."
+  },
+  "tipTooltips": {
+    "description": "Tooltip for the tooltips toggle.",
+    "message": "Включение этого покажет маленькие всплывающие объяснения, как это. Письменные объяснения под каждой настройкой всегда остаются."
+  },
+  "tipVertical": {
+    "description": "Tooltip for the vertical bar toggle.",
+    "message": "Включение этого покажет боковую полосу для движения вверх и вниз."
+  },
+  "tipWidth": {
+    "description": "Tooltip for the width slider.",
+    "message": "Сдвиньте вправо, и полоса станет толще и её будет легче схватить. Сдвиньте влево, и она будет занимать меньше места."
+  },
+  "widthLabel": {
+    "description": "Label for the width slider; the pixel value follows.",
+    "message": "Ширина полосы прокрутки:"
+  }
+}
