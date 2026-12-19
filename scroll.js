@@ -1,4 +1,4 @@
-// Deviant Pink Scrollbars v2.7 — custom overlay scrollbars.
+// Deviant Pink Scrollbars v2.13 — custom overlay scrollbars.
 // Native scrollbar touch-drag in Brave/Linux flickers and snaps back.
 // We hide the native bars and draw our own finger-sized pink track/thumb/
 // arrows, driven by pointer events at HALF native drag speed by default
@@ -16,6 +16,13 @@
 // popup-like element that appears over a strip hides that strip until
 // it closes. Elements already there when the strip was built are the
 // baseline and never trigger this.
+// v2.13: MULTI-STRIP. v2.12 drew ONE strip for the widest/largest
+// scroller and skipped everything <=40% of the viewport wide, so
+// narrow nested scrollers — flyout panels (the muse.ai chat picker,
+// Sonja, 2026-12-19), drawers, dropdown lists, modal bodies — got no
+// strip at all. Now every qualifying nested scroller gets its OWN
+// strip at its own edge, with its own reserved gutter (no-cover) and
+// the same yield rule as the main strip.
 (function () {
   "use strict";
   if (window.__deviantScrollbar) return;
@@ -84,6 +91,8 @@
 
   var scroller = null, drag = null;       // vertical
   var hScroller = null, hDrag = null;     // horizontal
+  var auxStrips = [];                     // v2.13: one strip per nested/flyout scroller
+  var currentPal = PALETTES.pink;         // palette snapshot, kept by applyLayout()
   var reserved = {}; // padding property -> {el, pad, boxSizing}
 
   function releaseGutter(prop) {
@@ -123,11 +132,13 @@
   var hideTimer = null, hovering = false;
   function activity() {
     root.style.opacity = "1"; hRoot.style.opacity = "1";
+    auxStrips.forEach(function (a) { a.strip.style.opacity = "1"; });
     clearTimeout(hideTimer);
     if (!settings.autoHide) return;
     hideTimer = setTimeout(function () {
       if (drag || hDrag || hovering) { activity(); return; }
       root.style.opacity = "0"; hRoot.style.opacity = "0";
+      auxStrips.forEach(function (a) { a.strip.style.opacity = "0"; });
     }, 3000);
   }
 
@@ -212,6 +223,7 @@
     W = Math.min(64, Math.max(24, settings.width || 50));
     ARROW = settings.arrows ? 56 : 0; // tap zone, glyph stays small
     SPEED = Math.min(1, Math.max(0.1, settings.speed || 0.5));
+    currentPal = pal;
 
     root.style.top = "0";
     root.style.right = settings.position === "left" ? "auto" : "0";
@@ -258,6 +270,8 @@
     releaseAllGutters();
     applyNativeRestore();
     sync();
+    auxStrips.forEach(function (a) { styleAux(a); syncAux(a); });
+    reconcileAux();
     activity();
   }
 
@@ -395,7 +409,10 @@
   var yieldV = false, yieldH = false;
   var baselineV = new WeakSet(), baselineH = new WeakSet();
   function isOurs(el) {
-    return el === root || el === hRoot || root.contains(el) || hRoot.contains(el);
+    if (el === root || el === hRoot || root.contains(el) || hRoot.contains(el)) return true;
+    return auxStrips.some(function (a) {
+      return el === a.strip || a.strip.contains(el);
+    });
   }
   function popupLike(el) {
     if (!el || el.nodeType !== 1) return false;
@@ -417,12 +434,13 @@
   // Popup-like elements currently painted under a strip, sampled along
   // its length. Stops digging at the scroller / root: content below
   // that is the page itself, not a popup.
-  function underlays(strip, horiz) {
+  function underlays(strip, horiz, stopEl) {
     var found = [];
     if (strip.style.display === "none") return found;
     var r = strip.getBoundingClientRect();
     if (r.width < 8 || r.height < 8) return found;
     var doc = document.scrollingElement || document.documentElement;
+    var stop = stopEl || (horiz ? hScroller : scroller);
     var limit = horiz ? r.right - 8 : r.bottom - 8;
     for (var p = (horiz ? r.left + 8 : r.top + 8); p <= limit; p += 48) {
       var x = horiz ? p : r.left + r.width / 2;
@@ -433,7 +451,7 @@
         if (isOurs(el)) continue;
         if (el === doc || el === document.documentElement || el === document.body) break;
         if (popupLike(el) && found.indexOf(el) === -1) found.push(el);
-        if (el === (horiz ? hScroller : scroller)) break;
+        if (el === stop) break;
       }
     }
     return found;
@@ -464,6 +482,16 @@
     else setYield("v", blockers(root, false, baselineV).length > 0);
     if (hDrag) setYield("h", false);
     else setYield("h", blockers(hRoot, true, baselineH).length > 0);
+    // v2.13: aux strips obey the same yield rule, each against its own
+    // baseline (what was already under it when the strip was built).
+    auxStrips.forEach(function (a) {
+      if (a.drag) { a.strip.style.visibility = ""; return; }
+      var blocked = underlays(a.strip, false, a.el).some(function (el) {
+        return !a.baseline.has(el);
+      });
+      a.strip.style.visibility = blocked ? "hidden" : "";
+      if (!blocked) captureAuxBaselineSoon(a);
+    });
     // A yield that just ended: whatever is under the strip now has
     // settled there — make it the new baseline so it cannot re-trigger.
     if (!yieldV && !yieldH) captureBaselineSoon();
@@ -499,6 +527,198 @@
       setTimeout(checkYield, 50);
     }, { capture: true, passive: true });
     setInterval(function () { if (yieldV || yieldH) checkYield(); }, 400);
+  }
+
+  // ---- v2.13 multi-strip: one strip per nested / flyout scroller ----
+  // Discovery ignores the <=40%-viewport rule the main finder uses:
+  // a flyout is narrow by definition. It must be a real, on-screen,
+  // vertically scrolling element, at least 120x120, and the INNERMOST
+  // such scroller (a wrapper that contains another scroller is not a
+  // flyout). Cap 4 aux strips, largest scroll range first.
+  function findAuxScrollers() {
+    var doc = document.scrollingElement || document.documentElement;
+    var out = [];
+    var els = document.querySelectorAll("div, main, section, article, aside, nav, ul");
+    for (var i = 0; i < els.length; i++) {
+      var el = els[i];
+      if (el === scroller || el === hScroller || el === doc) continue;
+      if (el.scrollHeight <= el.clientHeight + 4) continue;
+      var rect = el.getBoundingClientRect();
+      if (rect.width < 120 || rect.height < 120) continue;
+      if (rect.bottom < 0 || rect.top > window.innerHeight ||
+          rect.right < 0 || rect.left > window.innerWidth) continue;
+      if (scroller && el.contains(scroller)) continue; // wrapper, not a flyout
+      var s = getComputedStyle(el);
+      if (s.overflowY !== "auto" && s.overflowY !== "scroll") continue;
+      if (s.display === "none" || s.visibility === "hidden") continue;
+      out.push({ el: el, range: el.scrollHeight - el.clientHeight });
+    }
+    out.sort(function (a, b) { return b.range - a.range; });
+    var kept = out.filter(function (c) {
+      return !out.some(function (o) { return o !== c && c.el.contains(o.el); });
+    });
+    return kept.slice(0, 4).map(function (c) { return c.el; });
+  }
+  function auxInverted(el) {
+    var cs = getComputedStyle(el);
+    if (cs.flexDirection === "column-reverse") return true;
+    var child = el.firstElementChild;
+    return !!(child && getComputedStyle(child).flexDirection === "column-reverse");
+  }
+  function auxGutter(a) {
+    var prop = settings.position === "left" ? "paddingLeft" : "paddingRight";
+    if (a.padProp === prop) return;
+    if (a.padProp) { // position flipped: give the old edge back first
+      a.el.style[a.padProp] = a.padOrig;
+      a.el.style.boxSizing = a.boxOrig;
+      a.padProp = null;
+    }
+    a.padProp = prop;
+    a.padOrig = a.el.style[prop];
+    a.boxOrig = a.el.style.boxSizing;
+    var orig = parseFloat(getComputedStyle(a.el)[prop]) || 0;
+    a.el.style.boxSizing = "border-box";
+    a.el.style[prop] = Math.max(orig, W + 4) + "px";
+  }
+  function styleAux(a) {
+    var pal = currentPal;
+    a.strip.style.width = W + "px";
+    a.strip.style.background = "transparent";
+    a.strip.style.boxShadow = "none";
+    a.thumb.style.left = "4px";
+    a.thumb.style.width = (W - 8) + "px";
+    a.thumb.style.minHeight = "56px";
+    a.thumb.style.background = pal.thumb;
+    [[a.up, "top"], [a.down, "bottom"]].forEach(function (pair) {
+      var ar = pair[0];
+      ar.style.cssText = "position:absolute;text-align:center;pointer-events:auto;left:0;" +
+        pair[1] + ":0;width:" + W + "px;height:" + ARROW + "px" +
+        ";line-height:" + ARROW + "px;font-size:26px" +
+        ";text-shadow:0 1px 2px rgba(0,0,0,.65)" +
+        ";background:transparent;color:" + pal.thumb +
+        ";display:" + (settings.arrows ? "block" : "none");
+    });
+    var fade = window.matchMedia &&
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches
+      ? "none" : "opacity 0.3s ease";
+    a.strip.style.transition = fade;
+    auxGutter(a);
+  }
+  function syncAux(a) {
+    var el = a.el;
+    if (!el.isConnected) { destroyAux(a); return; }
+    var max = el.scrollHeight - el.clientHeight;
+    var rect = el.getBoundingClientRect();
+    if (!effectiveEnabled() || !settings.vertical || max <= 0 ||
+        rect.height < 120 || rect.width < 120) {
+      a.strip.style.display = "none";
+      return;
+    }
+    a.strip.style.display = "block";
+    a.strip.style.left = (settings.position === "left" ? rect.left : rect.right - W) + "px";
+    a.strip.style.right = "auto";
+    a.strip.style.top = rect.top + "px";
+    a.strip.style.height = rect.height + "px";
+    var trackH = rect.height - 2 * ARROW;
+    if (trackH <= 0) { a.strip.style.display = "none"; return; }
+    var thumbH = Math.max(settings.minThumb || 56,
+      trackH * el.clientHeight / Math.max(1, el.scrollHeight));
+    thumbH = Math.min(thumbH, Math.max(settings.minThumb || 56, trackH / 3));
+    thumbH = Math.min(thumbH, trackH);
+    var frac = auxInverted(el) ? 1 - Math.abs(el.scrollTop) / max
+                               : el.scrollTop / max;
+    frac = Math.min(1, Math.max(0, frac));
+    a.thumb.style.height = thumbH + "px";
+    a.thumb.style.top = (ARROW + frac * (trackH - thumbH)) + "px";
+  }
+  function captureAuxBaselineSoon(a) {
+    if (a.baseTimer) return;
+    a.baseTimer = setTimeout(function () {
+      a.baseTimer = null;
+      a.baseline = new WeakSet();
+      underlays(a.strip, false, a.el).forEach(function (el) { a.baseline.add(el); });
+    }, 600);
+  }
+  function createAux(el) {
+    var a = {
+      el: el, drag: null, baseline: new WeakSet(), baseTimer: null,
+      padProp: null, padOrig: "", boxOrig: ""
+    };
+    a.strip = makeStrip("deviant-pink-scrollbar-aux");
+    a.thumb = makeThumb();
+    a.up = makeArrow("\u25B2");
+    a.down = makeArrow("\u25BC");
+    a.strip.appendChild(a.thumb); a.strip.appendChild(a.up); a.strip.appendChild(a.down);
+    a.onScroll = function () { syncAux(a); };
+    el.addEventListener("scroll", a.onScroll, { passive: true });
+    a.strip.addEventListener("pointerdown", function (e) {
+      e.preventDefault(); e.stopPropagation();
+      a.strip.setPointerCapture(e.pointerId);
+      var r = a.strip.getBoundingClientRect();
+      if (settings.arrows && e.clientY < r.top + ARROW) {
+        el.scrollTop -= (settings.arrowStep || 120) * dragSign("v");
+        a.drag = { arrow: true }; return;
+      }
+      if (settings.arrows && e.clientY > r.bottom - ARROW) {
+        el.scrollTop += (settings.arrowStep || 120) * dragSign("v");
+        a.drag = { arrow: true }; return;
+      }
+      var trackH = r.height - 2 * ARROW;
+      var max = Math.max(0, el.scrollHeight - el.clientHeight);
+      var thumbH = Math.max(settings.minThumb || 56,
+        trackH * el.clientHeight / Math.max(1, el.scrollHeight));
+      thumbH = Math.min(thumbH, Math.max(settings.minThumb || 56, trackH / 3));
+      a.drag = {
+        startY: e.clientY, startTop: el.scrollTop,
+        ratio: dragSign("v") * SPEED * max / Math.max(1, trackH - thumbH)
+      };
+    });
+    a.strip.addEventListener("pointermove", function (e) {
+      if (!a.drag || a.drag.arrow) return;
+      e.preventDefault();
+      var y = Math.min(window.innerHeight, Math.max(0, e.clientY));
+      el.scrollTop = a.drag.startTop + (y - a.drag.startY) * a.drag.ratio;
+      syncAux(a);
+    });
+    function endAuxDrag() { a.drag = null; syncAux(a); checkYield(); }
+    a.strip.addEventListener("pointerup", endAuxDrag);
+    a.strip.addEventListener("pointercancel", endAuxDrag);
+    blockTouch(a.strip);
+    a.strip.addEventListener("pointerenter", function () { hovering = true; activity(); });
+    a.strip.addEventListener("pointerleave", function () { hovering = false; activity(); });
+    document.documentElement.appendChild(a.strip);
+    auxStrips.push(a);
+    styleAux(a);
+    syncAux(a);
+    captureAuxBaselineSoon(a);
+    return a;
+  }
+  function destroyAux(a) {
+    var i = auxStrips.indexOf(a);
+    if (i === -1) return;
+    auxStrips.splice(i, 1);
+    if (a.baseTimer) { clearTimeout(a.baseTimer); a.baseTimer = null; }
+    a.el.removeEventListener("scroll", a.onScroll);
+    if (a.padProp) {
+      a.el.style[a.padProp] = a.padOrig;
+      a.el.style.boxSizing = a.boxOrig;
+      a.padProp = null;
+    }
+    if (a.strip.isConnected) a.strip.remove();
+  }
+  function reconcileAux() {
+    if (!effectiveEnabled() || !settings.vertical) {
+      auxStrips.slice().forEach(destroyAux);
+      return;
+    }
+    var found = findAuxScrollers();
+    auxStrips.slice().forEach(function (a) {
+      if (found.indexOf(a.el) === -1) destroyAux(a);
+    });
+    found.forEach(function (el) {
+      if (!auxStrips.some(function (a) { return a.el === el; })) createAux(el);
+    });
+    auxStrips.forEach(function (a) { syncAux(a); });
   }
 
   function sync() {
@@ -562,6 +782,7 @@
       scrollerChanged = true;
     }
     sync();
+    reconcileAux();
     // v2.12: a new scroller means a new page layout — re-baseline the
     // yield watcher; otherwise this 1s tick doubles as the slow poll
     // that catches CSS-only hover menus (no DOM mutation to observe).
@@ -705,10 +926,16 @@
         // composer (Sonja, 2026-12-15). No strip, no hang to see.
         root.style.transition = "none"; hRoot.style.transition = "none";
         root.style.opacity = "0"; hRoot.style.opacity = "0";
+        auxStrips.forEach(function (a) {
+          a.strip.style.transition = "none"; a.strip.style.opacity = "0";
+        });
         quickFit();
         clearTimeout(resizeTimer);
         resizeTimer = setTimeout(function () {
           lastFit = 0; fitStripHeight(); sync();
+          auxStrips.forEach(function (a) {
+            a.strip.style.transition = ""; syncAux(a);
+          });
           root.style.transition = ""; hRoot.style.transition = "";
           activity();
         }, 120);
