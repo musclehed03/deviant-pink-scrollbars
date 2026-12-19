@@ -9,6 +9,13 @@
 // v2.7: horizontal twin along the bottom, shown only when content actually
 // overflows sideways; options page with accessibility controls; local-only
 // error gathering (never sent anywhere, skipped in incognito).
+// v2.12: the strip YIELDS. It is fixed at z-index max, so a site menu,
+// popover or dialog that opens over the strip's edge was painted UNDER
+// the thumb and could not be clicked (Sonja, 2026-12-18: AWS account
+// menu, "Covered.. I literally can't hit shit with my mouse"). Now a
+// popup-like element that appears over a strip hides that strip until
+// it closes. Elements already there when the strip was built are the
+// baseline and never trigger this.
 (function () {
   "use strict";
   if (window.__deviantScrollbar) return;
@@ -379,6 +386,121 @@
     applyFit(bottomTop, topBottom);
   }
 
+  // ---- v2.12 yield: never cover a site menu/popover/dialog ----
+  // Baseline = popup-like elements already overlapping a strip when it
+  // was (re)built (fixed headers, sidebars). They were there first and
+  // fitStripHeight already routes around the wide ones. Anything popup-
+  // like that APPEARS over a strip later is a menu the user just opened:
+  // hide that strip until it goes away.
+  var yieldV = false, yieldH = false;
+  var baselineV = new WeakSet(), baselineH = new WeakSet();
+  function isOurs(el) {
+    return el === root || el === hRoot || root.contains(el) || hRoot.contains(el);
+  }
+  function popupLike(el) {
+    if (!el || el.nodeType !== 1) return false;
+    if (el.tagName === "DIALOG") return true;
+    var cs;
+    try { cs = getComputedStyle(el); } catch (e) { return false; }
+    if (cs.display === "none" || cs.visibility === "hidden") return false;
+    if (cs.position !== "fixed" && cs.position !== "absolute") return false;
+    var z = parseInt(cs.zIndex, 10);
+    if (!isNaN(z) && z >= 1) return true;
+    var role = el.getAttribute ? el.getAttribute("role") : null;
+    if (role === "menu" || role === "menubar" || role === "dialog" ||
+        role === "listbox" || role === "tooltip") return true;
+    if (el.hasAttribute && el.hasAttribute("popover")) return true;
+    var cls = (typeof el.className === "string" ? el.className : "") +
+      " " + (el.id || "");
+    return /(menu|dropdown|popover|popup|modal|context)/i.test(cls);
+  }
+  // Popup-like elements currently painted under a strip, sampled along
+  // its length. Stops digging at the scroller / root: content below
+  // that is the page itself, not a popup.
+  function underlays(strip, horiz) {
+    var found = [];
+    if (strip.style.display === "none") return found;
+    var r = strip.getBoundingClientRect();
+    if (r.width < 8 || r.height < 8) return found;
+    var doc = document.scrollingElement || document.documentElement;
+    var limit = horiz ? r.right - 8 : r.bottom - 8;
+    for (var p = (horiz ? r.left + 8 : r.top + 8); p <= limit; p += 48) {
+      var x = horiz ? p : r.left + r.width / 2;
+      var y = horiz ? r.top + r.height / 2 : p;
+      var stack = document.elementsFromPoint(x, y) || [];
+      for (var i = 0; i < stack.length; i++) {
+        var el = stack[i];
+        if (isOurs(el)) continue;
+        if (el === doc || el === document.documentElement || el === document.body) break;
+        if (popupLike(el) && found.indexOf(el) === -1) found.push(el);
+        if (el === (horiz ? hScroller : scroller)) break;
+      }
+    }
+    return found;
+  }
+  function blockers(strip, horiz, baseline) {
+    return underlays(strip, horiz).filter(function (el) {
+      return !baseline.has(el);
+    });
+  }
+  function captureBaseline() {
+    baselineV = new WeakSet(); baselineH = new WeakSet();
+    underlays(root, false).forEach(function (el) { baselineV.add(el); });
+    underlays(hRoot, true).forEach(function (el) { baselineH.add(el); });
+  }
+  function setYield(axis, on) {
+    if (axis === "v") {
+      if (yieldV === on) return;
+      yieldV = on;
+      root.style.visibility = on ? "hidden" : "";
+    } else {
+      if (yieldH === on) return;
+      yieldH = on;
+      hRoot.style.visibility = on ? "hidden" : "";
+    }
+  }
+  function checkYield() {
+    if (drag) setYield("v", false);
+    else setYield("v", blockers(root, false, baselineV).length > 0);
+    if (hDrag) setYield("h", false);
+    else setYield("h", blockers(hRoot, true, baselineH).length > 0);
+    // A yield that just ended: whatever is under the strip now has
+    // settled there — make it the new baseline so it cannot re-trigger.
+    if (!yieldV && !yieldH) captureBaselineSoon();
+  }
+  var baselineTimer = null;
+  function captureBaselineSoon() {
+    if (baselineTimer) return;
+    baselineTimer = setTimeout(function () {
+      baselineTimer = null;
+      if (!yieldV && !yieldH) captureBaseline();
+    }, 600);
+  }
+  var yieldObserver = null, yieldThrottle = 0;
+  function startYieldWatch() {
+    captureBaseline();
+    try {
+      yieldObserver = new MutationObserver(function () {
+        var now = Date.now();
+        if (now - yieldThrottle < 150) return;
+        yieldThrottle = now;
+        checkYield();
+      });
+      yieldObserver.observe(document.documentElement, {
+        childList: true, subtree: true,
+        attributes: true, attributeFilter: ["class", "style", "hidden", "open"]
+      });
+    } catch (e) { /* observer is an enhancement; polling below still runs */ }
+    document.addEventListener("pointerdown", function () {
+      setTimeout(checkYield, 0);
+      setTimeout(checkYield, 200);
+    }, { capture: true, passive: true });
+    document.addEventListener("keydown", function () {
+      setTimeout(checkYield, 50);
+    }, { capture: true, passive: true });
+    setInterval(function () { if (yieldV || yieldH) checkYield(); }, 400);
+  }
+
   function sync() {
     fitStripHeight();
     if (scroller) {
@@ -424,10 +546,12 @@
     if (!root.isConnected) document.documentElement.appendChild(root);
     if (!hRoot.isConnected) document.documentElement.appendChild(hRoot);
     var found = findScrollers();
+    var scrollerChanged = false;
     if (found.v !== scroller) {
       if (scroller) scroller.removeEventListener("scroll", sync);
       scroller = found.v;
       if (scroller) scroller.addEventListener("scroll", sync, { passive: true });
+      scrollerChanged = true;
     }
     if (found.h !== hScroller) {
       if (hScroller && hScroller !== scroller) hScroller.removeEventListener("scroll", sync);
@@ -435,8 +559,14 @@
       if (hScroller && hScroller !== scroller) {
         hScroller.addEventListener("scroll", sync, { passive: true });
       }
+      scrollerChanged = true;
     }
     sync();
+    // v2.12: a new scroller means a new page layout — re-baseline the
+    // yield watcher; otherwise this 1s tick doubles as the slow poll
+    // that catches CSS-only hover menus (no DOM mutation to observe).
+    if (scrollerChanged) captureBaselineSoon();
+    else checkYield();
   }
 
   root.addEventListener("pointerdown", function (e) {
@@ -457,7 +587,7 @@
     scroller.scrollTop = drag.startTop + (y - drag.startY) * drag.ratio;
     sync();
   });
-  function endDrag() { drag = null; sync(); }
+  function endDrag() { drag = null; sync(); checkYield(); }
   root.addEventListener("pointerup", endDrag);
   root.addEventListener("pointercancel", endDrag);
   blockTouch(root);
@@ -481,7 +611,7 @@
     hScroller.scrollLeft = hDrag.startLeft + (x - hDrag.startX) * hDrag.ratio;
     sync();
   });
-  function endHDrag() { hDrag = null; sync(); }
+  function endHDrag() { hDrag = null; sync(); checkYield(); }
   hRoot.addEventListener("pointerup", endHDrag);
   hRoot.addEventListener("pointercancel", endHDrag);
   blockTouch(hRoot);
@@ -564,6 +694,7 @@
       applyLayout();
       loadSettings();
       attach();
+      startYieldWatch();
       setInterval(attach, 1000);
       // Resize: refit immediately, no throttle — otherwise thumb/arrow
       // hang over the composer for up to 2s after restore-down (Sonja).
