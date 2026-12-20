@@ -208,6 +208,41 @@
     restoreStyle.textContent = css;
   }
 
+  // Some apps style their own thin scrollbar with !important rules
+  // that outrank scroll.css's universal selector — muse.ai's chat
+  // picker, Sonja, 2026-12-19: our pink strip drew OVER the native
+  // bar, which peeked out from behind the strip's transparent track.
+  // Both bars at once. For every scroller we serve, tag the element
+  // and hide ITS native bar with a triple-attribute rule (specificity
+  // beats single-class page rules) in a style element we own and
+  // append last, plus an inline !important scrollbar-width. Untagging
+  // restores the native bar, so the off switch still works.
+  var hideStyle = null;
+  function ensureHideStyle() {
+    if (hideStyle && hideStyle.isConnected) return;
+    hideStyle = document.createElement("style");
+    hideStyle.id = "deviant-pink-scrollbar-hide-native";
+    hideStyle.textContent =
+      "[data-deviant-served][data-deviant-served][data-deviant-served]::-webkit-scrollbar" +
+      "{width:0 !important;height:0 !important;display:none !important}" +
+      "[data-deviant-served][data-deviant-served][data-deviant-served]" +
+      "{scrollbar-width:none !important}";
+    (document.head || document.documentElement).appendChild(hideStyle);
+  }
+  function hideNative(el) {
+    if (!el || !el.setAttribute) return;
+    ensureHideStyle();
+    if (!el.hasAttribute("data-deviant-served")) el.setAttribute("data-deviant-served", "");
+    el.style.setProperty("scrollbar-width", "none", "important");
+  }
+  function unhideNative(el) {
+    if (!el || !el.removeAttribute) return;
+    if (el.hasAttribute && el.hasAttribute("data-deviant-served")) {
+      el.removeAttribute("data-deviant-served");
+    }
+    el.style.removeProperty("scrollbar-width");
+  }
+
   function validHex(c) { return /^#[0-9a-fA-F]{6}$/.test(c || ""); }
   function luminance(hex) {
     var n = parseInt(hex.slice(1), 16);
@@ -688,6 +723,7 @@
     a.strip.addEventListener("pointerleave", function () { hovering = false; activity(); });
     document.documentElement.appendChild(a.strip);
     auxStrips.push(a);
+    hideNative(el);
     styleAux(a);
     syncAux(a);
     captureAuxBaselineSoon(a);
@@ -699,6 +735,7 @@
     auxStrips.splice(i, 1);
     if (a.baseTimer) { clearTimeout(a.baseTimer); a.baseTimer = null; }
     a.el.removeEventListener("scroll", a.onScroll);
+    unhideNative(a.el);
     if (a.padProp) {
       a.el.style[a.padProp] = a.padOrig;
       a.el.style.boxSizing = a.boxOrig;
@@ -735,8 +772,10 @@
       var m = metrics();
       if (!effectiveEnabled() || !settings.vertical || m.max <= 0) {
         root.style.display = "none"; releaseGutter(vGutterProp());
+        if (scroller !== hScroller) unhideNative(scroller);
       } else {
         reserveGutter(vGutterProp(), scroller);
+        hideNative(scroller);
         root.style.display = "block";
         var frac = inverted() ? 1 - Math.abs(scroller.scrollTop) / m.max
                               : scroller.scrollTop / m.max;
@@ -749,13 +788,21 @@
       var hm = hMetrics();
       if (!effectiveEnabled() || !settings.horizontal || hm.max <= 64) {
         hRoot.style.display = "none"; releaseGutter(hGutterProp());
+        if (hScroller !== scroller) unhideNative(hScroller);
       } else {
         reserveGutter(hGutterProp(), hScroller);
+        hideNative(hScroller);
         hRoot.style.display = "block";
         var hFrac = hFracOf(hm.max);
         hThumb.style.width = hm.thumbW + "px";
         hThumb.style.left = (ARROW + hFrac * (hm.trackW - hm.thumbW)) + "px";
       }
+    }
+    // Both strips off (e.g. the extension's off switch): give the
+    // native bar back — the tag must never outlive the strip.
+    if (root.style.display !== "block" && hRoot.style.display !== "block") {
+      unhideNative(scroller);
+      if (hScroller !== scroller) unhideNative(hScroller);
     }
   }
 
@@ -768,13 +815,16 @@
     var found = findScrollers();
     var scrollerChanged = false;
     if (found.v !== scroller) {
-      if (scroller) scroller.removeEventListener("scroll", sync);
+      if (scroller) { scroller.removeEventListener("scroll", sync); unhideNative(scroller); }
       scroller = found.v;
       if (scroller) scroller.addEventListener("scroll", sync, { passive: true });
       scrollerChanged = true;
     }
     if (found.h !== hScroller) {
-      if (hScroller && hScroller !== scroller) hScroller.removeEventListener("scroll", sync);
+      if (hScroller && hScroller !== scroller) {
+        hScroller.removeEventListener("scroll", sync);
+        unhideNative(hScroller);
+      }
       hScroller = found.h;
       if (hScroller && hScroller !== scroller) {
         hScroller.addEventListener("scroll", sync, { passive: true });
