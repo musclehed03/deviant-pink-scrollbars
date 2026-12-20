@@ -92,6 +92,7 @@
   var scroller = null, drag = null;       // vertical
   var hScroller = null, hDrag = null;     // horizontal
   var auxStrips = [];                     // v2.13: one strip per nested/flyout scroller
+  var relatedTagged = new Set();          // scrolling ancestors of aux panels, native bar hidden
   var currentPal = PALETTES.pink;         // palette snapshot, kept by applyLayout()
   var reserved = {}; // padding property -> {el, pad, boxSizing}
 
@@ -213,19 +214,34 @@
   // picker, Sonja, 2026-12-19: our pink strip drew OVER the native
   // bar, which peeked out from behind the strip's transparent track.
   // Both bars at once. For every scroller we serve, tag the element
-  // and hide ITS native bar with a triple-attribute rule (specificity
-  // beats single-class page rules) in a style element we own and
-  // append last, plus an inline !important scrollbar-width. Untagging
-  // restores the native bar, so the off switch still works.
+  // and hide ITS native bar with a high-specificity rule in a style
+  // element we own and keep last in <head>, plus an inline !important
+  // scrollbar-width. Untagging restores the native bar, so the off
+  // switch still works. Round 3 (Sonja, 2026-12-19 23:05: the gray
+  // bar was STILL there after round 2, fading in on hover/scroll):
+  // the visible bar can belong to a scrolling ANCESTOR of the panel
+  // we serve (nested sidebar stacks), so ancestors get tagged too.
   var hideStyle = null;
+  // Attribute repeated 6x on purpose: specificity (0,6,x) beats the
+  // class/hover rules apps use to style their own thin bars.
+  var SERVED6 = "[data-deviant-served][data-deviant-served][data-deviant-served]" +
+                "[data-deviant-served][data-deviant-served][data-deviant-served]";
   function ensureHideStyle() {
-    if (hideStyle && hideStyle.isConnected) return;
+    if (hideStyle && hideStyle.isConnected) {
+      // Page styles injected after ours (SPAs do this at runtime) win
+      // specificity ties by cascade order — stay LAST in <head>.
+      var head = document.head || document.documentElement;
+      if (hideStyle.parentNode === head && head.lastElementChild !== hideStyle) {
+        head.appendChild(hideStyle);
+      }
+      return;
+    }
     hideStyle = document.createElement("style");
     hideStyle.id = "deviant-pink-scrollbar-hide-native";
     hideStyle.textContent =
-      "[data-deviant-served][data-deviant-served][data-deviant-served]::-webkit-scrollbar" +
+      SERVED6 + "::-webkit-scrollbar" +
       "{width:0 !important;height:0 !important;display:none !important}" +
-      "[data-deviant-served][data-deviant-served][data-deviant-served]" +
+      SERVED6 +
       "{scrollbar-width:none !important}";
     (document.head || document.documentElement).appendChild(hideStyle);
   }
@@ -746,6 +762,7 @@
   function reconcileAux() {
     if (!effectiveEnabled() || !settings.vertical) {
       auxStrips.slice().forEach(destroyAux);
+      retagRelated();
       return;
     }
     var found = findAuxScrollers();
@@ -756,6 +773,38 @@
       if (!auxStrips.some(function (a) { return a.el === el; })) createAux(el);
     });
     auxStrips.forEach(function (a) { syncAux(a); });
+    retagRelated();
+  }
+  // Tag scrolling ANCESTORS of every aux panel: in a nested sidebar
+  // stack, the ancestor's native bar sits at nearly the same edge as
+  // ours and is the one that peeks out on hover/scroll. Also re-assert
+  // tags the page may have stripped (SPA re-renders) and keep our
+  // hide style last in <head>. Runs on the 1s attach tick.
+  function retagRelated() {
+    var want = new Set();
+    auxStrips.forEach(function (a) {
+      var p = a.el.parentElement;
+      while (p && p !== document.documentElement && p !== document.body) {
+        if (p.scrollHeight > p.clientHeight + 4) {
+          var s = getComputedStyle(p);
+          if (s.overflowY === "auto" || s.overflowY === "scroll") want.add(p);
+        }
+        p = p.parentElement;
+      }
+    });
+    Array.from(relatedTagged).forEach(function (el) {
+      if (!want.has(el)) { unhideNative(el); relatedTagged.delete(el); }
+    });
+    want.forEach(function (el) {
+      if (!el.hasAttribute("data-deviant-served")) hideNative(el);
+      relatedTagged.add(el);
+    });
+    auxStrips.forEach(function (a) {
+      if (a.el.isConnected && !a.el.hasAttribute("data-deviant-served")) {
+        hideNative(a.el);
+      }
+    });
+    ensureHideStyle();
   }
 
   function sync() {
