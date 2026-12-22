@@ -586,6 +586,28 @@
   // vertically scrolling element, at least 120x120, and the INNERMOST
   // such scroller (a wrapper that contains another scroller is not a
   // flyout). Cap 4 aux strips, largest scroll range first.
+  // Exposure test: a real scroller can be painted UNDER other
+  // content — muse.ai keeps its nav drawer mounted beneath the chat
+  // feed (Sonja, 2026-12-21: our strip floated mid-chat over her
+  // messages, serving a panel she couldn't see). Sample points
+  // inside the candidate, clear of our own strip zone at its edge;
+  // it is exposed only if a hit test lands on it or a descendant.
+  function isExposed(el) {
+    var r = el.getBoundingClientRect();
+    var xs = [r.left + r.width / 2, r.left + 10, r.right - W - 6];
+    var ys = [r.top + Math.min(40, r.height / 3),
+              r.top + r.height / 2,
+              r.bottom - Math.min(40, r.height / 3)];
+    for (var i = 0; i < ys.length; i++) {
+      for (var j = 0; j < xs.length; j++) {
+        var x = xs[j], y = ys[i];
+        if (x < 0 || y < 0 || x >= window.innerWidth || y >= window.innerHeight) continue;
+        var hit = document.elementFromPoint(x, y);
+        if (hit && (hit === el || el.contains(hit))) return true;
+      }
+    }
+    return false;
+  }
   function findAuxScrollers() {
     var doc = document.scrollingElement || document.documentElement;
     var out = [];
@@ -608,6 +630,7 @@
     var kept = out.filter(function (c) {
       return !out.some(function (o) { return o !== c && c.el.contains(o.el); });
     });
+    kept = kept.filter(function (c) { return isExposed(c.el); });
     return kept.slice(0, 4).map(function (c) { return c.el; });
   }
   function auxInverted(el) {
