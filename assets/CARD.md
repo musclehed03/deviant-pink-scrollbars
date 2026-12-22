@@ -1,6 +1,6 @@
 # Uniform release card
 
-Every Dollhouse Deviants extension/theme release carries this card so it is
+Every Dollhouse Deviants™ extension/theme release carries this card so it is
 uniformly identifiable: star coder-girl avatar, pink pinstripe border,
 SONJA ON FIRE footer.
 

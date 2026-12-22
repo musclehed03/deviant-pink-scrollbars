@@ -1,4 +1,4 @@
-# Deviant Pink Scrollbars — Firefox port
+# Deviant Pink Scrollbars™ — Firefox port
 
 Same code as Chrome/Brave/Edge (`scroll.js`, options page, settings,
 RTL-aware direction, local error log). Firefox differences, handled here:

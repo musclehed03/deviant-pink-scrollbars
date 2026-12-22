@@ -2,7 +2,7 @@
 
 <p align="center"><a href="https://github.com/musclehed03">github.com/musclehed03</a> · <a href="https://dollhousedeviants.com">dollhousedeviants.com</a></p>
 
-# Deviant Pink Scrollbars
+# Deviant Pink Scrollbars™
 
 A finger-sized scrollbar for Chromium browsers (Brave, Chrome, Edge), built for touchscreens where the native scrollbar is too thin to grab, drags too fast to read, flickers, or snaps the wrong way at the edges.
 
@@ -20,7 +20,7 @@ A finger-sized scrollbar for Chromium browsers (Brave, Chrome, Edge), built for 
 ## Settings (Sensory Suite)
 
 Open the extension's options page (browser extensions page → Deviant Pink
-Scrollbars → Details → Extension options) for Dollhouse Deviants Sensory
+Scrollbars → Details → Extension options) for Dollhouse Deviants™ Sensory
 Suite controls: master/vertical/horizontal/arrows on-off (off restores the
 native bar), width 24–64px, drag speed, typed color-blind palettes
 (deuteranomaly, protanomaly, deuteranopia, protanopia, tritanomaly,

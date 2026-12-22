@@ -1,4 +1,4 @@
-# Privacy Policy — Deviant Pink Scrollbars
+# Privacy Policy — Deviant Pink Scrollbars™
 
 Last updated: December 14, 2026
 

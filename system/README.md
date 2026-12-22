@@ -1,4 +1,4 @@
-# Deviant Pink Scrollbars — system windows
+# Deviant Pink Scrollbars™ — system windows
 
 The browser extension covers web pages. This covers your **system windows**
 (file manager, text editor, settings, every GTK app) so the whole desktop
