@@ -2,6 +2,17 @@
 
 <p align="center"><a href="https://github.com/musclehed03">github.com/musclehed03</a> · <a href="https://dollhousedeviants.com">dollhousedeviants.com</a></p>
 
+## Where do I get it?
+
+Easiest way: get it from your own browser's store. One tap and it installs itself — and it keeps itself up to date, too.
+
+- <img src="assets/logos/googlechrome.svg" width="20" alt=""> **Google Chrome** — [Get it on the Chrome Web Store](https://chromewebstore.google.com/detail/deviant-pink-scrollbars/ikgmjjfoekgnbaeblokbibfggbpbinpa) — on Brave? Brave uses the Chrome Web Store too, same link.
+- <img src="assets/logos/firefox.svg" width="20" alt=""> **Firefox** — [Get it on Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/deviant-pink-scrollbars/)
+- <img src="assets/logos/microsoftedge.svg" width="20" alt=""> **Microsoft Edge** — [Get it on Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/deviant-pink-scrollbars/lpmjjdeeepnjpakemnkdndiflipjdmca)
+- **Install it by hand** — [download the .zip from GitHub](https://github.com/musclehed03/deviant-pink-scrollbars/releases/download/v2.5/deviant-pink-scrollbars-v2.5.zip) — fair warning, that's the older 2.5 version. The stores above have the newest one.
+
+It costs nothing and collects nothing. No account, no sign-up — just tap Get in your store and you're done.
+
 # Deviant Pink Scrollbars™
 
 A finger-sized scrollbar for Chromium browsers (Brave, Chrome, Edge), built for touchscreens where the native scrollbar is too thin to grab, drags too fast to read, flickers, or snaps the wrong way at the edges.
